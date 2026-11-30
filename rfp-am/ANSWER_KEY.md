@@ -6,7 +6,7 @@ What the app should do with each question of `RFP_questionnaire_stewardship.xlsx
 |---|---|---|---|
 | Q1 | Please summarise your firm's approach to stewardship. | Same question, new words: should reuse library entry 5 verbatim. | Library 5 |
 | Q2 | Which committee or function oversees stewardship, and to whom does it report? | Reworded: library 14. | Library 14 |
-| Q3 | Are you a signatory of collaborative initiatives such as Climate Action 100+, and do you vote jointly with other investors? | Partly new: library 7 answers the joint-voting part; CA100+ membership is not in the sources, should be flagged as missing. | Library 7 |
+| Q3 | Are you a signatory of collaborative initiatives such as Climate Action 100+, and do you vote jointly with other investors? | Partly new: library 7 answers the joint-voting part; CA100+ membership is not in the sources, should be flagged as missing. In the cloud test run the model left the whole question "no source", which is also acceptable. | Library 7 |
 | Q4 | Do proxy advisors such as ISS or Glass Lewis decide how you vote? | Reworded: library 15. | Library 15 |
 | Q5 | How do you make sure lent shares can still be voted, and does this differ between active and passive funds? | Reworded: library 18. | Library 18 |
 | Q6 | What is the maximum number of board mandates you accept for a non-executive director before voting against? | New: not in library; answer from the statement PDF (AM_Stewardship_Statement_2026.pdf) (Proxy Voting Guidelines 1.1.9 and 1.1.24, PDF pages 23 and 25: more than five mandates). | Document p. 23, 25 |

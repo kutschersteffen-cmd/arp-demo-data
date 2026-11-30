@@ -24,4 +24,9 @@ question with no source (2025 engagement figures), which should stay "no source"
 3. Open a question: the answer, its source (library entry, or statement page with quote) and its flags. Show Q13 left
    blank with "no source".
 4. Approve: four-eyes, so an answer one user edited is approved by another user.
-5. **Download filled file**: the investor's own workbook, with the answers in its `Response` column.
+5. **Download filled file**: the investor's own workbook, with the approved answers in its `Response` column. Only
+   approved answers are written, and every approved answer becomes a new library entry.
+
+Tested 2026-11-30 in a cloud session (model calls via Claude, not Gemini): library import 25 of 25 pairs in about 20 s,
+detection and drafting of all 14 questions in about 45 s. 12 drafted (10 from library entries, Q6 and Q11 from the
+statement with page and quote), Q3 and Q13 left "no source". Gemini in the bank may answer differently: do one dry run.
