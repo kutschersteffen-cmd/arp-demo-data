@@ -1,7 +1,7 @@
 # ARPv2 demo data
 
 The prepared demo database of ARPv2 (Agentic-Research-Pipeline-v2) as one package, split into parts under 95 MB so a
-plain `git clone` brings it (no Git LFS, no release download). Built on 2026-11-29 from v2 PR #181 (commit 363833b); what it holds and how
+plain `git clone` brings it (no Git LFS, no release download). Rebuilt on 2026-12-01 from v2 commit 8798305, now with three Theme Radar scans (weeks 2026-W46 to 2026-W48); what it holds and how
 it was built: `demo-data/prep/README.md` in the v2 repo.
 
 The package also carries the lean Pyodide tarball `pyodide-0.29.3-arp.tar.bz2`, so the Python sandbox works without a
@@ -64,5 +64,5 @@ second download.
 
 All model answers were made with Claude in a cloud prep session (no Gemini key there); a run in the bank with Gemini can
 answer differently. ESG values, controversial revenue shares, transition grades and the June to October 2026 holdings
-history are simulated. The US risk factors are real 10-K text (20 SEC filings). The War-Room engagements, commitments and the Triage Inbox items are invented; the votes are the
+history are simulated. The three Theme Radar scans use real news and filing feeds with a fixed as-of date per week; they are a sample, not a complete picture. The US risk factors are real 10-K text (20 SEC filings). The War-Room engagements, commitments and the Triage Inbox items are invented; the votes are the
 real N-PX records of iShares MSCI World.
