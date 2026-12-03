@@ -1,0 +1,200 @@
+[
+ {
+  "lang": "en",
+  "title": "Electrolysis of water",
+  "wikidata": "Q903456",
+  "description": "Electricity-induced chemical reaction",
+  "extract": "Water electrolysis is a term for processes that use electricity to convert liquid water (H2O) into gaseous hydrogen (H2) and oxygen (O2). The hydrogen produced by electrolysis can be used as fuel or as an industrial feedstock, most notably for the production of fertilizers. Because the underlying chemical reaction (water splitting) does not produce greenhouse gases, the emissions footprint of electrolysis can be lower than technologies that produce hydrogen from fossil fuels (e.g. steam reforming). Maximizing the electrical efficiency and minimizing the material cost of electrolysis is a key research problem in contemporary chemical engineering, electrochemistry, and materials science.",
+  "url": "https://en.wikipedia.org/wiki/Electrolysis_of_water",
+  "revision": "1385959118"
+ },
+ {
+  "lang": "en",
+  "title": "Proton exchange membrane electrolysis",
+  "wikidata": "Q17105319",
+  "description": "Technology for splitting water molecules",
+  "extract": "Proton exchange membrane (PEM) electrolysis is the electrolysis of water in a cell equipped with a solid polymer electrolyte (SPE) that is responsible for the conduction of protons, separation of product gases, and electrical insulation of the electrodes. The PEM electrolyzer was introduced to overcome the issues of partial load, low current density, and low pressure operation currently plaguing the alkaline electrolyzer. It involves a proton-exchange membrane.",
+  "url": "https://en.wikipedia.org/wiki/Proton_exchange_membrane_electrolysis",
+  "revision": "1383788910"
+ },
+ {
+  "lang": "en",
+  "title": "Solid_oxide_electrolyzer_cell",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "en",
+  "title": "Alkaline water electrolysis",
+  "wikidata": "Q16002538",
+  "description": "Type of electrolyzer",
+  "extract": "Alkaline water electrolysis is a type of electrolysis that is characterized by having two electrodes operating in a liquid alkaline electrolyte. Commonly, a solution of potassium hydroxide (KOH) or sodium hydroxide (NaOH) at 25-40 wt% is used. These electrodes are separated by a diaphragm, separating the product gases and transporting the hydroxide ions (OH−) from one electrode to the other. A recent comparison showed that state-of-the-art nickel based water electrolysers with alkaline electrolytes lead to competitive or even better efficiencies than acidic polymer electrolyte membrane water electrolysis with platinum group metal based electrocatalysts.",
+  "url": "https://en.wikipedia.org/wiki/Alkaline_water_electrolysis",
+  "revision": "1372608352"
+ },
+ {
+  "lang": "en",
+  "title": "Anion exchange membrane electrolysis",
+  "wikidata": "Q116799159",
+  "description": "Splitting of water using a semipermeable membrane",
+  "extract": "Anion exchange membrane (AEM) electrolysis is the electrolysis of water that utilises a semipermeable membrane that conducts hydroxide ions (OH−) called an anion exchange membrane. Like a proton-exchange membrane (PEM), the membrane separates the products, provides electrical insulation between electrodes, and conducts ions. Unlike PEM, AEM conducts hydroxide ions. AEM electrolysis is still in the early research and development stage, while alkaline water electrolysis is mature and PEM electrolysis is in the commercial stage. There is less academic literature on pure-water fed AEM electrolysers compared to the usage of KOH solution.\nOne advantage of AEM water electrolysis is that a high-cost noble metal catalyst is not required, low-cost transition metal catalyst can be used instead. AEM electrolysis is similar to alkaline water electrolysis, which uses a non-ion-selective separator instead of an anion-exchange membrane.",
+  "url": "https://en.wikipedia.org/wiki/Anion_exchange_membrane_electrolysis",
+  "revision": "1384630650"
+ },
+ {
+  "lang": "en",
+  "title": "Green hydrogen",
+  "wikidata": "Q99513382",
+  "description": "Hydrogen produced by renewable energy",
+  "extract": "Green hydrogen (GH2 or GH2) is hydrogen produced by the electrolysis of water using renewable electricity. Production of green hydrogen causes significantly lower greenhouse gas emissions than production of grey hydrogen, which is derived from fossil fuels without carbon capture.",
+  "url": "https://en.wikipedia.org/wiki/Green_hydrogen",
+  "revision": "1388336076"
+ },
+ {
+  "lang": "en",
+  "title": "Hydrogen production",
+  "wikidata": "Q1929999",
+  "description": "Industrial production of molecular hydrogen",
+  "extract": "Hydrogen gas is produced by several industrial methods. Nearly all of the world's current supply of hydrogen is created from fossil fuels. Most hydrogen is gray hydrogen made through steam methane reforming. In this process, hydrogen is produced from a chemical reaction between steam and methane, the main component of natural gas. Producing one tonne of hydrogen through this process emits 6.6–9.3 tonnes of carbon dioxide. When carbon capture and storage is used to remove a large fraction of these emissions, the product is known as blue hydrogen.",
+  "url": "https://en.wikipedia.org/wiki/Hydrogen_production",
+  "revision": "1386699635"
+ },
+ {
+  "lang": "en",
+  "title": "Hydrogen economy",
+  "wikidata": "Q478859",
+  "description": "Using hydrogen to decarbonize more sectors",
+  "extract": "The hydrogen economy is a term for the role hydrogen as an energy carrier to complement electricity as part of a long-term option to reduce emissions of greenhouse gases. The aim is to reduce emissions where cheaper and more energy-efficient clean solutions are not available. In this context, hydrogen economy encompasses the production of hydrogen and the use of hydrogen in ways that contribute to phasing-out fossil fuels and limiting climate change.",
+  "url": "https://en.wikipedia.org/wiki/Hydrogen_economy",
+  "revision": "1388806268"
+ },
+ {
+  "lang": "en",
+  "title": "Iridium",
+  "wikidata": "Q877",
+  "description": "Chemical element with atomic number 77 (Ir)",
+  "extract": "Iridium is a chemical element; it has the symbol Ir and atomic number 77. This very hard, brittle, silvery-white transition metal of the platinum group is considered the second-densest naturally occurring metal, with a density of 22.56 g/cm3 (0.815 lb/cu in) as defined by experimental X-ray crystallography. 191Ir and 193Ir are the only two naturally occurring isotopes of iridium, as well as the only stable isotopes; the latter is the more abundant. It is one of the most corrosion-resistant metals, even at temperatures as high as 2,000 °C (3,600 °F).",
+  "url": "https://en.wikipedia.org/wiki/Iridium",
+  "revision": "1382710508"
+ },
+ {
+  "lang": "en",
+  "title": "Platinum",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "en",
+  "title": "Nickel",
+  "wikidata": "Q744",
+  "description": "Chemical element with atomic number 28 (Ni)",
+  "extract": "Nickel is a chemical element; it has symbol Ni and atomic number 28. It is a silvery-white lustrous metal with a slight golden tinge. Nickel is a hard and ductile transition metal. Pure nickel is chemically reactive, but large pieces are slow to react with air under standard conditions because a passivation layer of nickel oxide that prevents further corrosion forms on the surface. Even so, pure native nickel is found in Earth's crust only in tiny amounts, usually in ultramafic rocks, and in the interiors of larger nickel–iron meteorites that were not exposed to oxygen when outside Earth's atmosphere.",
+  "url": "https://en.wikipedia.org/wiki/Nickel",
+  "revision": "1385550589"
+ },
+ {
+  "lang": "en",
+  "title": "Haber_process",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "en",
+  "title": "Power-to-gas",
+  "wikidata": "Q12646543",
+  "description": "Process to convert electric power into hydrogen or methane",
+  "extract": "Power-to-gas is a technical process that uses electric power to produce a gaseous fuel, sometimes referred to as an electrofuel.",
+  "url": "https://en.wikipedia.org/wiki/Power-to-gas",
+  "revision": "1379984109"
+ },
+ {
+  "lang": "en",
+  "title": "Direct reduced iron",
+  "wikidata": "Q1313218",
+  "description": "Iron metal made from ore without a blast furnace",
+  "extract": "Direct reduced iron (DRI), also called sponge iron, is produced from the direct reduction of iron ore into iron by a reducing gas which contains carbon or hydrogen. When hydrogen is used as the reducing gas, no carbon dioxide is produced. Many ores are suitable for direct reduction.",
+  "url": "https://en.wikipedia.org/wiki/Direct_reduced_iron",
+  "revision": "1380722388"
+ },
+ {
+  "lang": "de",
+  "title": "Elektrolyse_von_Wasser",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "de",
+  "title": "PEM-Elektrolyse",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "de",
+  "title": "Alkalische_Elektrolyse",
+  "error": "HTTP Error 404: Not Found"
+ },
+ {
+  "lang": "de",
+  "title": "Hochtemperaturelektrolyse",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "de",
+  "title": "Grüner Wasserstoff",
+  "wikidata": "Q99513382",
+  "description": "durch Wasserelektrolyse aus erneuerbaren Energien gewonnen",
+  "extract": "Der umgangssprachliche Begriff grüner Wasserstoff bezeichnet Wasserstoff, der mittels Wasserelektrolyse oder aus biogenen Quellen (Bio-to-X-Technologie) aus erneuerbaren Energien gewonnen wurde. Grüner Wasserstoff gilt als umweltfreundliche, klimaneutrale Möglichkeit der Wasserstoffgewinnung. Perspektivisch soll damit unter anderem per Sektorenkopplung fossile Energie ersetzt werden.",
+  "url": "https://de.wikipedia.org/wiki/Gr%C3%BCner_Wasserstoff",
+  "revision": "272466109"
+ },
+ {
+  "lang": "de",
+  "title": "Wasserstoffherstellung",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "de",
+  "title": "Wasserstoffwirtschaft",
+  "wikidata": "Q478859",
+  "description": "Konzept einer Energiewirtschaft, die hauptsächlich oder ausschließlich Wasserstoff als Energieträger verwendet",
+  "extract": "Eine Wasserstoffwirtschaft bezeichnet ein Konzept einer Energiewirtschaft, das die Nutzung von Wasserstoff als Energieträger zur Speicherung und Versorgung verschiedener Sektoren vorsieht.",
+  "url": "https://de.wikipedia.org/wiki/Wasserstoffwirtschaft",
+  "revision": "272694186"
+ },
+ {
+  "lang": "de",
+  "title": "Iridium",
+  "wikidata": "Q877",
+  "description": "chemisches Element mit dem Symbol Ir und der Ordnungszahl 77",
+  "extract": "Iridium ist ein chemisches Element mit dem Symbol Ir und der Ordnungszahl 77. Es zählt zu den Übergangsmetallen, im Periodensystem steht es in der Gruppe 9 oder Cobaltgruppe. Das sehr schwere, harte, spröde, silber-weiß glänzende Edelmetall aus der Gruppe der Platinmetalle gilt als das korrosionsbeständigste Element. Iridium wird unterhalb 0,11 Kelvin supraleitend.",
+  "url": "https://de.wikipedia.org/wiki/Iridium",
+  "revision": "272327360"
+ },
+ {
+  "lang": "de",
+  "title": "Platin",
+  "error": "HTTP Error 429: Too Many Requests"
+ },
+ {
+  "lang": "de",
+  "title": "Nickel",
+  "wikidata": "Q744",
+  "description": "chemisches Element mit dem Symbol Ni und der Ordnungszahl 28",
+  "extract": "Nickel ist ein chemisches Element mit dem Elementsymbol Ni und der Ordnungszahl 28. Es zählt zu den Übergangsmetallen, im Periodensystem steht es nach der älteren Zählweise in der 8. Nebengruppe oder Eisen-Platin-Gruppe, nach der neueren in der Gruppe 10 oder Nickelgruppe.",
+  "url": "https://de.wikipedia.org/wiki/Nickel",
+  "revision": "272713658"
+ },
+ {
+  "lang": "de",
+  "title": "Haber-Bosch-Verfahren",
+  "wikidata": "Q213669",
+  "description": "großindustrielles chemisches Verfahren zur Synthese von Ammoniak",
+  "extract": "Das Haber-Bosch-Verfahren ist ein großindustrielles chemisches Verfahren zur Synthese von Ammoniak. Es ist nach den deutschen Chemikern Fritz Haber und Carl Bosch benannt, die das Verfahren am Anfang des 20. Jahrhunderts entwickelten. Der zentrale Schritt des Verfahrens, die Ammoniaksynthese aus atmosphärischem Stickstoff und Wasserstoff, wird an einem eisenhaltigen Katalysator bei Drücken von etwa 150 bis 350 bar und Temperaturen von etwa 400 bis 500 °C durchgeführt. Als bedeutendes Chemieverfahren mit einem Produktionsausstoß von mehr als 150 Millionen Tonnen im Jahr 2017 deckt es mehr als 99 % der weltweiten Produktion an Ammoniak. Das Verfahren ist für 1,4 % der weltweiten CO₂-Emissionen und ca. 1 % des globalen Energieverbrauchs verantwortlich.",
+  "url": "https://de.wikipedia.org/wiki/Haber-Bosch-Verfahren",
+  "revision": "270342864"
+ },
+ {
+  "lang": "de",
+  "title": "Power-to-Gas",
+  "wikidata": "Q12646543",
+  "description": "chemischer Prozess zur Herstellung von Wasserstoff oder Methan mit Hilfe von elektischer Energie",
+  "extract": "Power-to-Gas ist ein energiewirtschaftliches Konzept zur Herstellung eines Brenngases mittels Wasserelektrolyse. Dieses Brenngas kann zur späteren Verwendung gespeichert werden. Unter anderem kann es als Treibstoff (Power-to-Fuel) oder als chemischer Rohstoff (Power-to-Chemicals) dienen oder zur späteren Rückverstromung in Gaskraftwerken in der Gasinfrastruktur zwischengespeichert werden. Daneben existieren auch Konzepte für integrierte Speicherkraftwerke auf Basis reversibler Brennstoffzellen, die mit Strom-zu-Strom-Speicherwirkungsgraden bis etwa 70 % deutlich höhere Gesamtwirkungsgrade versprechen als bisher existierende Power-to-Gas-Speicherprozesse.",
+  "url": "https://de.wikipedia.org/wiki/Power-to-Gas",
+  "revision": "271264122"
+ }
+]
