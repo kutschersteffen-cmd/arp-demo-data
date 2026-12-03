@@ -1,0 +1,1015 @@
+item,itemLabel,code
+http://www.wikidata.org/entity/Q540912,food industry,10
+http://www.wikidata.org/entity/Q112130150,"processing and preserving of fish, crustaceans and molluscs",10.2
+http://www.wikidata.org/entity/Q607081,textile industry,13
+http://www.wikidata.org/entity/Q29584265,manufacture of leather and related products,15
+http://www.wikidata.org/entity/Q29584267,"manufacture of wood and of products of wood and cork, except furniture; manufacture of articles of straw and plaiting materials",16
+http://www.wikidata.org/entity/Q29584269,manufacture of paper and paper products,17
+http://www.wikidata.org/entity/Q29584270,printing and reproduction of recorded media,18
+http://www.wikidata.org/entity/Q29584273,manufacture of chemicals and chemical products,20
+http://www.wikidata.org/entity/Q29584276,manufacture of rubber and plastic products,22
+http://www.wikidata.org/entity/Q29584277,manufacture of other non-metallic mineral products,23
+http://www.wikidata.org/entity/Q16676045,"manufacture of fabricated metal products, except machinery and equipment",25
+http://www.wikidata.org/entity/Q1957908,manufacture of machinery and equipment,28
+http://www.wikidata.org/entity/Q190117,automotive industry,29
+http://www.wikidata.org/entity/Q29584293,repair and installation of machinery and equipment,33
+http://www.wikidata.org/entity/Q21040870,sewerage,37
+http://www.wikidata.org/entity/Q13377238,building construction,41
+http://www.wikidata.org/entity/Q29584307,wholesale and retail trade and repair of motor vehicles and motorcycles,45
+http://www.wikidata.org/entity/Q29584308,"wholesale trade, except of motor vehicles and motorcycles",46
+http://www.wikidata.org/entity/Q29584310,"retail trade, except of motor vehicles and motorcycles",47
+http://www.wikidata.org/entity/Q29584311,land transport and transport via pipelines,49
+http://www.wikidata.org/entity/Q1757562,air transport,51
+http://www.wikidata.org/entity/Q29584316,warehousing and support activities for transportation,52
+http://www.wikidata.org/entity/Q29584317,postal and courier activities,53
+http://www.wikidata.org/entity/Q29584320,accommodation,55
+http://www.wikidata.org/entity/Q16023725,publishing industry,58
+http://www.wikidata.org/entity/Q29584328,programming and broadcasting activities,60
+http://www.wikidata.org/entity/Q29584334,"financial service activities, except insurance and pension funding",64
+http://www.wikidata.org/entity/Q29584336,"insurance, reinsurance and pension funding, except compulsory social security",65
+http://www.wikidata.org/entity/Q29584349,"other professional, scientific and technical activities",74
+http://www.wikidata.org/entity/Q17325653,employment activities,78
+http://www.wikidata.org/entity/Q112117671,public administration and defence; compulsory social security,84
+http://www.wikidata.org/entity/Q112117676,education,85
+http://www.wikidata.org/entity/Q29584367,residential care activities,87
+http://www.wikidata.org/entity/Q29584375,sports activities and amusement and recreation activities,93
+http://www.wikidata.org/entity/Q29584379,repair of computers and personal and household goods,95
+http://www.wikidata.org/entity/Q29584380,other personal service activities,96
+http://www.wikidata.org/entity/Q29584382,activities of households as employers of domestic personnel,97
+http://www.wikidata.org/entity/Q907703,tobacco industry,12
+http://www.wikidata.org/entity/Q29584272,manufacture of coke and refined petroleum products,19
+http://www.wikidata.org/entity/Q29584274,manufacture of basic pharmaceutical products and pharmaceutical preparations,21
+http://www.wikidata.org/entity/Q29584282,"manufacture of computer, electronic and optical products",26
+http://www.wikidata.org/entity/Q29584284,manufacture of electrical equipment,27
+http://www.wikidata.org/entity/Q29584289,manufacture of other transport equipment,30
+http://www.wikidata.org/entity/Q1957814,furniture construction,31
+http://www.wikidata.org/entity/Q112117648,energy supply,35
+http://www.wikidata.org/entity/Q2401742,telecommunications industry,61
+http://www.wikidata.org/entity/Q29584333,information service activities,63
+http://www.wikidata.org/entity/Q29584337,activities auxiliary to financial services and insurance activities,66
+http://www.wikidata.org/entity/Q112117667,real estate activities,68
+http://www.wikidata.org/entity/Q29584340,legal and accounting activities,69
+http://www.wikidata.org/entity/Q276099,research and development,72
+http://www.wikidata.org/entity/Q29584347,advertising and market research,73
+http://www.wikidata.org/entity/Q29584352,rental and leasing activities,77
+http://www.wikidata.org/entity/Q29584355,"travel agency, tour operator and other reservation service and related activities",79
+http://www.wikidata.org/entity/Q29584358,services to buildings and landscape activities,81
+http://www.wikidata.org/entity/Q29584363,human health activities,86
+http://www.wikidata.org/entity/Q29584368,social work activities without accommodation,88
+http://www.wikidata.org/entity/Q29584868,"creative, arts and entertainment activities",90
+http://www.wikidata.org/entity/Q29584374,gambling and betting activities,92
+http://www.wikidata.org/entity/Q29584378,activities of membership organisations,94
+http://www.wikidata.org/entity/Q29584383,undifferentiated goods- and services-producing activities of private households for own use,98
+http://www.wikidata.org/entity/Q29584257,manufacture of beverages,11
+http://www.wikidata.org/entity/Q29584291,other manufacturing,32
+http://www.wikidata.org/entity/Q2684232,waste disposal,38
+http://www.wikidata.org/entity/Q29584300,remediation activities and other waste management services,39
+http://www.wikidata.org/entity/Q73303844,civil engineering,42
+http://www.wikidata.org/entity/Q29584313,water transport,50
+http://www.wikidata.org/entity/Q100319301,"motion picture, video and television programme production, sound recording and music publishing activities",59
+http://www.wikidata.org/entity/Q29584341,Activities of head offices; management consultancy activities,70
+http://www.wikidata.org/entity/Q29584343,architectural and engineering activities; technical testing and analysis,71
+http://www.wikidata.org/entity/Q1114819,veterinary activities,75
+http://www.wikidata.org/entity/Q29584356,security and investigation activities,80
+http://www.wikidata.org/entity/Q29584359,"office administrative, office support and other business support activities",82
+http://www.wikidata.org/entity/Q29584263,manufacture of wearing apparel,14
+http://www.wikidata.org/entity/Q29584493,manufacture of basic pharmaceutical products,21.1
+http://www.wikidata.org/entity/Q123516443,MEGAPORT,2222
+http://www.wikidata.org/entity/Q29584279,manufacture of basic metals,24
+http://www.wikidata.org/entity/Q29584608,"Manufacture of electric motors, generators, transformers and electricidistribution and control apparatus",27.1
+http://www.wikidata.org/entity/Q474883,"water collection, treatment and supply",36
+http://www.wikidata.org/entity/Q29584331,"computer programming, consultancy and related activities",62
+http://www.wikidata.org/entity/Q100252087,accommodation and food service activities,I
+http://www.wikidata.org/entity/Q29584305,specialised construction activities,43
+http://www.wikidata.org/entity/Q112117635,activities of extraterritorial organizations and bodies,99
+http://www.wikidata.org/entity/Q1945600,mining industry,B
+http://www.wikidata.org/entity/Q29584371,"libraries, archives, museums and other cultural activities",91
+http://www.wikidata.org/entity/Q112115978,food and beverage service activities,56
+http://www.wikidata.org/entity/Q29584234,"arts, entertainment and recreation",R
+http://www.wikidata.org/entity/Q29584447,preparation and spinning of textile fibres,13.1
+http://www.wikidata.org/entity/Q29584233,human health and social work activities,Q
+http://www.wikidata.org/entity/Q123516455,DAY AND NIGHT LTD,1072
+http://www.wikidata.org/entity/Q29584460,manufacture of footwear,15.2
+http://www.wikidata.org/entity/Q29584691,Sale of motor vehicle parts and accessories,45.3
+http://www.wikidata.org/entity/Q29584467,"manufacture of pulp, paper and paperboard",17.1
+http://www.wikidata.org/entity/Q29584220,transportation and storage,H
+http://www.wikidata.org/entity/Q16638398,mining of metal ores,07
+http://www.wikidata.org/entity/Q29584753,"publishing of books, periodicals and other publishing activities",58.1
+http://www.wikidata.org/entity/Q29584228,administrative and support service activities,N
+http://www.wikidata.org/entity/Q29584207,"agriculture, forestry and fishing",A
+http://www.wikidata.org/entity/Q22078222,Newlight Technologies,2110
+http://www.wikidata.org/entity/Q29584705,retail sale in non-specialised stores,47.1
+http://www.wikidata.org/entity/Q29584626,manufacture of metal forming machinery and machine tools,28.4
+http://www.wikidata.org/entity/Q29584218,wholesale and retail trade; repair of motor vehicles and motorcycles,G
+http://www.wikidata.org/entity/Q17493662,"professional, scientific and technical activities",M
+http://www.wikidata.org/entity/Q29584231,education,P
+http://www.wikidata.org/entity/Q29584505,"manufacture of cement, lime and plaster",23.5
+http://www.wikidata.org/entity/Q29584595,manufacture of communication equipment,26.3
+http://www.wikidata.org/entity/Q29584748,restaurants and mobile food service activities (NACE 56.1),56.1
+http://www.wikidata.org/entity/Q187939,industrial manufacturing,C
+http://www.wikidata.org/entity/Q385378,construction,F
+http://www.wikidata.org/entity/Q29584338,real estate activities,L
+http://www.wikidata.org/entity/Q29584589,manufacture of other fabricated metal products,25.9
+http://www.wikidata.org/entity/Q29584785,Real estate activities on a fee or contract basis,68.3
+http://www.wikidata.org/entity/Q29584654,"Repair of fabricated metal products, machinery and equipment",33.1
+http://www.wikidata.org/entity/Q29584427,processing and preserving of meat and production of meat products,10.1
+http://www.wikidata.org/entity/Q18218474,forestry and logging,02
+http://www.wikidata.org/entity/Q29585236,"Manufacture of tubes, pipes, hollow profiles and related fittings, of steel",24.2
+http://www.wikidata.org/entity/Q29584744,hotels and similar accommodation,55.1
+http://www.wikidata.org/entity/Q29585741,research and experimental development on natural sciences and engineering,72.1
+http://www.wikidata.org/entity/Q29584433,manufacture of vegetable and animal oils and fats,10.4
+http://www.wikidata.org/entity/Q29584242,"crop and animal production, hunting and related service activities",01
+http://www.wikidata.org/entity/Q29584850,higher education,85.4
+http://www.wikidata.org/entity/Q112122200,manufacture of beverages,11.0
+http://www.wikidata.org/entity/Q29584659,Manufacture of gas; distribution of gaseous fuels through mains,35.2
+http://www.wikidata.org/entity/Q123458553,COFACE BULGARIA,6920
+http://www.wikidata.org/entity/Q1341477,energy supply,D
+http://www.wikidata.org/entity/Q123516284,VELEVI FARMA,4646
+http://www.wikidata.org/entity/Q29584761,satellite telecommunications activities,61.3
+http://www.wikidata.org/entity/Q29584832,office administrative and support activities,82.1
+http://www.wikidata.org/entity/Q29584214,"water supply; sewerage, waste management and remediation activities",E
+http://www.wikidata.org/entity/Q100263230,financial and insurance activities,K
+http://www.wikidata.org/entity/Q28778386,fishing and aquaculture,03
+http://www.wikidata.org/entity/Q29584497,manufacture of plastics products,22.2
+http://www.wikidata.org/entity/Q29584628,manufacture of other special-purpose machinery,28.9
+http://www.wikidata.org/entity/Q112130305,advertising,73.1
+http://www.wikidata.org/entity/Q110137891,university education,85.3
+http://www.wikidata.org/entity/Q112122678,Q112122678,15.20
+http://www.wikidata.org/entity/Q29584612,manufacture of wiring and wiring devices,27.3
+http://www.wikidata.org/entity/Q29584707,"retail sale of food, beverages and tobacco in specialised stores",47.2
+http://www.wikidata.org/entity/Q29584751,beverage serving activities,56.3
+http://www.wikidata.org/entity/Q29584604,Manufacture of optical instruments and photographic equipment,26.7
+http://www.wikidata.org/entity/Q29584118,activities of extraterritorial organizations and bodies,U
+http://www.wikidata.org/entity/Q112130300,legal consulting,69.1
+http://www.wikidata.org/entity/Q1256657,information and communication,J
+http://www.wikidata.org/entity/Q29584498,manufacture of glass and glass products,23.1
+http://www.wikidata.org/entity/Q29584622,manufacture of general -- purpose machinery,28.1
+http://www.wikidata.org/entity/Q109937225,sea and coastal passenger water transport,50.1
+http://www.wikidata.org/entity/Q29584484,manufacture of pesticides and other agrochemical products,20.2
+http://www.wikidata.org/entity/Q29584851,other education,85.5
+http://www.wikidata.org/entity/Q29584607,Manufacture of magnetic and optical media,26.8
+http://www.wikidata.org/entity/Q29584669,Waste treatment and disposal,38.2
+http://www.wikidata.org/entity/Q29584757,radio broadcasting,60.1
+http://www.wikidata.org/entity/Q29584236,other service activities,S
+http://www.wikidata.org/entity/Q1326594,"electric power generation, transmission and distribution",35.1
+http://www.wikidata.org/entity/Q112130189,weaving of textiles,13.2
+http://www.wikidata.org/entity/Q29584681,demolition and site preparation,43.1
+http://www.wikidata.org/entity/Q29584254,mining support service activities,09
+http://www.wikidata.org/entity/Q29584494,manufacture of pharmaceutical preparations,21.2
+http://www.wikidata.org/entity/Q29584591,Manufacture of electronic components and boards,26.1
+http://www.wikidata.org/entity/Q29584767,monetary intermediation,64.1
+http://www.wikidata.org/entity/Q29584883,repair of computers and communication equipment,95.1
+http://www.wikidata.org/entity/Q695829,real estate development,41.10
+http://www.wikidata.org/entity/Q29584450,finishing of textiles,13.3
+http://www.wikidata.org/entity/Q29584496,manufacture of rubber products,22.1
+http://www.wikidata.org/entity/Q29584581,"manufacture of tanks, reservoirs and containers of metal",25.2
+http://www.wikidata.org/entity/Q112130176,manufacture of dairy products,10.5
+http://www.wikidata.org/entity/Q29584507,"manufacture of articles of concrete, cement and plaster",23.6
+http://www.wikidata.org/entity/Q29584603,"Manufacture of irradiation, electromedical and electrotherapeutic equipment",26.6
+http://www.wikidata.org/entity/Q29584677,construction of roads and railways,42.1
+http://www.wikidata.org/entity/Q29584777,pension funding,65.3
+http://www.wikidata.org/entity/Q29584781,buying and selling of own real estate (NACE 68.1),68.1
+http://www.wikidata.org/entity/Q29584453,"manufacture of wearing apparel, except fur apparel",14.1
+http://www.wikidata.org/entity/Q112130195,manufacture of coke oven products,19.1
+http://www.wikidata.org/entity/Q29584860,"residential care activities for mental retardation, mental health and substance abuse",87.2
+http://www.wikidata.org/entity/Q29584788,"accounting, bookkeeping and auditing activities; tax consultancy",69.2
+http://www.wikidata.org/entity/Q29584476,printing and service activities related to printing,18.1
+http://www.wikidata.org/entity/Q29584482,"manufacture of basic chemicals, fertilisers and nitrogen compounds, plastics and synthetic rubber in primary forms",20.1
+http://www.wikidata.org/entity/Q29584878,"activities of business, employers and professional membership organisations",94.1
+http://www.wikidata.org/entity/Q29584510,"cutting, shaping and finishing of stone",23.7
+http://www.wikidata.org/entity/Q29584688,Sale of motor vehicles,45.1
+http://www.wikidata.org/entity/Q29584858,residential nursing care activities,87.1
+http://www.wikidata.org/entity/Q29584635,manufacture of railway locomotives and rolling stock (NACE 30.2),30.2
+http://www.wikidata.org/entity/Q1324934,waste collection,38.1
+http://www.wikidata.org/entity/Q29584474,manufacture of articles of paper and paperboard,17.2
+http://www.wikidata.org/entity/Q29584585,"Forging, pressing, stamping and roll-forming of metal; powder metallurgy",25.5
+http://www.wikidata.org/entity/Q29584676,construction of residential and non-residential buildings (NACE 41.2),41.2
+http://www.wikidata.org/entity/Q29584841,provision of services to the community as a whole,84.2
+http://www.wikidata.org/entity/Q29584238,activities of households as employers; undifferentiated goods- and services-producing activities of households for own use,T
+http://www.wikidata.org/entity/Q29584755,"motion picture, video and television programme activities",59.1
+http://www.wikidata.org/entity/Q29585356,building of ships and boats,30.1
+http://www.wikidata.org/entity/Q29584253,other mining and quarrying,08
+http://www.wikidata.org/entity/Q29584615,manufacture of electric lighting equipment,27.4
+http://www.wikidata.org/entity/Q29584758,television programming and broadcasting activities,60.2
+http://www.wikidata.org/entity/Q29585035,Manufacture of wine from grape,11.02
+http://www.wikidata.org/entity/Q112130247,insurance,65.1
+http://www.wikidata.org/entity/Q2055808,passenger air transport,51.1
+http://www.wikidata.org/entity/Q29584791,architectural and engineering activities and related technical consultancy,71.1
+http://www.wikidata.org/entity/Q29584861,Residential care activities for the elderly and disabled,87.3
+http://www.wikidata.org/entity/Q29584586,Treatment and coating of metals; machining,25.6
+http://www.wikidata.org/entity/Q29584759,Wired telecommunications activities,61.1
+http://www.wikidata.org/entity/Q29584518,manufacture of other products of first processing of steel,24.3
+http://www.wikidata.org/entity/Q29584639,Manufacture of military fighting vehicles,30.4
+http://www.wikidata.org/entity/Q29584742,postal activities under universal service obligation,53.1
+http://www.wikidata.org/entity/Q29584853,educational support activities,85.6
+http://www.wikidata.org/entity/Q29584457,manufacture of knitted and crocheted apparel,14.3
+http://www.wikidata.org/entity/Q29584464,"manufacture of products of wood, cork, straw and plaiting materials",16.2
+http://www.wikidata.org/entity/Q29585139,Reproduction of recorded media,18.2
+http://www.wikidata.org/entity/Q29584884,repair of personal and household goods,95.2
+http://www.wikidata.org/entity/Q29584230,public administration and defence; compulsory social security,O
+http://www.wikidata.org/entity/Q29584463,sawmilling and planing of wood (NACE 16.1),16.1
+http://www.wikidata.org/entity/Q29584797,market research and public opinion polling,73.2
+http://www.wikidata.org/entity/Q29584864,social work activities without accommodation for the elderly and disabled,88.1
+http://www.wikidata.org/entity/Q29584456,manufacture of articles of fur,14.2
+http://www.wikidata.org/entity/Q29584437,manufacture of bakery and farinaceous products,10.7
+http://www.wikidata.org/entity/Q29584874,sports activities,93.1
+http://www.wikidata.org/entity/Q29584684,"Electrical, plumbing and other construction installation activities",43.2
+http://www.wikidata.org/entity/Q29584694,wholesale on a fee or contract basis,46.1
+http://www.wikidata.org/entity/Q29585145,manufacture of refined petroleum products,19.2
+http://www.wikidata.org/entity/Q29584660,steam and air conditioning supply,35.3
+http://www.wikidata.org/entity/Q29584826,investigation activities,80.3
+http://www.wikidata.org/entity/Q29584645,"manufacture of jewellery, bijouterie and related articles",32.1
+http://www.wikidata.org/entity/Q29584807,Renting and leasing of motor vehicles,77.1
+http://www.wikidata.org/entity/Q29584769,activities of holding companies,64.2
+http://www.wikidata.org/entity/Q29584778,"Activities auxiliary to financial services, except insurance and pension funding",66.1
+http://www.wikidata.org/entity/Q29585081,Tanning and dressing of leather; dressing and dyeing of fur,15.11
+http://www.wikidata.org/entity/Q29584794,Research and experimental development on social sciences and humanities,72.2
+http://www.wikidata.org/entity/Q29584459,"tanning and dressing of leather; manufacture of luggage, handbags, saddlery and harness; dressing and dyeing of fur",15.1
+http://www.wikidata.org/entity/Q29584629,manufacture of motor vehicles,29.1
+http://www.wikidata.org/entity/Q29584760,Wireless telecommunications activities,61.2
+http://www.wikidata.org/entity/Q29584800,specialised design activities,74.1
+http://www.wikidata.org/entity/Q29584743,other postal and courier activities,53.2
+http://www.wikidata.org/entity/Q29584730,sea and coastal freight water transport (NACE 50.2),50.2
+http://www.wikidata.org/entity/Q29584610,Manufacture of batteries and accumulators,27.2
+http://www.wikidata.org/entity/Q29584689,maintenance and repair of motor vehicles,45.2
+http://www.wikidata.org/entity/Q29584739,warehousing and storage (NACE 52.1),52.1
+http://www.wikidata.org/entity/Q29584750,event catering and other food service activities,56.2
+http://www.wikidata.org/entity/Q29584625,manufacture of agricultural and forestry machinery,28.3
+http://www.wikidata.org/entity/Q29584746,"camping grounds, recreational vehicle parks and trailer parks",55.3
+http://www.wikidata.org/entity/Q29584678,construction of utility projects,42.2
+http://www.wikidata.org/entity/Q29584576,manufacture of basic precious and other non-ferrous metals,24.4
+http://www.wikidata.org/entity/Q29584823,private security activities,80.1
+http://www.wikidata.org/entity/Q29584789,activities of head offices,70.1
+http://www.wikidata.org/entity/Q112130318,compulsory social security activities,84.3
+http://www.wikidata.org/entity/Q112130211,materials recovery,38.3
+http://www.wikidata.org/entity/Q29584754,software publishing,58.2
+http://www.wikidata.org/entity/Q29584616,manufacture of domestic appliances,27.5
+http://www.wikidata.org/entity/Q29584632,Manufacture of parts and accessories for motor vehicles,29.3
+http://www.wikidata.org/entity/Q29584784,renting and operating of own or leased real estate (NACE 68.2),68.2
+http://www.wikidata.org/entity/Q1191982,mariculture,0321
+http://www.wikidata.org/entity/Q12089268,extraction of crude petroleum and natural gas,06
+http://www.wikidata.org/entity/Q29584436,"manufacture of grain mill products, starches and starch products",10.6
+http://www.wikidata.org/entity/Q29584756,sound recording and music publishing activities,59.2
+http://www.wikidata.org/entity/Q29584817,travel agency and tour operator activities,79.1
+http://www.wikidata.org/entity/Q112130253,reinsurance,65.2
+http://www.wikidata.org/entity/Q29584779,activities auxiliary to insurance and pension funding,66.2
+http://www.wikidata.org/entity/Q29585739,Research and experimental development on biotechnology,72.11
+http://www.wikidata.org/entity/Q29584733,Inland freight water transport,50.4
+http://www.wikidata.org/entity/Q29584845,pre-primary education,85.1
+http://www.wikidata.org/entity/Q29584801,photographic activities,74.2
+http://www.wikidata.org/entity/Q29584578,casting of metals,24.5
+http://www.wikidata.org/entity/Q29584592,Herstellung von Datenverarbeitungsgeräten und peripheren Geräten,26.2
+http://www.wikidata.org/entity/Q112117881,mining of coal and lignite,05
+http://www.wikidata.org/entity/Q29585235,Manufacture of basic iron and steel and of ferro-alloys,24.1
+http://www.wikidata.org/entity/Q29584619,manufacture of other electrical equipment,27.9
+http://www.wikidata.org/entity/Q29584685,building completion and finishing,43.3
+http://www.wikidata.org/entity/Q112122675,weaving of textiles,13.20
+http://www.wikidata.org/entity/Q29584732,Inland passenger water transport,50.3
+http://www.wikidata.org/entity/Q29584602,"manufacture of instruments and appliances for measuring, testing and navigation; watches and clocks",26.5
+http://www.wikidata.org/entity/Q29584704,non-specialised wholesale trade,46.9
+http://www.wikidata.org/entity/Q29584631,manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers,29.2
+http://www.wikidata.org/entity/Q110137500,primary education,85.2
+http://www.wikidata.org/entity/Q29584824,security systems service activities,80.2
+http://www.wikidata.org/entity/Q29584856,medical and dental practice activities,86.2
+http://www.wikidata.org/entity/Q29584770,"trusts, funds and similar financial entities",64.3
+http://www.wikidata.org/entity/Q29584501,manufacture of refractory products,23.2
+http://www.wikidata.org/entity/Q29584582,"manufacture of steam generators, except central heating hot water boilers",25.3
+http://www.wikidata.org/entity/Q29584588,"manufacture of cutlery, tools and general hardware",25.7
+http://www.wikidata.org/entity/Q29584839,administration of the State and the economic and social policy of the community,84.1
+http://www.wikidata.org/entity/Q29584431,processing and preserving of fruit and vegetables,10.3
+http://www.wikidata.org/entity/Q29584624,manufacture of other general-purpose machinery,28.2
+http://www.wikidata.org/entity/Q29584640,Manufacture of transport equipment,30.9
+http://www.wikidata.org/entity/Q29585076,manufacture of knitted and crocheted hosiery,14.31
+http://www.wikidata.org/entity/Q29584648,manufacture of sports goods,32.3
+http://www.wikidata.org/entity/Q29584765,"Data processing, hosting and related activities; web portals",63.1
+http://www.wikidata.org/entity/Q29584674,development of building projects,41.1
+http://www.wikidata.org/entity/Q2550708,activities of employment placement agencies,78.1
+http://www.wikidata.org/entity/Q29585021,processing of tea and coffee,10.83
+http://www.wikidata.org/entity/Q112122674,Q112122674,13.10
+http://www.wikidata.org/entity/Q29584827,combined facilities support activities,81.1
+http://www.wikidata.org/entity/Q29584579,manufacture of structural metal products,25.1
+http://www.wikidata.org/entity/Q29584599,Manufacture of consumer electronics,26.4
+http://www.wikidata.org/entity/Q29585569,"retail sale of bread, cakes, flour confectionery and sugar confectionery in specialised stores",47.24
+http://www.wikidata.org/entity/Q29584148,undifferentiated service-producing activities of private households for own use,98.2
+http://www.wikidata.org/entity/Q29584583,manufacture of weapons and ammunition,25.4
+http://www.wikidata.org/entity/Q29584896,growing of rice,01.12
+http://www.wikidata.org/entity/Q112128860,electric power production,35.11
+http://www.wikidata.org/entity/Q1191982,mariculture,03.21
+http://www.wikidata.org/entity/Q29585436,Construction of bridges and tunnels,42.13
+http://www.wikidata.org/entity/Q29585169,Manufacture of explosives,20.51
+http://www.wikidata.org/entity/Q29585242,Cold forming or folding,24.33
+http://www.wikidata.org/entity/Q112122389,"computer programming, consultancy and related activities",62.0
+http://www.wikidata.org/entity/Q112122394,veterinary activities,75.0
+http://www.wikidata.org/entity/Q112122445,"creative, artistic and performing activities",90.0
+http://www.wikidata.org/entity/Q112122494,gambling and betting activities,92.0
+http://www.wikidata.org/entity/Q112122498,other personal service activities,96.0
+http://www.wikidata.org/entity/Q112122541,activities of households as employers of domestic staff,97.0
+http://www.wikidata.org/entity/Q112122507,activities of extraterritorial organisations and bodies,99.0
+http://www.wikidata.org/entity/Q29585366,manufacture of office and shop furniture,31.01
+http://www.wikidata.org/entity/Q29584816,other human resources provision,78.3
+http://www.wikidata.org/entity/Q112122212,manufacture of tobacco products,12.0
+http://www.wikidata.org/entity/Q29586106,repair of furniture and home furnishings,95.24
+http://www.wikidata.org/entity/Q29585374,manufacture of jewellery and related articles,32.12
+http://www.wikidata.org/entity/Q29585376,Manufacture of imitation jewellery and related articles,32.13
+http://www.wikidata.org/entity/Q1894248,coining,32.11
+http://www.wikidata.org/entity/Q29584810,"Renting and leasing of other machinery, equipment and tangible goods",77.3
+http://www.wikidata.org/entity/Q29585954,general public administration activities,84.11
+http://www.wikidata.org/entity/Q29585958,defence activities,84.22
+http://www.wikidata.org/entity/Q29584854,hospital activities (NACE 86.1),86.1
+http://www.wikidata.org/entity/Q112122809,activity of hospitals,86.10
+http://www.wikidata.org/entity/Q29586050,Activities of business and employers membership organisations,94.11
+http://www.wikidata.org/entity/Q29584188,undifferentiated goods-producing activities of private households for own use,98.1
+http://www.wikidata.org/entity/Q29584804,"other professional, scientific and technical activities n.e.c.",74.9
+http://www.wikidata.org/entity/Q112122800,investigation activities,80.30
+http://www.wikidata.org/entity/Q29584831,landscape service activities,81.3
+http://www.wikidata.org/entity/Q29585945,combined office administrative service activities,82.11
+http://www.wikidata.org/entity/Q112122803,Q112122803,82.20
+http://www.wikidata.org/entity/Q29585957,foreign affairs,84.21
+http://www.wikidata.org/entity/Q29584857,other human health activities,86.9
+http://www.wikidata.org/entity/Q29584866,other social work activities without accommodation,88.9
+http://www.wikidata.org/entity/Q29584814,temporary employment agency activities,78.2
+http://www.wikidata.org/entity/Q29584820,other reservation service and related activities,79.9
+http://www.wikidata.org/entity/Q29586056,activities of professional membership organisations,94.12
+http://www.wikidata.org/entity/Q29585955,"regulation of the activities of providing health care, education, cultural services and other social services, excluding social security",84.12
+http://www.wikidata.org/entity/Q112122791,specialised design activities,74.10
+http://www.wikidata.org/entity/Q29585942,other building and industrial cleaning activities,81.22
+http://www.wikidata.org/entity/Q1522168,justice and judicial activities,84.23
+http://www.wikidata.org/entity/Q29585960,public order and safety activities,84.24
+http://www.wikidata.org/entity/Q29584811,"Leasing of intellectual property and similar products, except copyrighted works",77.4
+http://www.wikidata.org/entity/Q29585943,other cleaning activities,81.29
+http://www.wikidata.org/entity/Q29584835,Activities of call centres,82.2
+http://www.wikidata.org/entity/Q29584792,Technical testing and analysis,71.2
+http://www.wikidata.org/entity/Q29584808,renting and leasing of personal and household goods,77.2
+http://www.wikidata.org/entity/Q29585933,tour operator activities,79.12
+http://www.wikidata.org/entity/Q140391682,Grupperejsebureauet,79.12
+http://www.wikidata.org/entity/Q112122801,combined facilities support activities,81.10
+http://www.wikidata.org/entity/Q112122679,sawmilling and planing of wood,16.10
+http://www.wikidata.org/entity/Q29585100,Manufacture of pulp,17.11
+http://www.wikidata.org/entity/Q29585103,manufacture of paper and paperboard,17.12
+http://www.wikidata.org/entity/Q29585125,printing of newspapers,18.11
+http://www.wikidata.org/entity/Q29585149,manufacture of dyes and pigments,20.12
+http://www.wikidata.org/entity/Q29585181,manufacture of rubber tyres and tubes; retreading and rebuilding of rubber tyres,22.11
+http://www.wikidata.org/entity/Q29585146,manufacture of industrial gases,20.11
+http://www.wikidata.org/entity/Q112122685,manufacture of basic pharmaceutical products,21.10
+http://www.wikidata.org/entity/Q29585193,manufacture of flat glass,23.11
+http://www.wikidata.org/entity/Q29585194,shaping and processing of flat glass,23.12
+http://www.wikidata.org/entity/Q112122689,Q112122689,24.10
+http://www.wikidata.org/entity/Q29585166,"manufacture of soap and detergents, cleaning and polishing preparations",20.41
+http://www.wikidata.org/entity/Q29585167,manufacture of perfumes and toilet preparations,20.42
+http://www.wikidata.org/entity/Q29585170,manufacture of glues,20.52
+http://www.wikidata.org/entity/Q29584439,manufacture of other food products,10.8
+http://www.wikidata.org/entity/Q29585991,dental practice activities,86.23
+http://www.wikidata.org/entity/Q29584994,processing and preserving of poultry meat,10.12
+http://www.wikidata.org/entity/Q29584996,production of meat and poultry meat products,10.13
+http://www.wikidata.org/entity/Q112122673,"processing and preserving of fish, crustaceans and molluscs",10.20
+http://www.wikidata.org/entity/Q112122686,Q112122686,21.20
+http://www.wikidata.org/entity/Q29584502,manufacture of clay building materials,23.3
+http://www.wikidata.org/entity/Q29584504,manufacture of other porcelain and ceramic products,23.4
+http://www.wikidata.org/entity/Q29585396,repair and maintenance of aircraft and spacecraft,33.16
+http://www.wikidata.org/entity/Q29585393,repair and maintenance of ships and boats,33.15
+http://www.wikidata.org/entity/Q112122722,installation of industrial machinery and equipment,33.20
+http://www.wikidata.org/entity/Q29585390,Repair of electronic and optical equipment,33.13
+http://www.wikidata.org/entity/Q29585399,repair of other equipment,33.19
+http://www.wikidata.org/entity/Q29585078,Manufacture of other knitted and crocheted apparel,14.39
+http://www.wikidata.org/entity/Q29584993,"processing and preserving of meat, except of poultry meat",10.11
+http://www.wikidata.org/entity/Q29585397,Repair and maintenance of other transport equipment,33.17
+http://www.wikidata.org/entity/Q29584440,manufacture of prepared animal feeds,10.9
+http://www.wikidata.org/entity/Q29585392,repair of electrical equipment,33.14
+http://www.wikidata.org/entity/Q29585388,Repair of fabricated metal products,33.11
+http://www.wikidata.org/entity/Q29585658,book publishing,58.11
+http://www.wikidata.org/entity/Q112122681,manufacture of coke oven products,19.10
+http://www.wikidata.org/entity/Q29584486,"manufacture of paints, varnishes and similar coatings, printing ink a mastics",20.3
+http://www.wikidata.org/entity/Q29584487,"manufacture of soap and detergents, cleaning and polishing preparations, perfumes and toilet preparations",20.4
+http://www.wikidata.org/entity/Q29584489,manufacture of other chemical products,20.5
+http://www.wikidata.org/entity/Q29584490,manufacture of man-made fibres,20.6
+http://www.wikidata.org/entity/Q112122223,manufacture of furniture,31.0
+http://www.wikidata.org/entity/Q112122240,"water collection, treatment and supply",36.0
+http://www.wikidata.org/entity/Q112122267,sewerage,37.0
+http://www.wikidata.org/entity/Q29585034,"distilling, rectifying and blending of spirits",11.01
+http://www.wikidata.org/entity/Q29585037,Manufacture of cider and other fruit wines,11.03
+http://www.wikidata.org/entity/Q29585039,Manufacture of other non-distilled fermented beverages,11.04
+http://www.wikidata.org/entity/Q29585040,manufacture of beer,11.05
+http://www.wikidata.org/entity/Q29584452,manufacture of other textiles,13.9
+http://www.wikidata.org/entity/Q29584803,translation and interpretation activities,74.3
+http://www.wikidata.org/entity/Q29584829,cleaning activities,81.2
+http://www.wikidata.org/entity/Q29584836,organisation of conventions and trade shows,82.3
+http://www.wikidata.org/entity/Q29585240,Cold rolling of narrow strip,24.32
+http://www.wikidata.org/entity/Q29584709,Retail sale of automotive fuel in specialised stores,47.3
+http://www.wikidata.org/entity/Q29584711,Retail sale of information and communication equipment in specialised stores,47.4
+http://www.wikidata.org/entity/Q29584747,other accommodation,55.9
+http://www.wikidata.org/entity/Q112122664,gathering of wild growing non-wood products,02.30
+http://www.wikidata.org/entity/Q109710212,Operation of dairies and cheese making,10.51
+http://www.wikidata.org/entity/Q29585389,Repair of machinery,33.12
+http://www.wikidata.org/entity/Q112122749,sea and coastal passenger water transport,50.10
+http://www.wikidata.org/entity/Q110070590,other research and experimental development on natural sciences and engineering,72.19
+http://www.wikidata.org/entity/Q112122807,primary education,85.20
+http://www.wikidata.org/entity/Q29585965,general secondary education,85.31
+http://www.wikidata.org/entity/Q29585966,technical and vocational secondary education,85.32
+http://www.wikidata.org/entity/Q110160505,activities of other membership organisations,94.9
+http://www.wikidata.org/entity/Q29586068,Activities of religious organisations,94.91
+http://www.wikidata.org/entity/Q29586073,Activities of political organisations,94.92
+http://www.wikidata.org/entity/Q29586079,activities of other membership organisations n.e.c.,94.99
+http://www.wikidata.org/entity/Q29585278,manufacture of electronic components,26.11
+http://www.wikidata.org/entity/Q29585706,administration of financial markets,66.11
+http://www.wikidata.org/entity/Q29584725,freight transport by road and removal services,49.4
+http://www.wikidata.org/entity/Q29585410,Distribution of gaseous fuels through mains,35.22
+http://www.wikidata.org/entity/Q29585408,manufacture of gas,35.21
+http://www.wikidata.org/entity/Q2356921,trade of electricity,35.14
+http://www.wikidata.org/entity/Q123029174,Q123029174,91.12
+http://www.wikidata.org/entity/Q844861,electric power distribution,35.13
+http://www.wikidata.org/entity/Q29585403,transmission of electricity,35.12
+http://www.wikidata.org/entity/Q29585412,Trade of gas through mains,35.23
+http://www.wikidata.org/entity/Q29584981,"quarrying of ornamental and building stone, limestone, gypsum, chalk and slate",08.11
+http://www.wikidata.org/entity/Q25604592,travel agency activities,79.11
+http://www.wikidata.org/entity/Q112128734,social work activities without accommodation for the elderly and disabled,88.10
+http://www.wikidata.org/entity/Q112122645,plant propagation,01.30
+http://www.wikidata.org/entity/Q112122660,"hunting, trapping and related service activities",01.70
+http://www.wikidata.org/entity/Q112122663,lumbering,02.20
+http://www.wikidata.org/entity/Q112122665,support services to forestry,02.40
+http://www.wikidata.org/entity/Q29584408,mining of hard coal,05.1
+http://www.wikidata.org/entity/Q112122666,Q112122666,05.10
+http://www.wikidata.org/entity/Q29584410,mining of lignite,05.2
+http://www.wikidata.org/entity/Q112122668,Q112122668,06.10
+http://www.wikidata.org/entity/Q112122669,Q112122669,06.20
+http://www.wikidata.org/entity/Q112122670,Q112122670,07.10
+http://www.wikidata.org/entity/Q112122671,Q112122671,09.10
+http://www.wikidata.org/entity/Q112122672,Q112122672,09.90
+http://www.wikidata.org/entity/Q29585042,Manufacture of malt,11.06
+http://www.wikidata.org/entity/Q29585044,Manufacture of soft drinks; production of mineral waters and other bottled waters,11.07
+http://www.wikidata.org/entity/Q112124876,manufacture of tobacco products,12.00
+http://www.wikidata.org/entity/Q112122676,finishing of textiles,13.30
+http://www.wikidata.org/entity/Q112122677,Q112122677,14.20
+http://www.wikidata.org/entity/Q112122680,Q112122680,18.20
+http://www.wikidata.org/entity/Q112122682,manufacture of refined petroleum products,19.20
+http://www.wikidata.org/entity/Q112122683,manufacture of pesticides and other agrochemical products,20.20
+http://www.wikidata.org/entity/Q112122684,"manufacture of paints, varnishes and similar coatings, printing ink a mastics",20.30
+http://www.wikidata.org/entity/Q112124883,manufacture of man-made fibres,20.60
+http://www.wikidata.org/entity/Q112122687,Q112122687,23.20
+http://www.wikidata.org/entity/Q112122688,"cutting, shaping and finishing of stone",23.70
+http://www.wikidata.org/entity/Q112122690,Q112122690,24.20
+http://www.wikidata.org/entity/Q112122691,"manufacture of steam generators, except central heating hot water boilers",25.30
+http://www.wikidata.org/entity/Q112122692,Q112122692,25.40
+http://www.wikidata.org/entity/Q112122693,"forging, pressing, stamping and roll-forming of metal; powder metallurgy",25.50
+http://www.wikidata.org/entity/Q112122694,Q112122694,26.20
+http://www.wikidata.org/entity/Q112122695,manufacture of communication equipment,26.30
+http://www.wikidata.org/entity/Q112122696,Q112122696,26.40
+http://www.wikidata.org/entity/Q112122697,Q112122697,26.60
+http://www.wikidata.org/entity/Q112122698,Q112122698,26.70
+http://www.wikidata.org/entity/Q112122699,Q112122699,26.80
+http://www.wikidata.org/entity/Q112122700,Q112122700,27.20
+http://www.wikidata.org/entity/Q112122701,manufacture of electric lighting equipment,27.40
+http://www.wikidata.org/entity/Q112122702,Q112122702,27.90
+http://www.wikidata.org/entity/Q112122703,manufacture of agricultural and forestry machinery,28.30
+http://www.wikidata.org/entity/Q112124893,manufacture of motor vehicles,29.10
+http://www.wikidata.org/entity/Q112122704,manufacture of bodies (coachwork) for motor vehicles; manufacture of trailers and semi-trailers,29.20
+http://www.wikidata.org/entity/Q112122705,manufacture of railway locomotives and rolling stock,30.20
+http://www.wikidata.org/entity/Q112122706,manufacture of aircraft and spacecraft and related equipment,30.30
+http://www.wikidata.org/entity/Q112122708,Q112122708,30.40
+http://www.wikidata.org/entity/Q29585367,manufacture of kitchen furniture,31.02
+http://www.wikidata.org/entity/Q29585369,manufacture of mattresses,31.03
+http://www.wikidata.org/entity/Q29585370,manufacture of other furniture,31.09
+http://www.wikidata.org/entity/Q112122710,manufacture of musical instruments,32.20
+http://www.wikidata.org/entity/Q112122713,manufacture of sports goods,32.30
+http://www.wikidata.org/entity/Q112122717,manufacture of games and toys,32.40
+http://www.wikidata.org/entity/Q112122718,manufacture of medical and dental instruments and supplies,32.50
+http://www.wikidata.org/entity/Q112122725,steam and air conditioning supply,35.30
+http://www.wikidata.org/entity/Q112128617,"water collection, treatment and supply",36.00
+http://www.wikidata.org/entity/Q112122728,sewerage,37.00
+http://www.wikidata.org/entity/Q112122274,remediation activities and other waste management services,39.0
+http://www.wikidata.org/entity/Q112122731,remediation activities and other waste management services,39.00
+http://www.wikidata.org/entity/Q112122737,construction of residential and non-residential buildings,41.20
+http://www.wikidata.org/entity/Q112122738,"sale, maintenance and repair of motorcycles and related parts and accessories",45.40
+http://www.wikidata.org/entity/Q112122740,non-specialised wholesale trade,46.90
+http://www.wikidata.org/entity/Q112122742,retail sale of automotive fuel in specialised stores,47.30
+http://www.wikidata.org/entity/Q112122744,"passenger rail transport, interurban",49.10
+http://www.wikidata.org/entity/Q112122746,transport via pipeline,49.50
+http://www.wikidata.org/entity/Q112122751,sea and coastal freight water transport,50.20
+http://www.wikidata.org/entity/Q112122754,Q112122754,50.30
+http://www.wikidata.org/entity/Q112122757,Q112122757,50.40
+http://www.wikidata.org/entity/Q112122760,passenger air transport,51.10
+http://www.wikidata.org/entity/Q112122762,warehousing and storage,52.10
+http://www.wikidata.org/entity/Q112122764,other postal and courier activities,53.20
+http://www.wikidata.org/entity/Q112122766,hotels and similar accommodation,55.10
+http://www.wikidata.org/entity/Q112122767,holiday and other short-stay accommodation,55.20
+http://www.wikidata.org/entity/Q112122768,"camping grounds, recreational vehicle parks and trailer parks",55.30
+http://www.wikidata.org/entity/Q112122769,Q112122769,55.90
+http://www.wikidata.org/entity/Q112122770,restaurants and mobile food service activities,56.10
+http://www.wikidata.org/entity/Q112122771,sound recording and music publishing activities,59.20
+http://www.wikidata.org/entity/Q112122772,radio broadcasting,60.10
+http://www.wikidata.org/entity/Q112122773,television programming and broadcasting,60.20
+http://www.wikidata.org/entity/Q112122774,Q112122774,61.10
+http://www.wikidata.org/entity/Q112122775,activities related to the satellite telecommunications network,61.30
+http://www.wikidata.org/entity/Q112122776,other telecommunications activities,61.90
+http://www.wikidata.org/entity/Q29585678,computer programming activities,62.01
+http://www.wikidata.org/entity/Q29585679,computer consultancy activities,62.02
+http://www.wikidata.org/entity/Q29585680,Computer facilities management activities,62.03
+http://www.wikidata.org/entity/Q29585681,Other information technology and computer service activities,62.09
+http://www.wikidata.org/entity/Q112122777,other information service activities n.e.c.,63.99
+http://www.wikidata.org/entity/Q112122778,activities of holding companies,64.20
+http://www.wikidata.org/entity/Q112122779,"trusts, funds and similar financial entities",64.30
+http://www.wikidata.org/entity/Q112122780,reinsurance,65.20
+http://www.wikidata.org/entity/Q112122781,pension funding,65.30
+http://www.wikidata.org/entity/Q112122782,fund management activities,66.30
+http://www.wikidata.org/entity/Q112122783,buying and selling of own real estate,68.10
+http://www.wikidata.org/entity/Q112122784,renting and operating of own or leased real estate,68.20
+http://www.wikidata.org/entity/Q112122785,legal activities,69.10
+http://www.wikidata.org/entity/Q141640297,Delsol Avocats,69.10
+http://www.wikidata.org/entity/Q112122786,"Accounting, bookkeeping and auditing activities; tax consultancy",69.20
+http://www.wikidata.org/entity/Q141775564,audit france,69.20
+http://www.wikidata.org/entity/Q112122787,activities of head offices,70.10
+http://www.wikidata.org/entity/Q112122788,technical testing and analysis,71.20
+http://www.wikidata.org/entity/Q112122789,research and experimental development on social sciences and humanities,72.20
+http://www.wikidata.org/entity/Q112122790,market research and public opinion polling,73.20
+http://www.wikidata.org/entity/Q112122792,Q112122792,74.20
+http://www.wikidata.org/entity/Q112122793,translation and interpretation activities,74.30
+http://www.wikidata.org/entity/Q112122794,"other professional, scientific and technical activities n.e.c.",74.90
+http://www.wikidata.org/entity/Q112122795,Q112122795,75.00
+http://www.wikidata.org/entity/Q112122796,"leasing of intellectual property and similar products, except copyrighted works",77.40
+http://www.wikidata.org/entity/Q112122797,other reservation service and related activities,79.90
+http://www.wikidata.org/entity/Q12289516,private security activities,80.10
+http://www.wikidata.org/entity/Q112122799,security systems service activities,80.20
+http://www.wikidata.org/entity/Q112122802,landscape service activities,81.30
+http://www.wikidata.org/entity/Q112122804,organisation of conventions and trade shows,82.30
+http://www.wikidata.org/entity/Q112122805,compulsory social security activities,84.30
+http://www.wikidata.org/entity/Q112122806,pre-primary education,85.10
+http://www.wikidata.org/entity/Q112122808,educational support activities,85.60
+http://www.wikidata.org/entity/Q112122810,other human health activities,86.90
+http://www.wikidata.org/entity/Q112122811,residential nursing care activities,87.10
+http://www.wikidata.org/entity/Q112122812,"residential care activities for mental retardation, mental health and substance abuse",87.20
+http://www.wikidata.org/entity/Q112122813,Q112122813,87.30
+http://www.wikidata.org/entity/Q112122814,Q112122814,87.90
+http://www.wikidata.org/entity/Q29586005,performing arts,90.01
+http://www.wikidata.org/entity/Q29586006,support activities to performing arts,90.02
+http://www.wikidata.org/entity/Q16519394,artistic creation,90.03
+http://www.wikidata.org/entity/Q29586010,operation of arts facilities,90.04
+http://www.wikidata.org/entity/Q112122448,"libraries, archives, museums and other cultural activities",91.0
+http://www.wikidata.org/entity/Q29586013,library and archives activities,91.01
+http://www.wikidata.org/entity/Q29586014,museums activities,91.02
+http://www.wikidata.org/entity/Q29586017,operation of historical sites and buildings and similar visitor attractions,91.03
+http://www.wikidata.org/entity/Q29586019,botanical and zoological gardens and nature reserves activities,91.04
+http://www.wikidata.org/entity/Q112122815,gambling and betting activities,92.00
+http://www.wikidata.org/entity/Q112122816,other amusement and recreation activities,93.29
+http://www.wikidata.org/entity/Q112122817,trade union activities,94.20
+http://www.wikidata.org/entity/Q29586118,washing and (dry-)cleaning of textile and fur products,96.01
+http://www.wikidata.org/entity/Q29586123,hairdressing and other beauty treatment,96.02
+http://www.wikidata.org/entity/Q29586127,funeral services industry,96.03
+http://www.wikidata.org/entity/Q29586130,Physical well-being activities,96.04
+http://www.wikidata.org/entity/Q29586134,other personal service activities n.e.c.,96.09
+http://www.wikidata.org/entity/Q112128746,Q112128746,97.00
+http://www.wikidata.org/entity/Q112122819,undifferentiated goods-producing activities of private households for own use,98.10
+http://www.wikidata.org/entity/Q112122822,Undifferentiated activities of households as producers of services for own use,98.20
+http://www.wikidata.org/entity/Q112122825,Q112122825,99.00
+http://www.wikidata.org/entity/Q112129848,silviculture and other forestry activities,02.1
+http://www.wikidata.org/entity/Q112132287,silviculture and other forestry activities,02.10
+http://www.wikidata.org/entity/Q112129019,Q112129019,05.20
+http://www.wikidata.org/entity/Q112129893,Q112129893,06.1
+http://www.wikidata.org/entity/Q29585008,manufacture of ice cream,10.52
+http://www.wikidata.org/entity/Q29585420,collection of non-hazardous waste,38.11
+http://www.wikidata.org/entity/Q29585421,collection of hazardous waste,38.12
+http://www.wikidata.org/entity/Q29585426,Dismantling of wrecks,38.31
+http://www.wikidata.org/entity/Q29585427,Recovery of sorted materials,38.32
+http://www.wikidata.org/entity/Q112132326,construction of water projects,42.91
+http://www.wikidata.org/entity/Q112128623,maintenance and repair of motor vehicles,45.20
+http://www.wikidata.org/entity/Q112128875,retail sale via mail order houses or via Internet,47.91
+http://www.wikidata.org/entity/Q112130225,freight rail transport,49.2
+http://www.wikidata.org/entity/Q29585619,freight rail transport,49.20
+http://www.wikidata.org/entity/Q112128833,space transportation,51.22
+http://www.wikidata.org/entity/Q112128650,postal activities under universal service obligation,53.10
+http://www.wikidata.org/entity/Q112128658,beverage serving activities,56.30
+http://www.wikidata.org/entity/Q112128677,wireless telecommunications activities,61.20
+http://www.wikidata.org/entity/Q112128806,life insurance,65.11
+http://www.wikidata.org/entity/Q29585701,non-life insurance,65.12
+http://www.wikidata.org/entity/Q12079357,architectural activity,71.11
+http://www.wikidata.org/entity/Q112128790,advertising agencies,73.11
+http://www.wikidata.org/entity/Q29585906,media representation,73.12
+http://www.wikidata.org/entity/Q112128828,renting of video tapes and disks,77.22
+http://www.wikidata.org/entity/Q112128705,activities of employment placement agencies,78.10
+http://www.wikidata.org/entity/Q112128711,temporary employment agency activities,78.20
+http://www.wikidata.org/entity/Q112128726,other human resources provision,78.30
+http://www.wikidata.org/entity/Q29586111,"repair of watches, clocks and jewellery",95.25
+http://www.wikidata.org/entity/Q29585067,manufacture of workwear,14.12
+http://www.wikidata.org/entity/Q29585086,"manufacture of luggage, handbags and the like, saddlery and harness",15.12
+http://www.wikidata.org/entity/Q29584414,mining of iron ores,07.1
+http://www.wikidata.org/entity/Q29584697,"Wholesale of food, beverages and tobacco",46.3
+http://www.wikidata.org/entity/Q29584692,"Sale, maintenance and repair of motorcycles and related parts and accessories",45.4
+http://www.wikidata.org/entity/Q29584720,"passenger rail transport, interurban (NACE 49.1)",49.1
+http://www.wikidata.org/entity/Q29584740,Support activities for transportation,52.2
+http://www.wikidata.org/entity/Q29585526,"Wholesale of furniture, carpets and lighting equipment",46.47
+http://www.wikidata.org/entity/Q29584647,manufacture of musical instruments,32.2
+http://www.wikidata.org/entity/Q29586044,other amusement and recreation activities,93.2
+http://www.wikidata.org/entity/Q11560385,mixed farming,01.5
+http://www.wikidata.org/entity/Q73303836,mixed farming,01.50
+http://www.wikidata.org/entity/Q29584999,processing and preserving of potatoes,10.31
+http://www.wikidata.org/entity/Q29585005,manufacture of margarine and similar edible fats,10.42
+http://www.wikidata.org/entity/Q29584513,manufacture of abrasive products and non-metallic mineral products,23.9
+http://www.wikidata.org/entity/Q29584700,Wholesale of information and communication equipment,46.5
+http://www.wikidata.org/entity/Q29584701,"wholesale of other machinery, equipment and supplies",46.6
+http://www.wikidata.org/entity/Q29585353,Manufacture of other parts and accessories for motor vehicles,29.32
+http://www.wikidata.org/entity/Q29585214,Manufacture of other technical ceramic products,23.44
+http://www.wikidata.org/entity/Q29585249,Processing of nuclear fuel,24.46
+http://www.wikidata.org/entity/Q29584650,manufacture of games and toys,32.4
+http://www.wikidata.org/entity/Q29585478,"agents involved in the sale of fuels, ores, metals and industrial chemicals",46.12
+http://www.wikidata.org/entity/Q29585659,publishing of directories and mailing lists,58.12
+http://www.wikidata.org/entity/Q29585466,other specialised construction activities n.e.c.,43.99
+http://www.wikidata.org/entity/Q29585722,Real estate agencies,68.31
+http://www.wikidata.org/entity/Q29585723,Management of real estate on a fee or contract basis,68.32
+http://www.wikidata.org/entity/Q29585610,retail sale of second-hand goods in stores,47.79
+http://www.wikidata.org/entity/Q29585333,manufacture of machinery for metallurgy,28.91
+http://www.wikidata.org/entity/Q29585535,"Wholesale of agricultural machinery, equipment and supplies",46.61
+http://www.wikidata.org/entity/Q29584716,retail sale of other goods in specialised stores,47.7
+http://www.wikidata.org/entity/Q29585434,Construction of railways and underground railways,42.12
+http://www.wikidata.org/entity/Q29585160,Manufacture of synthetic rubber in primary forms,20.17
+http://www.wikidata.org/entity/Q29585267,manufacture of locks and hinges,25.72
+http://www.wikidata.org/entity/Q29585332,manufacture of other machine tools,28.49
+http://www.wikidata.org/entity/Q29585474,Retail trade of motor vehicle parts and accessories,45.32
+http://www.wikidata.org/entity/Q29585499,"Wholesale of hides, skins and leather",46.24
+http://www.wikidata.org/entity/Q29585714,activities of insurance agents and brokers,66.22
+http://www.wikidata.org/entity/Q29585199,"manufacture and processing of other glass, including technical glassware",23.19
+http://www.wikidata.org/entity/Q29585275,"manufacture of wire products, chain and springs",25.93
+http://www.wikidata.org/entity/Q29584698,Wholesale of household goods,46.4
+http://www.wikidata.org/entity/Q29584900,growing of sugar cane,01.14
+http://www.wikidata.org/entity/Q29585129,other printing,18.12
+http://www.wikidata.org/entity/Q29585133,pre-press and pre-media services,18.13
+http://www.wikidata.org/entity/Q29584737,freight air transport and space transport,51.2
+http://www.wikidata.org/entity/Q29585439,Construction of utility projects for electricity and telecommunications,42.22
+http://www.wikidata.org/entity/Q29585477,"Agents involved in the sale of agricultural raw materials, live animals, textile raw materials and semi-finished goods",46.11
+http://www.wikidata.org/entity/Q29585662,other publishing activities,58.19
+http://www.wikidata.org/entity/Q29584687,other specialised construction activities,43.9
+http://www.wikidata.org/entity/Q29585467,Sale of cars and light motor vehicles,45.11
+http://www.wikidata.org/entity/Q29585595,Retail sale of sporting equipment in specialised stores,47.64
+http://www.wikidata.org/entity/Q29585660,publishing of newspapers,58.13
+http://www.wikidata.org/entity/Q29585510,"wholesale of coffee, tea, cocoa and spices",46.37
+http://www.wikidata.org/entity/Q29585956,regulation of and contribution to more efficient operation of businesses,84.13
+http://www.wikidata.org/entity/Q29585152,manufacture of other inorganic basic chemicals,20.13
+http://www.wikidata.org/entity/Q29585155,Manufacture of other organic basic chemicals,20.14
+http://www.wikidata.org/entity/Q29585157,Manufacture of fertilisers and nitrogen compounds,20.15
+http://www.wikidata.org/entity/Q29585552,"Wholesale of hardware, plumbing and heating equipment and supplies",46.74
+http://www.wikidata.org/entity/Q29585604,retail sale of medical and orthopaedic goods in specialised stores,47.74
+http://www.wikidata.org/entity/Q29585470,Sale of other motor vehicles,45.19
+http://www.wikidata.org/entity/Q29585159,Manufacture of plastics in primary forms,20.16
+http://www.wikidata.org/entity/Q29585924,Renting and leasing of air transport equipment,77.35
+http://www.wikidata.org/entity/Q29585925,"Renting and leasing of other machinery, equipment and tangible goods n.e.c.",77.39
+http://www.wikidata.org/entity/Q29584413,extraction of natural gas,06.2
+http://www.wikidata.org/entity/Q29585663,Publishing of computer games,58.21
+http://www.wikidata.org/entity/Q29585222,Manufacture of concrete products for construction purposes,23.61
+http://www.wikidata.org/entity/Q29585000,manufacture of fruit and vegetable juice,10.32
+http://www.wikidata.org/entity/Q29585196,manufacture of hollow glass,23.13
+http://www.wikidata.org/entity/Q29585219,manufacture of cement,23.51
+http://www.wikidata.org/entity/Q29585335,"manufacture of machinery for mining, quarrying and construction",28.92
+http://www.wikidata.org/entity/Q130286,business and other management consultancy activities,70.22
+http://www.wikidata.org/entity/Q29584723,other passenger land transport,49.3
+http://www.wikidata.org/entity/Q29585624,freight transport by road,49.41
+http://www.wikidata.org/entity/Q29584727,transport via pipeline (NACE 49.5),49.5
+http://www.wikidata.org/entity/Q29584695,wholesale of agricultural raw materials and live animals,46.2
+http://www.wikidata.org/entity/Q29585032,manufacture of prepared pet foods,10.92
+http://www.wikidata.org/entity/Q29585694,financial leasing,64.91
+http://www.wikidata.org/entity/Q29585688,central banking,64.11
+http://www.wikidata.org/entity/Q29585002,other processing and preserving of fruit and vegetables,10.39
+http://www.wikidata.org/entity/Q29585004,manufacture of oils and fats,10.41
+http://www.wikidata.org/entity/Q29585189,manufacture of builders' ware of plastic,22.23
+http://www.wikidata.org/entity/Q29585633,freight air transport,51.21
+http://www.wikidata.org/entity/Q29585254,manufacture of metal structures and parts of structures,25.11
+http://www.wikidata.org/entity/Q29585255,manufacture of doors and windows of metal,25.12
+http://www.wikidata.org/entity/Q29584417,"quarrying of stone, sand and clay",08.1
+http://www.wikidata.org/entity/Q29584904,growing of fibre crops,01.16
+http://www.wikidata.org/entity/Q29585306,"manufacture of engines and turbines, except aircraft, vehicle and cycle engines",28.11
+http://www.wikidata.org/entity/Q29585265,machining,25.62
+http://www.wikidata.org/entity/Q29584394,support activities to agriculture and post-harvest crop activities,01.6
+http://www.wikidata.org/entity/Q29584879,activities of trade unions,94.2
+http://www.wikidata.org/entity/Q29584386,growing of non-perennial crops,01.1
+http://www.wikidata.org/entity/Q1529731,animal production,01.4
+http://www.wikidata.org/entity/Q29584712,retail sale of other household equipment in specialised stores,47.5
+http://www.wikidata.org/entity/Q29584719,"Retail trade not in stores, stalls or markets",47.9
+http://www.wikidata.org/entity/Q29584656,installation of industrial machinery and equipment,33.2
+http://www.wikidata.org/entity/Q29585605,retail sale of cosmetic and toilet articles in specialised stores,47.75
+http://www.wikidata.org/entity/Q29585448,test drilling and boring,43.13
+http://www.wikidata.org/entity/Q29584714,retail sale of cultural and recreation goods in specialised stores,47.6
+http://www.wikidata.org/entity/Q29585682,"Data processing, hosting and related activities",63.11
+http://www.wikidata.org/entity/Q142192503,Pandem,63.11
+http://www.wikidata.org/entity/Q29585641,Service activities incidental to air transportation,52.23
+http://www.wikidata.org/entity/Q29584638,manufacture of air and spacecraft and related machinery,30.3
+http://www.wikidata.org/entity/Q29585318,Manufacture of lifting and handling equipment,28.22
+http://www.wikidata.org/entity/Q29585319,manufacture of office machinery and equipment (except computers and peripheral equipment),28.23
+http://www.wikidata.org/entity/Q29584930,raising of dairy cattle,01.41
+http://www.wikidata.org/entity/Q29584933,raising of other cattle and buffaloes,01.42
+http://www.wikidata.org/entity/Q29584934,raising of horses and other equines,01.43
+http://www.wikidata.org/entity/Q1977841,camel farming,01.44
+http://www.wikidata.org/entity/Q29584937,raising of sheep and goats,01.45
+http://www.wikidata.org/entity/Q29584939,raising of swine/pigs,01.46
+http://www.wikidata.org/entity/Q861182,poultry farming,01.47
+http://www.wikidata.org/entity/Q29584942,raising of other animals,01.49
+http://www.wikidata.org/entity/Q29585313,manufacture of other taps and valves,28.14
+http://www.wikidata.org/entity/Q29585185,"Manufacture of plastic plates, sheets, tubes and profiles",22.21
+http://www.wikidata.org/entity/Q29585197,manufacture of glass fibres,23.14
+http://www.wikidata.org/entity/Q29585350,Manufacture of electrical and electronic equipment for motor vehicles,29.31
+http://www.wikidata.org/entity/Q29585487,Agents specialised in the sale of other particular products,46.18
+http://www.wikidata.org/entity/Q29585488,Agents involved in the sale of a variety of goods,46.19
+http://www.wikidata.org/entity/Q29585509,wholesale of sugar and chocolate and sugar confectionery,46.36
+http://www.wikidata.org/entity/Q29585514,Wholesale of textiles,46.41
+http://www.wikidata.org/entity/Q29585550,"Wholesale of wood, construction materials and sanitary equipment",46.73
+http://www.wikidata.org/entity/Q29585554,Wholesale of chemical products,46.75
+http://www.wikidata.org/entity/Q29585556,Wholesale of other intermediate products,46.76
+http://www.wikidata.org/entity/Q29585668,"motion picture, video and television programme distribution activities",59.13
+http://www.wikidata.org/entity/Q29584790,management consultancy activities,70.2
+http://www.wikidata.org/entity/Q29584651,manufacture of medical and dental instruments and supplies,32.5
+http://www.wikidata.org/entity/Q29584680,construction of other civil engineering projects,42.9
+http://www.wikidata.org/entity/Q29585443,demolition,43.11
+http://www.wikidata.org/entity/Q29585450,electrical installation,43.21
+http://www.wikidata.org/entity/Q29585453,"plumbing, heat and air conditioning installation",43.22
+http://www.wikidata.org/entity/Q29585461,Painting and glazing,43.34
+http://www.wikidata.org/entity/Q29585574,other retail sale of food in specialised stores,47.29
+http://www.wikidata.org/entity/Q29585496,wholesale of flowers and plants,46.22
+http://www.wikidata.org/entity/Q29585972,tertiary education,85.42
+http://www.wikidata.org/entity/Q29584420,support activities for petroleum and natural gas extraction,09.1
+http://www.wikidata.org/entity/Q29585108,Manufacture of household and sanitary goods and of toilet requisites,17.22
+http://www.wikidata.org/entity/Q29584771,"Other financial service activities, except insurance and pension funding",64.9
+http://www.wikidata.org/entity/Q29584780,Fund management activities,66.3
+http://www.wikidata.org/entity/Q29585961,fire service activities,84.25
+http://www.wikidata.org/entity/Q29585968,Post-secondary non-tertiary education,85.41
+http://www.wikidata.org/entity/Q29584903,growing of tobacco,01.15
+http://www.wikidata.org/entity/Q29584907,growing of other non-perennial crops,01.19
+http://www.wikidata.org/entity/Q29584913,growing of pome fruits and stone fruits,01.24
+http://www.wikidata.org/entity/Q29584917,growing of other tree and bush fruits and nuts,01.25
+http://www.wikidata.org/entity/Q29584920,growing of oleaginous fruits,01.26
+http://www.wikidata.org/entity/Q29584923,growing of beverage crops,01.27
+http://www.wikidata.org/entity/Q29584924,"growing of spices, aromatic, drug and pharmaceutical crops",01.28
+http://www.wikidata.org/entity/Q29584927,growing of other perennial crops,01.29
+http://www.wikidata.org/entity/Q29584389,plant propagation,01.3
+http://www.wikidata.org/entity/Q29584944,support activities for crop production,01.61
+http://www.wikidata.org/entity/Q29584947,support activities for animal production,01.62
+http://www.wikidata.org/entity/Q29584948,post-harvest crop activities,01.63
+http://www.wikidata.org/entity/Q29584950,seed processing for propagation,01.64
+http://www.wikidata.org/entity/Q29584396,"hunting, trapping and related service activities",01.7
+http://www.wikidata.org/entity/Q29584980,Mining of other non-ferrous metal ores,07.29
+http://www.wikidata.org/entity/Q29584983,operation of gravel and sand pits; mining of clays and kaolin,08.12
+http://www.wikidata.org/entity/Q29584418,mining and quarrying n.e.c.,08.9
+http://www.wikidata.org/entity/Q29584984,Mining of chemical and fertiliser minerals,08.91
+http://www.wikidata.org/entity/Q29584986,Extraction of peat,08.92
+http://www.wikidata.org/entity/Q29584989,other mining and quarrying n.e.c.,08.99
+http://www.wikidata.org/entity/Q29584991,Support activities for other mining and quarrying,09.9
+http://www.wikidata.org/entity/Q29585011,manufacture of starches and starch products,10.62
+http://www.wikidata.org/entity/Q29585014,manufacture of rusks and biscuits; manufacture of preserved pastry goods and cakes,10.72
+http://www.wikidata.org/entity/Q29585025,manufacture of prepared meals and dishes,10.85
+http://www.wikidata.org/entity/Q29585027,manufacture of other food products n.e.c.,10.89
+http://www.wikidata.org/entity/Q29585053,Manufacture of knitted and crocheted fabrics,13.91
+http://www.wikidata.org/entity/Q29585054,"manufacture of made-up textile articles, except apparel",13.92
+http://www.wikidata.org/entity/Q29585055,manufacture of carpets and rugs,13.93
+http://www.wikidata.org/entity/Q29585057,"Manufacture of cordage, rope, twine and netting",13.94
+http://www.wikidata.org/entity/Q29585058,"Manufacture of non-wovens and articles made from non-wovens, except apparel",13.95
+http://www.wikidata.org/entity/Q29585060,Manufacture of other technical and industrial textiles,13.96
+http://www.wikidata.org/entity/Q29585062,manufacture of other textiles n.e.c.,13.99
+http://www.wikidata.org/entity/Q29585069,manufacture of other outerwear,14.13
+http://www.wikidata.org/entity/Q29585072,Manufacture of underwear,14.14
+http://www.wikidata.org/entity/Q29585073,manufacture of other wearing apparel and accessories,14.19
+http://www.wikidata.org/entity/Q29585094,Manufacture of other builders' carpentry and joinery,16.23
+http://www.wikidata.org/entity/Q29585096,Manufacture of wooden containers,16.24
+http://www.wikidata.org/entity/Q29585098,"Manufacture of other products of wood; manufacture of articles of cork, straw and plaiting materials",16.29
+http://www.wikidata.org/entity/Q29585104,Manufacture of corrugated paper and paperboard and of containers of paper and paperboard,17.21
+http://www.wikidata.org/entity/Q29585110,manufacture of paper stationery,17.23
+http://www.wikidata.org/entity/Q29585113,wallpaper manufacturing,17.24
+http://www.wikidata.org/entity/Q29585118,manufacture of other articles of paper and paperboard,17.29
+http://www.wikidata.org/entity/Q29585136,Binding and related services,18.14
+http://www.wikidata.org/entity/Q29585174,Manufacture of essential oils,20.53
+http://www.wikidata.org/entity/Q29585175,Manufacture of other chemical products n.e.c.,20.59
+http://www.wikidata.org/entity/Q29585184,Manufacture of other rubber products,22.19
+http://www.wikidata.org/entity/Q29585188,Manufacture of plastic packing goods,22.22
+http://www.wikidata.org/entity/Q29585192,Manufacture of other plastic products,22.29
+http://www.wikidata.org/entity/Q29585203,Manufacture of ceramic tiles and flags,23.31
+http://www.wikidata.org/entity/Q29585204,"Manufacture of bricks, tiles and construction products, in baked clay",23.32
+http://www.wikidata.org/entity/Q29585207,Manufacture of ceramic household and ornamental articles,23.41
+http://www.wikidata.org/entity/Q29585212,Manufacture of ceramic insulators and insulating fittings,23.43
+http://www.wikidata.org/entity/Q29585218,Manufacture of other ceramic products,23.49
+http://www.wikidata.org/entity/Q29585220,Manufacture of lime and plaster,23.52
+http://www.wikidata.org/entity/Q29585223,Manufacture of plaster products for construction purposes,23.62
+http://www.wikidata.org/entity/Q29585226,manufacture of ready-mixed concrete,23.63
+http://www.wikidata.org/entity/Q29585230,manufacture of fibre cement,23.65
+http://www.wikidata.org/entity/Q29585233,production of abrasive products,23.91
+http://www.wikidata.org/entity/Q29585234,manufacture of other non-metallic mineral products n.e.c.,23.99
+http://www.wikidata.org/entity/Q29585244,Precious metals production,24.41
+http://www.wikidata.org/entity/Q29585245,Aluminium production,24.42
+http://www.wikidata.org/entity/Q29585246,"Lead, zinc and tin production",24.43
+http://www.wikidata.org/entity/Q29585247,Copper production,24.44
+http://www.wikidata.org/entity/Q29585248,other non-ferrous metal production,24.45
+http://www.wikidata.org/entity/Q29585250,casting of iron,24.51
+http://www.wikidata.org/entity/Q29585251,Casting of steel,24.52
+http://www.wikidata.org/entity/Q29585252,Casting of light metals,24.53
+http://www.wikidata.org/entity/Q29585253,Casting of other non-ferrous metals,24.54
+http://www.wikidata.org/entity/Q29585257,manufacture of central heating radiators and boilers,25.21
+http://www.wikidata.org/entity/Q29585264,Treatment and coating of metals,25.61
+http://www.wikidata.org/entity/Q29585266,Manufacture of cutlery,25.71
+http://www.wikidata.org/entity/Q29585268,manufacture of tools,25.73
+http://www.wikidata.org/entity/Q29585272,manufacture of steel drums and similar containers,25.91
+http://www.wikidata.org/entity/Q29585316,"manufacture of ovens, furnaces and furnace burners",28.21
+http://www.wikidata.org/entity/Q29585308,manufacture of fluid power equipment,28.12
+http://www.wikidata.org/entity/Q29585312,manufacture of other pumps and compressors,28.13
+http://www.wikidata.org/entity/Q29585315,"manufacture of bearings, gears, gearing and driving elements",28.15
+http://www.wikidata.org/entity/Q29585090,Manufacture of veneer sheets and wood-based panels,16.21
+http://www.wikidata.org/entity/Q29584895,"growing of cereals (except rice), leguminous crops and oil seeds",01.11
+http://www.wikidata.org/entity/Q29585231,"manufacture of other articles of concrete, plaster and cement",23.69
+http://www.wikidata.org/entity/Q29585064,manufacture of leather clothes,14.11
+http://www.wikidata.org/entity/Q29585238,Cold drawing of bars,24.31
+http://www.wikidata.org/entity/Q29584416,mining of non-ferrous metal ores,07.2
+http://www.wikidata.org/entity/Q29584908,growing of grapes,01.21
+http://www.wikidata.org/entity/Q180538,fishery,03.1
+http://www.wikidata.org/entity/Q29584959,marine fishing,03.11
+http://www.wikidata.org/entity/Q29584961,Freshwater fishing,03.12
+http://www.wikidata.org/entity/Q845249,logging,02.2
+http://www.wikidata.org/entity/Q29584400,gathering of wild growing non-wood products,02.3
+http://www.wikidata.org/entity/Q29584403,support services to forestry,02.4
+http://www.wikidata.org/entity/Q29585015,"manufacture of macaroni, noodles, couscous and similar farinaceous products",10.73
+http://www.wikidata.org/entity/Q188989,aquaculture,03.2
+http://www.wikidata.org/entity/Q29584968,Freshwater aquaculture,03.22
+http://www.wikidata.org/entity/Q1961917,extraction of salt,08.93
+http://www.wikidata.org/entity/Q29585667,"motion picture, video and television programme post-production activities",59.12
+http://www.wikidata.org/entity/Q29585686,other information service activities n.e.c.,63.9
+http://www.wikidata.org/entity/Q29585572,retail sale of tobacco products in specialised stores,47.26
+http://www.wikidata.org/entity/Q29585607,"retail sale of flowers, plants, seeds, fertilisers, pet animals and pet food in specialised stores",47.76
+http://www.wikidata.org/entity/Q29585480,Agents involved in the sale of timber and building materials,46.13
+http://www.wikidata.org/entity/Q29584863,Other residential care activities,87.9
+http://www.wikidata.org/entity/Q29585229,manufacture of mortars,23.64
+http://www.wikidata.org/entity/Q29585501,Wholesale of fruit and vegetables,46.31
+http://www.wikidata.org/entity/Q29585599,retail sale of clothing in specialised stores,47.71
+http://www.wikidata.org/entity/Q29585623,other passenger land transport n.e.c.,49.39
+http://www.wikidata.org/entity/Q29585589,"retail sale of furniture, lighting equipment and other household articles in specialised stores",47.59
+http://www.wikidata.org/entity/Q921773,engineering company,71.12
+http://www.wikidata.org/entity/Q142202658,Heura Gestió Ambiental,71.12
+http://www.wikidata.org/entity/Q29586095,Repair of consumer electronics,95.21
+http://www.wikidata.org/entity/Q29585012,manufacture of bread; manufacture of fresh pastry goods and cakes,10.71
+http://www.wikidata.org/entity/Q29585026,manufacture of homogenised food preparations and dietetic food,10.86
+http://www.wikidata.org/entity/Q29585258,"Manufacture of other tanks, reservoirs and containers of metal",25.29
+http://www.wikidata.org/entity/Q29585481,"agents involved in the sale of machinery, industrial equipment, ships and aircraft",46.14
+http://www.wikidata.org/entity/Q29585516,Wholesale of clothing and footwear,46.42
+http://www.wikidata.org/entity/Q29585530,Wholesale of other household goods,46.49
+http://www.wikidata.org/entity/Q29586041,activities of amusement parks and theme parks,93.21
+http://www.wikidata.org/entity/Q29586114,Repair of other personal and household goods,95.29
+http://www.wikidata.org/entity/Q29585019,"manufacture of cocoa, chocolate and sugar confectionery",10.82
+http://www.wikidata.org/entity/Q29585463,other building completion and finishing,43.39
+http://www.wikidata.org/entity/Q29584388,growing of perennial crops,01.2
+http://www.wikidata.org/entity/Q29585243,Cold drawing of wire,24.34
+http://www.wikidata.org/entity/Q29585283,"Manufacture of instruments and appliances for measuring, testing and navigation",26.51
+http://www.wikidata.org/entity/Q29585485,"Agents involved in the sale of food, beverages and tobacco",46.17
+http://www.wikidata.org/entity/Q29585654,Event catering activities,56.21
+http://www.wikidata.org/entity/Q29584909,growing of tropical and subtropical fruits,01.22
+http://www.wikidata.org/entity/Q29585625,removal services,49.42
+http://www.wikidata.org/entity/Q29585710,"Other activities auxiliary to financial services, except insurance and pension funding",66.19
+http://www.wikidata.org/entity/Q29586090,repair of communication equipment,95.12
+http://www.wikidata.org/entity/Q29586102,repair of footwear and leather goods,95.23
+http://www.wikidata.org/entity/Q29585622,taxi operation,49.32
+http://www.wikidata.org/entity/Q29585564,Other retail sale in non-specialised stores,47.19
+http://www.wikidata.org/entity/Q29585447,site preparation,43.12
+http://www.wikidata.org/entity/Q29585483,"agents involved in the sale of furniture, household goods, hardware and ironmongery",46.15
+http://www.wikidata.org/entity/Q29585571,Retail sale of beverages in specialised stores,47.25
+http://www.wikidata.org/entity/Q29584717,retail sale via stalls and markets,47.8
+http://www.wikidata.org/entity/Q29585661,periodicals publishing,58.14
+http://www.wikidata.org/entity/Q29584762,other telecommunications activities,61.9
+http://www.wikidata.org/entity/Q29585456,plastering,43.31
+http://www.wikidata.org/entity/Q29585707,security and commodity contracts brokerage,66.12
+http://www.wikidata.org/entity/Q29585524,Wholesale of pharmaceutical goods,46.46
+http://www.wikidata.org/entity/Q140391221,Direct Derma Supplies,46.46
+http://www.wikidata.org/entity/Q29585527,Wholesale of watches and jewellery,46.48
+http://www.wikidata.org/entity/Q29585276,Manufacture of fasteners and screw machine products,25.94
+http://www.wikidata.org/entity/Q29585277,manufacture of other fabricated metal products n.e.c.,25.99
+http://www.wikidata.org/entity/Q29585455,other construction installation,43.29
+http://www.wikidata.org/entity/Q29585458,joinery installation,43.32
+http://www.wikidata.org/entity/Q29585568,"retail sale of fish, crustaceans and molluscs in specialised stores",47.23
+http://www.wikidata.org/entity/Q29585642,Cargo handling,52.24
+http://www.wikidata.org/entity/Q29585093,Manufacture of assembled parquet floors,16.22
+http://www.wikidata.org/entity/Q29585208,Manufacture of ceramic sanitary fixtures,23.42
+http://www.wikidata.org/entity/Q29585490,"Wholesale of grain, unmanufactured tobacco, seeds and animal feeds",46.21
+http://www.wikidata.org/entity/Q29585503,Wholesale of meat and meat products,46.32
+http://www.wikidata.org/entity/Q29585504,"Wholesale of dairy products, eggs and edible oils and fats",46.33
+http://www.wikidata.org/entity/Q29585577,"Retail sale of computers, peripheral units and software in specialised stores",47.41
+http://www.wikidata.org/entity/Q29584745,holiday and other short-stay accommodation,55.2
+http://www.wikidata.org/entity/Q29585664,Other software publishing,58.29
+http://www.wikidata.org/entity/Q29585437,Construction of utility projects for fluids,42.21
+http://www.wikidata.org/entity/Q29585460,floor and wall covering,43.33
+http://www.wikidata.org/entity/Q29585507,Wholesale of tobacco products,46.35
+http://www.wikidata.org/entity/Q29585578,Retail sale of telecommunications equipment in specialised stores,47.42
+http://www.wikidata.org/entity/Q29585579,retail sale of audio and video equipment in specialised stores,47.43
+http://www.wikidata.org/entity/Q29585689,other monetary intermediation,64.19
+http://www.wikidata.org/entity/Q29585731,public relations and communication activities,70.21
+http://www.wikidata.org/entity/Q29585918,renting and leasing of other personal and household goods,77.29
+http://www.wikidata.org/entity/Q29585920,renting and leasing of agricultural machinery and equipment,77.31
+http://www.wikidata.org/entity/Q29585916,renting and leasing of recreational and sports goods,77.21
+http://www.wikidata.org/entity/Q25388944,other food service activities,56.29
+http://www.wikidata.org/entity/Q29584912,growing of citrus fruits,01.23
+http://www.wikidata.org/entity/Q29585030,manufacture of prepared feeds for farm animals,10.91
+http://www.wikidata.org/entity/Q29584899,"growing of vegetables and melons, roots and tubers",01.13
+http://www.wikidata.org/entity/Q29585023,manufacture of condiments and seasonings,10.84
+http://www.wikidata.org/entity/Q227870,manufacture of sugar,10.81
+http://www.wikidata.org/entity/Q29585010,Manufacture of grain mill products,10.61
+http://www.wikidata.org/entity/Q29584979,Mining of uranium and thorium ores,07.21
+http://www.wikidata.org/entity/Q29585979,Other education n.e.c.,85.59
+http://www.wikidata.org/entity/Q29585987,general medical practice activities,86.21
+http://www.wikidata.org/entity/Q29585990,specialist medical practice activities,86.22
+http://www.wikidata.org/entity/Q29586001,child day-care activities,88.91
+http://www.wikidata.org/entity/Q29586002,other social work activities without accommodation n.e.c.,88.99
+http://www.wikidata.org/entity/Q29586027,operation of sports facilities,93.11
+http://www.wikidata.org/entity/Q29586031,activities of sport clubs,93.12
+http://www.wikidata.org/entity/Q29586033,fitness facilities,93.13
+http://www.wikidata.org/entity/Q29586038,Other sports activities,93.19
+http://www.wikidata.org/entity/Q139099980,TRW'Organisation,93.19
+http://www.wikidata.org/entity/Q29586085,repair of computers and peripheral equipment,95.11
+http://www.wikidata.org/entity/Q138679099,IT For Prof,95.11
+http://www.wikidata.org/entity/Q29586099,Repair of household appliances and home and garden equipment,95.22
+http://www.wikidata.org/entity/Q137901253,Q137901253,Location et exploitation de biens immobiliers propres ou loués
+http://www.wikidata.org/entity/Q29585274,manufacture of light metal packaging,25.92
+http://www.wikidata.org/entity/Q29585279,manufacture of loaded electronic boards,26.12
+http://www.wikidata.org/entity/Q29585284,manufacture of watches and clocks,26.52
+http://www.wikidata.org/entity/Q29585288,"manufacture of electric motors, generators and transformers",27.11
+http://www.wikidata.org/entity/Q29585290,Manufacture of electricity distribution and control apparatus,27.12
+http://www.wikidata.org/entity/Q29585294,manufacture of fibre optic cables,27.31
+http://www.wikidata.org/entity/Q29585295,manufacture of other electronic and electric wires and cables,27.32
+http://www.wikidata.org/entity/Q29585297,Manufacture of wiring devices,27.33
+http://www.wikidata.org/entity/Q29585300,Manufacture of electric domestic appliances,27.51
+http://www.wikidata.org/entity/Q29585302,manufacture of non-electric domestic appliances,27.52
+http://www.wikidata.org/entity/Q29585321,Manufacture of power-driven hand tools,28.24
+http://www.wikidata.org/entity/Q29585324,Manufacture of non-domestic cooling and ventilation equipment,28.25
+http://www.wikidata.org/entity/Q29585327,manufacture of other general-purpose machinery n.e.c.,28.29
+http://www.wikidata.org/entity/Q29585330,manufacture of metal forming machinery,28.41
+http://www.wikidata.org/entity/Q29585336,"manufacture of machinery for food, beverage and tobacco processing",28.93
+http://www.wikidata.org/entity/Q29585338,"Manufacture of machinery for textile, apparel and leather production",28.94
+http://www.wikidata.org/entity/Q29585340,manufacture of machinery for paper and paperboard production,28.95
+http://www.wikidata.org/entity/Q29585343,manufacture of plastics and rubber machinery,28.96
+http://www.wikidata.org/entity/Q29585346,manufacture of other special-purpose machinery n.e.c.,28.99
+http://www.wikidata.org/entity/Q29585354,building of ships and floating structures,30.11
+http://www.wikidata.org/entity/Q893164,building of pleasure and sporting boats,30.12
+http://www.wikidata.org/entity/Q29585361,Manufacture of motorcycles,30.91
+http://www.wikidata.org/entity/Q29585363,Manufacture of bicycles and invalid carriages,30.92
+http://www.wikidata.org/entity/Q29585364,Manufacture of other transport equipment n.e.c.,30.99
+http://www.wikidata.org/entity/Q29584653,manufacturing n.e.c.,32.9
+http://www.wikidata.org/entity/Q29585384,Manufacture of brooms and brushes,32.91
+http://www.wikidata.org/entity/Q29585385,other manufacturing n.e.c.,32.99
+http://www.wikidata.org/entity/Q29585423,Treatment and disposal of non-hazardous waste,38.21
+http://www.wikidata.org/entity/Q29585424,Treatment and disposal of hazardous waste,38.22
+http://www.wikidata.org/entity/Q29585433,construction of roads and motorways,42.11
+http://www.wikidata.org/entity/Q29585442,Construction of other civil engineering projects n.e.c.,42.99
+http://www.wikidata.org/entity/Q29585464,roofing,43.91
+http://www.wikidata.org/entity/Q141103963,SN Menuiserie Bertin,43.91
+http://www.wikidata.org/entity/Q29585472,Wholesale trade of motor vehicle parts and accessories,45.31
+http://www.wikidata.org/entity/Q29585484,"agents involved in the sale of textiles, clothing, fur, footwear and leather goods",46.16
+http://www.wikidata.org/entity/Q29585498,wholesale of live animals,46.23
+http://www.wikidata.org/entity/Q29585506,Wholesale of beverages,46.34
+http://www.wikidata.org/entity/Q29585511,"Wholesale of other food, including fish, crustaceans and molluscs",46.38
+http://www.wikidata.org/entity/Q29585513,"Non-specialised wholesale of food, beverages and tobacco",46.39
+http://www.wikidata.org/entity/Q29585517,Wholesale of electrical household appliances,46.43
+http://www.wikidata.org/entity/Q29585519,Wholesale of china and glassware and cleaning materials,46.44
+http://www.wikidata.org/entity/Q29585521,Wholesale of perfume and cosmetics,46.45
+http://www.wikidata.org/entity/Q29585531,"Wholesale of computers, computer peripheral equipment and software",46.51
+http://www.wikidata.org/entity/Q29585533,wholesale of electronic and telecommunications equipment and parts,46.52
+http://www.wikidata.org/entity/Q29585537,wholesale of machine tools,46.62
+http://www.wikidata.org/entity/Q29585539,"wholesale of mining, construction and civil engineering machinery",46.63
+http://www.wikidata.org/entity/Q29585541,wholesale of machinery for the textile industry and of sewing and knitting machines,46.64
+http://www.wikidata.org/entity/Q29585542,Wholesale of office furniture,46.65
+http://www.wikidata.org/entity/Q29585544,Wholesale of other office machinery and equipment,46.66
+http://www.wikidata.org/entity/Q29585545,Wholesale of other machinery and equipment,46.69
+http://www.wikidata.org/entity/Q29584702,Other specialised wholesale,46.7
+http://www.wikidata.org/entity/Q29585547,"Wholesale of solid, liquid and gaseous fuels and related products",46.71
+http://www.wikidata.org/entity/Q29585548,Wholesale of metals and metal ores,46.72
+http://www.wikidata.org/entity/Q29585558,Wholesale of waste and scrap,46.77
+http://www.wikidata.org/entity/Q29585561,"retail sale in non-specialised stores with food, beverages or tobacco predominating",47.11
+http://www.wikidata.org/entity/Q29585565,retail sale of fruit and vegetables in specialised stores,47.21
+http://www.wikidata.org/entity/Q29585567,retail sale of meat and meat products in specialised stores,47.22
+http://www.wikidata.org/entity/Q29585582,retail sale of textiles in specialised stores,47.51
+http://www.wikidata.org/entity/Q29585583,"Retail sale of hardware, paints and glass in specialised stores",47.52
+http://www.wikidata.org/entity/Q29585585,"Retail sale of carpets, rugs, wall and floor coverings in specialised stores",47.53
+http://www.wikidata.org/entity/Q29585587,retail sale of electrical household appliances in specialised stores,47.54
+http://www.wikidata.org/entity/Q29585590,Retail sale of books in specialised stores,47.61
+http://www.wikidata.org/entity/Q29585592,retail sale of newspapers and stationery in specialised stores,47.62
+http://www.wikidata.org/entity/Q29585593,record sales,47.63
+http://www.wikidata.org/entity/Q29585596,retail sale of games and toys in specialised stores,47.65
+http://www.wikidata.org/entity/Q29585600,Retail sale of footwear and leather goods in specialised stores,47.72
+http://www.wikidata.org/entity/Q29585602,Dispensing chemist in specialised stores,47.73
+http://www.wikidata.org/entity/Q29585608,retail sale of watches and jewellery in specialised stores,47.77
+http://www.wikidata.org/entity/Q29585609,other retail sale of new goods in specialised stores,47.78
+http://www.wikidata.org/entity/Q29585612,"retail sale via stalls and markets of food, beverages and tobacco products",47.81
+http://www.wikidata.org/entity/Q29585613,"Retail sale via stalls and markets of textiles, clothing and footwear",47.82
+http://www.wikidata.org/entity/Q29585614,retail sale via stalls and markets of other goods,47.89
+http://www.wikidata.org/entity/Q29585617,"Other retail sale not in stores, stalls or markets",47.99
+http://www.wikidata.org/entity/Q137121796,Steppr,47.99
+http://www.wikidata.org/entity/Q29585621,urban and suburban passenger land transport,49.31
+http://www.wikidata.org/entity/Q29585638,Service activities incidental to land transportation,52.21
+http://www.wikidata.org/entity/Q29585640,Service activities incidental to water transportation,52.22
+http://www.wikidata.org/entity/Q29585644,Other transportation support activities,52.29
+http://www.wikidata.org/entity/Q29585665,"motion picture, video and television programme production activities",59.11
+http://www.wikidata.org/entity/Q29585669,Motion picture projection activities,59.14
+http://www.wikidata.org/entity/Q29585683,Web portals,63.12
+http://www.wikidata.org/entity/Q29585685,News agency activities,63.91
+http://www.wikidata.org/entity/Q29585695,other credit granting,64.92
+http://www.wikidata.org/entity/Q29585697,"Other financial service activities, except insurance and pension funding n.e.c.",64.99
+http://www.wikidata.org/entity/Q29585712,risk and damage evaluation,66.21
+http://www.wikidata.org/entity/Q29585715,other activities auxiliary to insurance and pension funding,66.29
+http://www.wikidata.org/entity/Q29585914,Renting and leasing of cars and light motor vehicles,77.11
+http://www.wikidata.org/entity/Q29585915,renting and leasing of trucks,77.12
+http://www.wikidata.org/entity/Q29585921,renting and leasing of construction and civil engineering machinery and equipment,77.32
+http://www.wikidata.org/entity/Q29585922,Renting and leasing of office machinery and equipment (including computers),77.33
+http://www.wikidata.org/entity/Q29585923,Renting and leasing of water transport equipment,77.34
+http://www.wikidata.org/entity/Q29585941,general cleaning of buildings,81.21
+http://www.wikidata.org/entity/Q29585946,"Photocopying, document preparation and other specialised office support activities",82.19
+http://www.wikidata.org/entity/Q29584838,business support service activities n.e.c.,82.9
+http://www.wikidata.org/entity/Q29585951,activities of collection agencies and credit bureaus,82.91
+http://www.wikidata.org/entity/Q29585952,packaging activities,82.92
+http://www.wikidata.org/entity/Q29585953,Other business support service activities n.e.c.,82.99
+http://www.wikidata.org/entity/Q29585974,Sports and recreation education,85.51
+http://www.wikidata.org/entity/Q29585976,cultural education,85.52
+http://www.wikidata.org/entity/Q29585978,driving school activities,85.53

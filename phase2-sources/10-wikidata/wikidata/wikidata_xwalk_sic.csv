@@ -1,0 +1,1791 @@
+item,itemLabel,code
+http://www.wikidata.org/entity/Q123187927,Metal Mining,10
+http://www.wikidata.org/entity/Q123187807,Copper Ores,102
+http://www.wikidata.org/entity/Q123187061,Lead and Zinc Ores,1031
+http://www.wikidata.org/entity/Q123209600,Gold and Silver Ores,104
+http://www.wikidata.org/entity/Q123190458,Bauxite and Other Aluminum Ores,105
+http://www.wikidata.org/entity/Q123190459,Mercury Ores,1092
+http://www.wikidata.org/entity/Q123209605,Bituminous Coal and Lignite Mining,121
+http://www.wikidata.org/entity/Q123187931,Oil and Gas Extraction,13
+http://www.wikidata.org/entity/Q123187816,Natural Gas Liquids,132
+http://www.wikidata.org/entity/Q123209614,Crushed and Broken Stone,142
+http://www.wikidata.org/entity/Q123187937,General Building Contractors,15
+http://www.wikidata.org/entity/Q123187941,Heavy Construction Contractors,16
+http://www.wikidata.org/entity/Q123209626,Highway and Street Construction,161
+http://www.wikidata.org/entity/Q123187942,"Water, Sewer, Pipeline, and Communications and Power Line Construction",1623
+http://www.wikidata.org/entity/Q123187944,Special Trade Contractors,17
+http://www.wikidata.org/entity/Q123187106,Electrical Work,1731
+http://www.wikidata.org/entity/Q123209641,"Roofing, Siding and Sheet Metal Work",176
+http://www.wikidata.org/entity/Q123187113,"Roofing, Siding, and Sheet Metal Work",1761
+http://www.wikidata.org/entity/Q123187114,Water Well Drilling,178
+http://www.wikidata.org/entity/Q123187948,food and kindred products,20
+http://www.wikidata.org/entity/Q123210351,meat products,201
+http://www.wikidata.org/entity/Q123210352,dairy products,202
+http://www.wikidata.org/entity/Q123187952,Canned Specialties,2032
+http://www.wikidata.org/entity/Q123209657,Bakery Products,205
+http://www.wikidata.org/entity/Q123187963,"Vegetable Oil Mills, Except Corn, Cottonseed, and Soybeans",2076
+http://www.wikidata.org/entity/Q123187161,Cigars,212
+http://www.wikidata.org/entity/Q123209685,Chewing and Smoking Tobacco,213
+http://www.wikidata.org/entity/Q123188223,Tobacco Stemming and Redrying,214
+http://www.wikidata.org/entity/Q123188224,Textile Mill Products,22
+http://www.wikidata.org/entity/Q123209693,"Broadwoven Fabric Mills, Manmade",222
+http://www.wikidata.org/entity/Q123209713,Miscellaneous Textile Goods,229
+http://www.wikidata.org/entity/Q123188235,Apparel and Other Textile Products,23
+http://www.wikidata.org/entity/Q123188240,Men's and Boys' Trousers and Slacks,2325
+http://www.wikidata.org/entity/Q123188242,"Men's and Boys' Clothing, Not Elsewhere Classified",2329
+http://www.wikidata.org/entity/Q123209724,Girls’ and Children’s Outerwear,236
+http://www.wikidata.org/entity/Q123209727,Miscellaneous Apparel and Accessories,238
+http://www.wikidata.org/entity/Q123212298,Miscellaneous Fabricated Textile Products,239
+http://www.wikidata.org/entity/Q123187184,Logging,241
+http://www.wikidata.org/entity/Q123212307,Wood Containers,244
+http://www.wikidata.org/entity/Q123187984,Furniture and Fixtures,25
+http://www.wikidata.org/entity/Q123212310,Household Furniture,251
+http://www.wikidata.org/entity/Q123187988,Public Building and Related Furniture,253
+http://www.wikidata.org/entity/Q123212315,Miscellaneous Furniture and Fixtures,259
+http://www.wikidata.org/entity/Q123199480,Building Paper and Board Mills,266
+http://www.wikidata.org/entity/Q123187210,"Coated and Laminated Paper, Not Elsewhere Classified",2672
+http://www.wikidata.org/entity/Q123209749,Books,273
+http://www.wikidata.org/entity/Q123199482,Photoengraving,2793
+http://www.wikidata.org/entity/Q123188007,Chemicals and Allied Products [Manufacturing],28
+http://www.wikidata.org/entity/Q123187241,"Fertilizers, Mixing Only",2875
+http://www.wikidata.org/entity/Q123188015,Petroleum and Coal Products,29
+http://www.wikidata.org/entity/Q123199413,Miscellaneous Plastics Products,307
+http://www.wikidata.org/entity/Q123187265,Leather Tanning and Finishing,311
+http://www.wikidata.org/entity/Q123209815,"Footwear, Except Rubber",314
+http://www.wikidata.org/entity/Q123188025,Brick and Structural Clay Tile,3251
+http://www.wikidata.org/entity/Q123188031,Primary Metal Industries,33
+http://www.wikidata.org/entity/Q123209838,Primary Nonferrous Metals,333
+http://www.wikidata.org/entity/Q123188034,Secondary Smelting and Refining of Nonferrous Metals,3341
+http://www.wikidata.org/entity/Q123209842,Nonferrous Foundries (Castings),336
+http://www.wikidata.org/entity/Q123187312,"Nonferrous Die-Castings, Except Aluminum",3364
+http://www.wikidata.org/entity/Q123209844,Miscellaneous Primary Metal Products,339
+http://www.wikidata.org/entity/Q123188263,Fabricated Metal Products,34
+http://www.wikidata.org/entity/Q123187822,"Metal Shipping Barrels, Drums, Kegs, and Pails",3412
+http://www.wikidata.org/entity/Q123209848,"Plumbing and Heating, Except Electric",343
+http://www.wikidata.org/entity/Q123187321,Enameled Iron and Metal Sanitary Ware,3431
+http://www.wikidata.org/entity/Q123209850,Fabricated Structural Metal Products,344
+http://www.wikidata.org/entity/Q123221195,"Ordnance and Accessories, Not Elsewhere Classified [including Ammunition and Small Arms]",348
+http://www.wikidata.org/entity/Q123209858,Miscellaneous Fabricated Metal Products,349
+http://www.wikidata.org/entity/Q123209862,Construction and Related Machinery,353
+http://www.wikidata.org/entity/Q123187349,Elevators and Moving Stairways,3534
+http://www.wikidata.org/entity/Q123199433,Food Products Machinery [1972–1987 definition],3551
+http://www.wikidata.org/entity/Q123187835,Air and Gas Compressors,3563
+http://www.wikidata.org/entity/Q123188371,"Calculating and Accounting Machines, Except Electronic Computers",3578
+http://www.wikidata.org/entity/Q123209867,"Industrial Machinery, Not Elsewhere Classified",359
+http://www.wikidata.org/entity/Q123209869,Electrical Industrial Apparatus,362
+http://www.wikidata.org/entity/Q123188376,Electric Housewares and Fans,3634
+http://www.wikidata.org/entity/Q123221174,"Household Audio and Video Equipment, and Audio Recordings",365
+http://www.wikidata.org/entity/Q123190480,"Electron Tubes, Transmitting",3673
+http://www.wikidata.org/entity/Q123187885,Electronic Connectors,3678
+http://www.wikidata.org/entity/Q123188383,Transportation Equipment,37
+http://www.wikidata.org/entity/Q123187436,Musical Instruments,393
+http://www.wikidata.org/entity/Q123187436,Musical Instruments,3931
+http://www.wikidata.org/entity/Q123187439,"Sporting and Athletic Goods, Not Elsewhere Classified",3949
+http://www.wikidata.org/entity/Q123199488,"Needles, Pins, and Fasteners",3964
+http://www.wikidata.org/entity/Q123188058,Signs and Advertising Specialties,3993
+http://www.wikidata.org/entity/Q123187446,Burial Caskets,3995
+http://www.wikidata.org/entity/Q123221369,Railroad Transportation,40
+http://www.wikidata.org/entity/Q123209903,Railroads,401
+http://www.wikidata.org/entity/Q123188060,Railroad Switching and Terminal Establishments,4013
+http://www.wikidata.org/entity/Q123188061,Local and Interurban Passenger Transit,41
+http://www.wikidata.org/entity/Q123187450,Taxicabs,412
+http://www.wikidata.org/entity/Q123209911,"Trucking and Courier Services, Except Air",421
+http://www.wikidata.org/entity/Q123209912,Public Warehousing and Storage,422
+http://www.wikidata.org/entity/Q123190482,Household Goods Warehousing,4224
+http://www.wikidata.org/entity/Q123209915,Trucking Terminal Facilities,423
+http://www.wikidata.org/entity/Q123209916,Deep Sea Foreign Transportation of Freight,441
+http://www.wikidata.org/entity/Q123187461,Deep Sea Domestic Transportation of Freight,442
+http://www.wikidata.org/entity/Q123187463,"Water Transportation of Freight, Not Elsewhere Classified",444
+http://www.wikidata.org/entity/Q123199440,Transportation on Rivers and Canals,444
+http://www.wikidata.org/entity/Q123290230,SIC code 444 [unspecified definition],444
+http://www.wikidata.org/entity/Q123221199,Local Water Transportation,445
+http://www.wikidata.org/entity/Q123187464,Towing and Tugboat Services,4492
+http://www.wikidata.org/entity/Q123221175,"Air Transportation, Scheduled, and Air Courier",451
+http://www.wikidata.org/entity/Q123199494,Freight Transportation Arrangement [1972–1987 definition],4723
+http://www.wikidata.org/entity/Q123188089,Communications,48
+http://www.wikidata.org/entity/Q123209945,Cable and Other Pay TV Services,484
+http://www.wikidata.org/entity/Q123209959,"Motor Vehicles, Parts and Supplies",501
+http://www.wikidata.org/entity/Q123188400,Home Furnishings,5023
+http://www.wikidata.org/entity/Q123209965,"Metals and Minerals, Except Petroleum",505
+http://www.wikidata.org/entity/Q123209966,Electrical Goods,506
+http://www.wikidata.org/entity/Q123187506,Printing and Writing Paper,5111
+http://www.wikidata.org/entity/Q123210826,Meat and Fish Markets,542
+http://www.wikidata.org/entity/Q123187539,Dairy Products Stores,5451
+http://www.wikidata.org/entity/Q123187543,Recreational Vehicle Dealers,556
+http://www.wikidata.org/entity/Q123210859,Functions Closely Related to Banking,605
+http://www.wikidata.org/entity/Q123188121,Nondepository Credit Institutions,61
+http://www.wikidata.org/entity/Q123187586,"Credit Unions, Not Federally Chartered",6143
+http://www.wikidata.org/entity/Q123188125,Miscellaneous Business Credit Institutions,6159
+http://www.wikidata.org/entity/Q123210030,Security Brokers and Dealers,621
+http://www.wikidata.org/entity/Q122238650,Managing General Agents' Association,63
+http://www.wikidata.org/entity/Q123188132,Insurance Carriers,63
+http://www.wikidata.org/entity/Q123188134,Life Insurance,631
+http://www.wikidata.org/entity/Q122238650,Managing General Agents' Association,639
+http://www.wikidata.org/entity/Q123187867,"Insurance Carriers, Not Elsewhere Classified",639
+http://www.wikidata.org/entity/Q123188141,"Insurance Agents, Brokers, and Service",6411
+http://www.wikidata.org/entity/Q125450072,Choice Mutual,6411
+http://www.wikidata.org/entity/Q123187596,Title Abstract Offices,654
+http://www.wikidata.org/entity/Q123187598,Cemetery Subdividers and Developers,6553
+http://www.wikidata.org/entity/Q123199534,"Combinations of Real Estate, Insurance, Loans, Law Offices",66
+http://www.wikidata.org/entity/Q123188146,Holding and Other Investment Offices,67
+http://www.wikidata.org/entity/Q123187599,Offices of Bank Holding Companies,6712
+http://www.wikidata.org/entity/Q123210065,Miscellaneous Investing,679
+http://www.wikidata.org/entity/Q123187604,Patent Owners and Lessors,6794
+http://www.wikidata.org/entity/Q123188153,Personal Services,72
+http://www.wikidata.org/entity/Q123210078,"Laundry, Cleaning and Garment Services",721
+http://www.wikidata.org/entity/Q123187617,"Photographic Studios, Portrait",722
+http://www.wikidata.org/entity/Q123188156,Barber Shops,7241
+http://www.wikidata.org/entity/Q123210093,Funeral Service and Crematories,726
+http://www.wikidata.org/entity/Q106309601,Duck Creek Technologies,73
+http://www.wikidata.org/entity/Q123188160,Business Services,73
+http://www.wikidata.org/entity/Q123188324,Prepackaged Software,7372
+http://www.wikidata.org/entity/Q123199420,Computer Programming and Software,7372
+http://www.wikidata.org/entity/Q123290235,SIC code 7372 [unspecified definition],7372
+http://www.wikidata.org/entity/Q123188410,"Business Services, Not Elsewhere Classified",7399
+http://www.wikidata.org/entity/Q123210136,"Automotive Services, Except Repair",754
+http://www.wikidata.org/entity/Q123188334,Miscellaneous Repair Services,76
+http://www.wikidata.org/entity/Q123210144,"Watch, Clock and Jewelry Repair",763
+http://www.wikidata.org/entity/Q123188426,Amusement and Recreational Services,79
+http://www.wikidata.org/entity/Q123190490,Billiard and Pool Establishments,7932
+http://www.wikidata.org/entity/Q123210190,Hospitals,806
+http://www.wikidata.org/entity/Q123188442,"Specialty Hospitals, Except Psychiatric",8069
+http://www.wikidata.org/entity/Q123187872,Legal Services,81
+http://www.wikidata.org/entity/Q123187873,Elementary and Secondary Schools,821
+http://www.wikidata.org/entity/Q123188451,Social Services,83
+http://www.wikidata.org/entity/Q123210238,Botanical and Zoological Gardens,842
+http://www.wikidata.org/entity/Q123188185,Membership Organizations,86
+http://www.wikidata.org/entity/Q123187678,business associations,861
+http://www.wikidata.org/entity/Q123210411,Engineering and Architectural Services [1987–present definition],871
+http://www.wikidata.org/entity/Q123187689,Private Households,88
+http://www.wikidata.org/entity/Q123188195,Miscellaneous Services,89
+http://www.wikidata.org/entity/Q123188458,"Justice, Public Order, and Safety",92
+http://www.wikidata.org/entity/Q123210258,Public Order and Safety,922
+http://www.wikidata.org/entity/Q123187695,Police Protection,9221
+http://www.wikidata.org/entity/Q123188198,Administration of Human Resources,94
+http://www.wikidata.org/entity/Q123187702,Administration of Public Health Programs,943
+http://www.wikidata.org/entity/Q123210269,Housing and Urban Development Programs,953
+http://www.wikidata.org/entity/Q123187928,"Ferroalloy Ores, Except Vanadium",106
+http://www.wikidata.org/entity/Q123209603,Miscellaneous Metal Ores,109
+http://www.wikidata.org/entity/Q123187813,Anthracite Mining,11
+http://www.wikidata.org/entity/Q123187813,Anthracite Mining,111
+http://www.wikidata.org/entity/Q123209605,Bituminous Coal and Lignite Mining,122
+http://www.wikidata.org/entity/Q123209612,Oil and Gas Field Services,138
+http://www.wikidata.org/entity/Q123190461,Fire Clay,1453
+http://www.wikidata.org/entity/Q123190469,"Talc, Soapstone, and Pyrophyllite",1496
+http://www.wikidata.org/entity/Q123211829,Residential Building Construction,152
+http://www.wikidata.org/entity/Q123187940,General Contractors-Industrial Buildings and Warehouses,1541
+http://www.wikidata.org/entity/Q123187943,"Heavy Construction, Not Elsewhere Classified",1629
+http://www.wikidata.org/entity/Q123187106,Electrical Work,173
+http://www.wikidata.org/entity/Q123210350,Miscellaneous Special Trade Contractors,179
+http://www.wikidata.org/entity/Q123187950,Poultry Slaughtering and Processing,2015
+http://www.wikidata.org/entity/Q123187126,Creamery Butter,2021
+http://www.wikidata.org/entity/Q123187136,Prepared Flour Mixes and Doughs,2045
+http://www.wikidata.org/entity/Q123188213,Cookies and Crackers,2052
+http://www.wikidata.org/entity/Q123187147,Chewing Gum,2067
+http://www.wikidata.org/entity/Q123199468,Woven Carpets and Rugs,2271
+http://www.wikidata.org/entity/Q123209716,Men’s and Boys’ Furnishings,232
+http://www.wikidata.org/entity/Q123188244,"Women's, Misses', and Juniors' Dresses",2335
+http://www.wikidata.org/entity/Q123188247,"Women's, Misses', and Juniors' Outerwear, Not Elsewhere Classified",2339
+http://www.wikidata.org/entity/Q123187979,Hardwood Dimension and Flooring Mills,2426
+http://www.wikidata.org/entity/Q123187192,Mobile Homes,2451
+http://www.wikidata.org/entity/Q123209736,Office Furniture,252
+http://www.wikidata.org/entity/Q123187819,"Stationery, Tablets, and Related Products",2648
+http://www.wikidata.org/entity/Q123187209,"Folding Paperboard Boxes, Including Sanitary",2657
+http://www.wikidata.org/entity/Q123209744,Newspapers,271
+http://www.wikidata.org/entity/Q123187219,Manifold Business Forms,276
+http://www.wikidata.org/entity/Q123188005,Greeting Cards,277
+http://www.wikidata.org/entity/Q123209774,Plastics Materials and Synthetics,282
+http://www.wikidata.org/entity/Q123209777,Drugs,283
+http://www.wikidata.org/entity/Q123209789,Industrial Organic Chemicals,286
+http://www.wikidata.org/entity/Q123188024,"Stone, Clay, Glass, and Concrete Products",32
+http://www.wikidata.org/entity/Q123187282,Vitreous China Plumbing Fixtures and China and Earthenware Fittings and Bathroom Accessories,3261
+http://www.wikidata.org/entity/Q123211272,Refrigeration and Service Machinery,358
+http://www.wikidata.org/entity/Q123187379,Measuring and Dispensing Pumps,3586
+http://www.wikidata.org/entity/Q123188375,Electrical and Electronic Equipment,36
+http://www.wikidata.org/entity/Q123187399,Residential Electric Lighting Fixtures,3645
+http://www.wikidata.org/entity/Q123187406,Semiconductors and Related Devices,3674
+http://www.wikidata.org/entity/Q123209881,Miscellaneous Electrical Equipment and Supplies,369
+http://www.wikidata.org/entity/Q123209887,Aircraft and Parts,372
+http://www.wikidata.org/entity/Q123308900,Aircraft Propellers and Propeller Parts,3723
+http://www.wikidata.org/entity/Q123188390,Boat  Building and Repairing,3732
+http://www.wikidata.org/entity/Q123187426,Automatic Controls for Regulating Residential and Commercial Environments and Appliances,3822
+http://www.wikidata.org/entity/Q123187897,X-Ray Apparatus and Tubes and Related Irradiation Apparatus,3844
+http://www.wikidata.org/entity/Q123211290,Ophthalmic Goods,385
+http://www.wikidata.org/entity/Q123210364,"Jewelry, Silverware and Plated Ware",391
+http://www.wikidata.org/entity/Q123187441,Marking Devices,3953
+http://www.wikidata.org/entity/Q123199565,Railway Express Service,404
+http://www.wikidata.org/entity/Q123210370,Local and Suburban Transportation,411
+http://www.wikidata.org/entity/Q123187451,Intercity and Rural Bus Transportation,413
+http://www.wikidata.org/entity/Q123209910,Bus Terminal and Service Facilities,417
+http://www.wikidata.org/entity/Q123188072,Water Transportation,44
+http://www.wikidata.org/entity/Q123199442,Certificated Air Transportation,4511
+http://www.wikidata.org/entity/Q123188080,"Air Transportation, Nonscheduled",452
+http://www.wikidata.org/entity/Q123199417,Noncertificated Air Transportation,452
+http://www.wikidata.org/entity/Q123290234,SIC code 452 [unspecified definition],452
+http://www.wikidata.org/entity/Q123199417,Noncertificated Air Transportation,4521
+http://www.wikidata.org/entity/Q123187496,Refrigeration Equipment and Supplies,5078
+http://www.wikidata.org/entity/Q123187504,"Jewelry, Watches, Precious Stones, and Precious Metals",5094
+http://www.wikidata.org/entity/Q123187510,"Women's, Children's, and Infants' Clothing and Accessories",5137
+http://www.wikidata.org/entity/Q123209985,Retail Nurseries and Garden Stores,526
+http://www.wikidata.org/entity/Q123188310,Auto and Home Supply Stores,553
+http://www.wikidata.org/entity/Q123187542,Boat Dealers,555
+http://www.wikidata.org/entity/Q123188313,Men's and Boys' Clothing and Accessory Stores,5611
+http://www.wikidata.org/entity/Q123210008,Women’s Accessory and Specialty Stores,563
+http://www.wikidata.org/entity/Q123188315,Miscellaneous Apparel and Accessory Stores,5699
+http://www.wikidata.org/entity/Q123210388,"Radio, Television and Computer Stores",573
+http://www.wikidata.org/entity/Q123187861,Drug Stores and Proprietary Stores,591
+http://www.wikidata.org/entity/Q123188115,Used Merchandise Stores,5932
+http://www.wikidata.org/entity/Q123187564,Jewelry Stores,5944
+http://www.wikidata.org/entity/Q123188127,"Security, Commodity Brokers, and Services",62
+http://www.wikidata.org/entity/Q123187591,Operators of Apartment Buildings,6513
+http://www.wikidata.org/entity/Q123187596,Title Abstract Offices,6541
+http://www.wikidata.org/entity/Q123188148,Oil Royalty Traders,6792
+http://www.wikidata.org/entity/Q123188151,Hotels and Motels,701
+http://www.wikidata.org/entity/Q123210071,Camps and Recreational Vehicle Parks,703
+http://www.wikidata.org/entity/Q123187614,"Drycleaning Plants, Except Rug Cleaning",7216
+http://www.wikidata.org/entity/Q123188155,Beauty Shops,723
+http://www.wikidata.org/entity/Q123199455,"Personnel Supply Services, Not Elsewhere Classified",7369
+http://www.wikidata.org/entity/Q123187641,Automobile Parking,752
+http://www.wikidata.org/entity/Q123199545,Paint Shops,7535
+http://www.wikidata.org/entity/Q123210156,Motion Picture Distribution and Services,782
+http://www.wikidata.org/entity/Q123188433,"Amusement and Recreation Services, Not Elsewhere Classified",7999
+http://www.wikidata.org/entity/Q123210187,Offices of Other Health Practitioners,804
+http://www.wikidata.org/entity/Q123187665,Psychiatric Hospitals,8063
+http://www.wikidata.org/entity/Q123210225,Job Training and Related Services,833
+http://www.wikidata.org/entity/Q123210242,Professional Organizations,862
+http://www.wikidata.org/entity/Q123210268,Environmental Quality,951
+http://www.wikidata.org/entity/Q123187713,"Regulation, Licensing, and Inspection of Miscellaneous Commercial Sectors",9651
+http://www.wikidata.org/entity/Q123187715,National Security,971
+http://www.wikidata.org/entity/Q123187717,Nonclassifiable Establishments,999
+http://www.wikidata.org/entity/Q123209527,Services,I
+http://www.wikidata.org/entity/Q123187929,Metal Mining Services,108
+http://www.wikidata.org/entity/Q123187814,Coal Mining Services,124
+http://www.wikidata.org/entity/Q123187071,"Crushed and Broken Stone, Not Elsewhere Classified",1429
+http://www.wikidata.org/entity/Q123211826,Nonmetallic Minerals Services,148
+http://www.wikidata.org/entity/Q123187939,Operative Builders,153
+http://www.wikidata.org/entity/Q123187939,Operative Builders,1531
+http://www.wikidata.org/entity/Q123209637,"Masonry, Stonework and Plastering",174
+http://www.wikidata.org/entity/Q123187110,Carpentry Work,1751
+http://www.wikidata.org/entity/Q123199466,Poultry Dressing Plants,2016
+http://www.wikidata.org/entity/Q123187137,Wet Corn Milling,2046
+http://www.wikidata.org/entity/Q123187138,Dog and Cat Food,2047
+http://www.wikidata.org/entity/Q123209664,Sugar and Confectionery Products,206
+http://www.wikidata.org/entity/Q123187165,"Broadwoven Fabric Mills, Cotton",221
+http://www.wikidata.org/entity/Q123187171,Carpets and Rugs,227
+http://www.wikidata.org/entity/Q123187171,Carpets and Rugs,2273
+http://www.wikidata.org/entity/Q123188233,Thread Mills,2284
+http://www.wikidata.org/entity/Q123187179,Cordage and Twine,2298
+http://www.wikidata.org/entity/Q123209722,"Hats, Caps and Millinery",235
+http://www.wikidata.org/entity/Q123209746,Periodicals,272
+http://www.wikidata.org/entity/Q123187222,Platemaking and Related Services,2796
+http://www.wikidata.org/entity/Q123209814,Footwear Cut Stock,313
+http://www.wikidata.org/entity/Q123209820,Handbags and Personal Leather Goods,317
+http://www.wikidata.org/entity/Q123209830,Pottery and Related Products,326
+http://www.wikidata.org/entity/Q123209832,"Concrete, Gypsum and Plaster Products",327
+http://www.wikidata.org/entity/Q123188026,"Concrete Products, Except Block and Brick",3272
+http://www.wikidata.org/entity/Q123209847,"Cutlery, Hand Tools and Hardware",342
+http://www.wikidata.org/entity/Q123187829,Crowns and Closures,3466
+http://www.wikidata.org/entity/Q123188357,Metal Foil and Leaf,3497
+http://www.wikidata.org/entity/Q123187833,Food Products Machinery [1987–present definition],3556
+http://www.wikidata.org/entity/Q123188368,Industrial and Commercial Fans and Blowers and Air  Purification Equipment,3564
+http://www.wikidata.org/entity/Q123188371,"Calculating and Accounting Machines, Except Electronic Computers",3574
+http://www.wikidata.org/entity/Q123187883,Household Audio and Video Equipment,3651
+http://www.wikidata.org/entity/Q123211285,"Guided Missiles, Space Vehicles, Parts",376
+http://www.wikidata.org/entity/Q123187424,"Search, Detection, Navigation, Guidance, Aeronautical, and Nautical Systems and  Instruments",3812
+http://www.wikidata.org/entity/Q123187435,"Jewelry, Precious Metal",3911
+http://www.wikidata.org/entity/Q123187447,"Linoleum, Asphalted-Felt-Base, and Other Hard Surface Floor Coverings, Not Elsewhere Classified",3996
+http://www.wikidata.org/entity/Q123188063,"Local Passenger Transportation, Not Elsewhere Classified",4119
+http://www.wikidata.org/entity/Q123187454,School Buses,415
+http://www.wikidata.org/entity/Q123187454,School Buses,4151
+http://www.wikidata.org/entity/Q123187459,United States Postal Service,43
+http://www.wikidata.org/entity/Q123199436,Noncontiguous Area Transportation,4421
+http://www.wikidata.org/entity/Q123199440,Transportation on Rivers and Canals,4441
+http://www.wikidata.org/entity/Q123209924,Water Transportation of Passengers,448
+http://www.wikidata.org/entity/Q123209930,"Airports, Flying Fields and Services",458
+http://www.wikidata.org/entity/Q123187474,Packing and Crating,4783
+http://www.wikidata.org/entity/Q123187481,Water Supply,494
+http://www.wikidata.org/entity/Q123209974,"Drugs, Proprietaries and Sundries",512
+http://www.wikidata.org/entity/Q123187518,Confectionery,5145
+http://www.wikidata.org/entity/Q123187537,Variety Stores,5331
+http://www.wikidata.org/entity/Q123188302,Grocery Stores,5411
+http://www.wikidata.org/entity/Q123188305,Retail Bakeries,5461
+http://www.wikidata.org/entity/Q123187544,Motorcycle Dealers,557
+http://www.wikidata.org/entity/Q123187546,"Automotive Dealers, Not Elsewhere Classified",559
+http://www.wikidata.org/entity/Q123210005,Women’s Clothing Stores,562
+http://www.wikidata.org/entity/Q123210385,Furniture and Homefurnishing Stores,571
+http://www.wikidata.org/entity/Q123199445,Music Stores,5733
+http://www.wikidata.org/entity/Q123187558,Drinking Places (Alcoholic Beverages),5813
+http://www.wikidata.org/entity/Q123188122,Federal and Federally-Sponsored Credit Agencies,6111
+http://www.wikidata.org/entity/Q123187588,Loan Brokers,6163
+http://www.wikidata.org/entity/Q123187589,Security and Commodity Exchanges,623
+http://www.wikidata.org/entity/Q123188139,Title Insurance,6361
+http://www.wikidata.org/entity/Q123187606,Rooming and Boarding Houses,702
+http://www.wikidata.org/entity/Q123187613,Coin-Operated Laundries and Drycleaning,7215
+http://www.wikidata.org/entity/Q123210097,Miscellaneous Personal Services,729
+http://www.wikidata.org/entity/Q123199451,Credit Reporting and Collection [1972–1987 definition],7321
+http://www.wikidata.org/entity/Q123187622,Adjustment and Collection Services,7322
+http://www.wikidata.org/entity/Q123188164,Secretarial and Court Reporting Services,7338
+http://www.wikidata.org/entity/Q123210114,Miscellaneous Equipment Rental and Leasing,735
+http://www.wikidata.org/entity/Q123210117,Personnel Supply Services,736
+http://www.wikidata.org/entity/Q123199541,Trading Stamp Services,7396
+http://www.wikidata.org/entity/Q123188338,Reupholstery and Furniture Repair,7641
+http://www.wikidata.org/entity/Q123199546,"Motion Picture Production, Except TV",7813
+http://www.wikidata.org/entity/Q123187653,"Motion Picture Theaters, Except Drive-In",7832
+http://www.wikidata.org/entity/Q123187667,Home Health Care Services,808
+http://www.wikidata.org/entity/Q123199458,Outpatient Care Facilities,808
+http://www.wikidata.org/entity/Q123290229,SIC code 808 [unspecified definition],808
+http://www.wikidata.org/entity/Q123188182,"Social Services, Not Elsewhere Classified",839
+http://www.wikidata.org/entity/Q123187700,"Public Finance, Taxation, and Monetary Policy",9311
+http://www.wikidata.org/entity/Q123210277,"Regulation, Administration of Utilities",963
+http://www.wikidata.org/entity/Q123187717,Nonclassifiable Establishments,99
+http://www.wikidata.org/entity/Q123209519,Mining,B
+http://www.wikidata.org/entity/Q123187818,"Oil and Gas Field Services, Not Elsewhere Classified",1389
+http://www.wikidata.org/entity/Q123187073,Construction Sand and Gravel,1442
+http://www.wikidata.org/entity/Q123190465,Fluorspar,1473
+http://www.wikidata.org/entity/Q123211827,Miscellaneous Nonmetallic Minerals,149
+http://www.wikidata.org/entity/Q123209624,Nonresidential Building Construction,154
+http://www.wikidata.org/entity/Q123187104,Painting and Paper Hanging,172
+http://www.wikidata.org/entity/Q123187956,"Prepared Feed and Feed Ingredients for Animals and Fowls, Except Dogs and Cats",2048
+http://www.wikidata.org/entity/Q123209671,beverages,208
+http://www.wikidata.org/entity/Q123187160,Cigarettes,211
+http://www.wikidata.org/entity/Q123209699,Narrow Fabric Mills,224
+http://www.wikidata.org/entity/Q123187177,Nonwoven Fabrics,2297
+http://www.wikidata.org/entity/Q123188252,"Girls', Children's, and Infants' Outerwear, Not Elsewhere Classified",2369
+http://www.wikidata.org/entity/Q123188253,Fur Goods,2371
+http://www.wikidata.org/entity/Q123212308,Miscellaneous Wood Products,249
+http://www.wikidata.org/entity/Q123187198,"Wood Television, Radio, Phonograph and Sewing Machine Cabinets",2517
+http://www.wikidata.org/entity/Q123209742,Miscellaneous Converted Paper Products,264
+http://www.wikidata.org/entity/Q123187228,Synthetic Rubber,2822
+http://www.wikidata.org/entity/Q123187253,Tires and Inner Tubes,301
+http://www.wikidata.org/entity/Q123221172,"Fabricated Rubber Products, Not Elsewhere Classified [including Mechanical Rubber Goods]",306
+http://www.wikidata.org/entity/Q123188019,Plastics Foam Products,3086
+http://www.wikidata.org/entity/Q123187291,Cut Stone and Stone Products,3281
+http://www.wikidata.org/entity/Q123187298,Gray and Ductile Iron Foundries,3321
+http://www.wikidata.org/entity/Q123187300,Steel Investment Foundries,3324
+http://www.wikidata.org/entity/Q123190477,Primary Zinc,3333
+http://www.wikidata.org/entity/Q123187308,Aluminum Extruded Products,3354
+http://www.wikidata.org/entity/Q123209851,"Screw Machine Products, Bolts, Etc.",345
+http://www.wikidata.org/entity/Q123187826,Iron and Steel Forgings,3462
+http://www.wikidata.org/entity/Q123209864,Metalworking Machinery,354
+http://www.wikidata.org/entity/Q123187353,"Machine Tools,  Metal Cutting Type",3541
+http://www.wikidata.org/entity/Q123187357,Power-Driven Handtools,3546
+http://www.wikidata.org/entity/Q123209865,General Industrial Machinery,356
+http://www.wikidata.org/entity/Q123211273,Electric Distribution Equipment,361
+http://www.wikidata.org/entity/Q123199485,Industrial Controls,3622
+http://www.wikidata.org/entity/Q123187398,Current-Carrying Wiring Devices,3643
+http://www.wikidata.org/entity/Q123209879,Electronic Components and Accessories,367
+http://www.wikidata.org/entity/Q123187415,Electrical Equipment for Internal Combustion Engines,3694
+http://www.wikidata.org/entity/Q123209884,Motor Vehicles and Equipment,371
+http://www.wikidata.org/entity/Q123188386,Aircraft,3721
+http://www.wikidata.org/entity/Q123209893,Search and Navigation Equipment,381
+http://www.wikidata.org/entity/Q123210366,Toys and Sporting Goods,394
+http://www.wikidata.org/entity/Q123209937,Miscellaneous Transportation Services,478
+http://www.wikidata.org/entity/Q123188092,Radio Broadcasting Stations,4832
+http://www.wikidata.org/entity/Q123210801,Farm-Product Raw Materials,515
+http://www.wikidata.org/entity/Q123187551,Shoe Stores,566
+http://www.wikidata.org/entity/Q123210855,Savings Institutions,603
+http://www.wikidata.org/entity/Q123210857,Foreign Bank and Branches and Agencies,608
+http://www.wikidata.org/entity/Q123188124,"Short-Term Business Credit Institutions, Except Agricultural",6153
+http://www.wikidata.org/entity/Q123210872,"Pension, Health and Welfare Funds",637
+http://www.wikidata.org/entity/Q123199534,"Combinations of Real Estate, Insurance, Loans, Law Offices",661
+http://www.wikidata.org/entity/Q123210100,Advertising,731
+http://www.wikidata.org/entity/Q123210103,Credit Reporting and Collection [1987–present definition],732
+http://www.wikidata.org/entity/Q123188323,Photocopying and Duplicating Services,7334
+http://www.wikidata.org/entity/Q123199454,"Stenographic and Reproduction, Not Elsewhere Classified",7339
+http://www.wikidata.org/entity/Q123187673,Libraries,823
+http://www.wikidata.org/entity/Q123187676,Job Training and Vocational Rehabilitation Services,8331
+http://www.wikidata.org/entity/Q123210251,Management and Public Relations [1987–present definition],874
+http://www.wikidata.org/entity/Q123187929,Metal Mining Services,1081
+http://www.wikidata.org/entity/Q123187809,Uranium-Radium-Vanadium Ores,1094
+http://www.wikidata.org/entity/Q123187813,Anthracite Mining,123
+http://www.wikidata.org/entity/Q123187816,Natural Gas Liquids,1321
+http://www.wikidata.org/entity/Q123188078,Transportation by Air,45
+http://www.wikidata.org/entity/Q123188079,"Air Transportation, Scheduled",4512
+http://www.wikidata.org/entity/Q123188080,"Air Transportation, Nonscheduled",4522
+http://www.wikidata.org/entity/Q123188082,"Pipelines, Except Natural Gas",46
+http://www.wikidata.org/entity/Q123188083,Transportation Services,47
+http://www.wikidata.org/entity/Q123188090,Radiotelephone Communications,4812
+http://www.wikidata.org/entity/Q123209943,Radio and Television Broadcasting,483
+http://www.wikidata.org/entity/Q123188096,"Electric, Gas, and Sanitary Services",49
+http://www.wikidata.org/entity/Q123188099,Electric and Other Services Combined,4931
+http://www.wikidata.org/entity/Q123188395,"Sanitary Services, Not Elsewhere Classified",4959
+http://www.wikidata.org/entity/Q123187484,Irrigation Systems,497
+http://www.wikidata.org/entity/Q123209971,Miscellaneous Durable Goods,509
+http://www.wikidata.org/entity/Q123188286,Wholesale Trade: Nondurable Goods,51
+http://www.wikidata.org/entity/Q123187532,Tobacco and Tobacco Products,5194
+http://www.wikidata.org/entity/Q123188295,"Building Materials, Hardware, Garden Supply, & Mobile Home",52
+http://www.wikidata.org/entity/Q123188299,General Merchandise Stores,53
+http://www.wikidata.org/entity/Q123187539,Dairy Products Stores,545
+http://www.wikidata.org/entity/Q123188307,Miscellaneous Food Stores,549
+http://www.wikidata.org/entity/Q123188308,Automotive Dealers and Gasoline Service Stations,55
+http://www.wikidata.org/entity/Q123188316,"Furniture, Home Furnishings and Equipment Stores",57
+http://www.wikidata.org/entity/Q123188111,Eating and Drinking Places,58
+http://www.wikidata.org/entity/Q123188320,Depository Institutions,60
+http://www.wikidata.org/entity/Q123199528,Agricultural Credit Institutions,613
+http://www.wikidata.org/entity/Q123188123,Personal Credit Institutions,614
+http://www.wikidata.org/entity/Q123188130,Investment Advice,6282
+http://www.wikidata.org/entity/Q123188137,"Fire, Marine, and Casualty Insurance",6331
+http://www.wikidata.org/entity/Q123188141,"Insurance Agents, Brokers, and Service",64
+http://www.wikidata.org/entity/Q123188143,Real Estate,65
+http://www.wikidata.org/entity/Q123210088,Shoe Repair and Shoeshine Parlors,725
+http://www.wikidata.org/entity/Q123188158,Funeral Services and Crematories,7261
+http://www.wikidata.org/entity/Q123187625,Commercial Photography,7335
+http://www.wikidata.org/entity/Q123188326,"Computer Related Services, Not Elsewhere Classified",7379
+http://www.wikidata.org/entity/Q123210128,"Automotive Rentals, No Drivers",751
+http://www.wikidata.org/entity/Q123199544,Top and Body Repair Shops,7531
+http://www.wikidata.org/entity/Q123187643,Automotive Exhaust System Repair Shops,7533
+http://www.wikidata.org/entity/Q123188424,Motion Pictures,78
+http://www.wikidata.org/entity/Q123187655,Video Tape Rental,784
+http://www.wikidata.org/entity/Q123210185,Offices of Osteopathic Physicians,803
+http://www.wikidata.org/entity/Q123188452,"Museums, Art Galleries, Botanical and Zoological Gardens",84
+http://www.wikidata.org/entity/Q123187682,Religious Organizations,866
+http://www.wikidata.org/entity/Q123188454,Engineering and Management Services,87
+http://www.wikidata.org/entity/Q123187694,Courts,921
+http://www.wikidata.org/entity/Q123188197,"Finance, Taxation, and Monetary Policy",93
+http://www.wikidata.org/entity/Q123188199,Environmental Quality and Housing,95
+http://www.wikidata.org/entity/Q123188200,Administration of Economic Programs,96
+http://www.wikidata.org/entity/Q123187712,Regulation of Agricultural Marketing and Commodities,9641
+http://www.wikidata.org/entity/Q123188203,National Security and International Affairs,97
+http://www.wikidata.org/entity/Q123187805,Iron Ores,101
+http://www.wikidata.org/entity/Q123187061,Lead and Zinc Ores,103
+http://www.wikidata.org/entity/Q123187930,Coal Mining,12
+http://www.wikidata.org/entity/Q123209605,Bituminous Coal and Lignite Mining,12
+http://www.wikidata.org/entity/Q123290233,SIC code 12 [unspecified definition],12
+http://www.wikidata.org/entity/Q123187815,Crude Petroleum and Natural Gas,131
+http://www.wikidata.org/entity/Q123187065,Dimension Stone,141
+http://www.wikidata.org/entity/Q123190463,Fuller's Earth,1454
+http://www.wikidata.org/entity/Q123187946,Concrete Work,1771
+http://www.wikidata.org/entity/Q123199467,Poultry and Egg Processing,2017
+http://www.wikidata.org/entity/Q123209655,Grain Mill Products,204
+http://www.wikidata.org/entity/Q123209667,Fats and Oils,207
+http://www.wikidata.org/entity/Q123188222,Tobacco Manufactures,21
+http://www.wikidata.org/entity/Q123209697,"Broadwoven Fabric Mills, Wool",223
+http://www.wikidata.org/entity/Q123209711,Yarn and Thread Mills,228
+http://www.wikidata.org/entity/Q123190474,Children's Coats and Suits,2363
+http://www.wikidata.org/entity/Q123212303,Sawmills and Planing Mills,242
+http://www.wikidata.org/entity/Q123212314,Partitions and Fixtures,254
+http://www.wikidata.org/entity/Q123187993,Paper and Allied Products,26
+http://www.wikidata.org/entity/Q123209742,Miscellaneous Converted Paper Products,267
+http://www.wikidata.org/entity/Q123187996,"Packaging Paper and Plastics Film, Coated and Laminated",2671
+http://www.wikidata.org/entity/Q123187999,"Converted Paper and Paperboard Products, Not Elsewhere Classified",2679
+http://www.wikidata.org/entity/Q123188000,Printing and Publishing,27
+http://www.wikidata.org/entity/Q123187223,Alkalies and Chlorine,2812
+http://www.wikidata.org/entity/Q123187227,"Plastics Material and Synthetic Resins, and Nonvulcanizable Elastomers",2821
+http://www.wikidata.org/entity/Q123209786,Paints and Allied Products,285
+http://www.wikidata.org/entity/Q123187239,Nitrogenous Fertilizers,2873
+http://www.wikidata.org/entity/Q123188016,Rubber and Miscellaneous Plastics Products,30
+http://www.wikidata.org/entity/Q123190475,Reclaimed Rubber,303
+http://www.wikidata.org/entity/Q123209808,Hose and Belting and Gaskets and Packing,305
+http://www.wikidata.org/entity/Q123187262,Plastics Bottles,3085
+http://www.wikidata.org/entity/Q123188021,Leather and Leather Products,31
+http://www.wikidata.org/entity/Q123187270,Luggage,316
+http://www.wikidata.org/entity/Q123187273,"Leather Goods, Not Elsewhere Classified",319
+http://www.wikidata.org/entity/Q123209827,Products of Purchased Glass,323
+http://www.wikidata.org/entity/Q123187285,Porcelain Electrical Supplies,3264
+http://www.wikidata.org/entity/Q123187289,Lime,3274
+http://www.wikidata.org/entity/Q123209841,Nonferrous Rolling and Drawing,335
+http://www.wikidata.org/entity/Q123209845,Metal Cans and Shipping Containers,341
+http://www.wikidata.org/entity/Q123188358,Industrial Machinery and Equipment [Manufacturing],35
+http://www.wikidata.org/entity/Q123209859,Engines and Turbines,351
+http://www.wikidata.org/entity/Q123188373,Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment,3585
+http://www.wikidata.org/entity/Q123187386,"Scales and Balances, Except Laboratory",3596
+http://www.wikidata.org/entity/Q123187387,"Power, Distribution, and Specialty Transformers",3612
+http://www.wikidata.org/entity/Q123187886,"Primary Batteries, Dry and Wet",3692
+http://www.wikidata.org/entity/Q123187887,Truck and Bus Bodies,3713
+http://www.wikidata.org/entity/Q123188387,Aircraft Engines and Engine Parts,3722
+http://www.wikidata.org/entity/Q123209889,Ship and Boat Building and Repairing,373
+http://www.wikidata.org/entity/Q123211281,"Motorcycles, Bicycles and Parts",375
+http://www.wikidata.org/entity/Q123210363,Medical Instruments and Supplies,384
+http://www.wikidata.org/entity/Q123209897,Photographic Equipment and Supplies,386
+http://www.wikidata.org/entity/Q123188481,Photographic Equipment and Supplies [Instruments and Related Products],3861
+http://www.wikidata.org/entity/Q123210369,Miscellaneous Manufactures,399
+http://www.wikidata.org/entity/Q123187286,"Pottery Products, Not Elsewhere Classified",3269
+http://www.wikidata.org/entity/Q123209836,Iron and Steel Foundries,332
+http://www.wikidata.org/entity/Q123199432,"Brass, Bronze, and Copper Foundries",3362
+http://www.wikidata.org/entity/Q123187311,Aluminum Die-Castings,3363
+http://www.wikidata.org/entity/Q123209854,"Metal Services, Not Elsewhere Classified",347
+http://www.wikidata.org/entity/Q123187345,Fabricated Pipe and Pipe Fittings,3498
+http://www.wikidata.org/entity/Q123188366,Electric and Gas Welding and Soldering Equipment,3548
+http://www.wikidata.org/entity/Q123211542,Special Industry Machinery,355
+http://www.wikidata.org/entity/Q123211543,Computer and Office Equipment,357
+http://www.wikidata.org/entity/Q123187839,"Service Industry Machinery, Not Elsewhere Classified",3589
+http://www.wikidata.org/entity/Q123187388,Switchgear and Switchboard Apparatus,3613
+http://www.wikidata.org/entity/Q123199486,"Welding Apparatus, Electric",3623
+http://www.wikidata.org/entity/Q123211275,Household Appliances,363
+http://www.wikidata.org/entity/Q123209877,Communications Equipment,366
+http://www.wikidata.org/entity/Q123188040,Railroad Equipment,374
+http://www.wikidata.org/entity/Q123187421,Travel Trailers and Campers,3792
+http://www.wikidata.org/entity/Q123188045,Instruments and Related Products,38
+http://www.wikidata.org/entity/Q123211288,Measuring and Controlling Devices,382
+http://www.wikidata.org/entity/Q123188053,Miscellaneous Manufacturing Industries,39
+http://www.wikidata.org/entity/Q123308902,"Games and Toys, Except Dolls and Children’s Vehicles",3941
+http://www.wikidata.org/entity/Q123188064,Motor Freight Transportation and Warehousing,42
+http://www.wikidata.org/entity/Q123188068,Courier Services Except by Air,4215
+http://www.wikidata.org/entity/Q123209926,Water Transportation Services,446
+http://www.wikidata.org/entity/Q123199495,Railroad Car Rental With Service,4742
+http://www.wikidata.org/entity/Q123209956,Steam and Air Conditioning Supply,496
+http://www.wikidata.org/entity/Q123188396,Wholesale Trade: Durable Goods,50
+http://www.wikidata.org/entity/Q123209969,"Machinery, Equipment and Supplies",508
+http://www.wikidata.org/entity/Q123188291,Petroleum Bulk Stations and Terminals,5171
+http://www.wikidata.org/entity/Q123187529,Wine and Distilled Alcoholic Beverages,5182
+http://www.wikidata.org/entity/Q123210806,Miscellaneous Nondurable Goods,519
+http://www.wikidata.org/entity/Q123188292,Farm Supplies,5191
+http://www.wikidata.org/entity/Q123188301,Food Stores,54
+http://www.wikidata.org/entity/Q123211875,Used Car Dealers,552
+http://www.wikidata.org/entity/Q123187542,Boat Dealers,5551
+http://www.wikidata.org/entity/Q123210840,Children’s and Infants’ Wear Stores,564
+http://www.wikidata.org/entity/Q123187551,Shoe Stores,5661
+http://www.wikidata.org/entity/Q123188114,Miscellaneous Retail,59
+http://www.wikidata.org/entity/Q123210394,Miscellaneous Shopping Goods Stores,594
+http://www.wikidata.org/entity/Q123212779,Business Credit Institutions,615
+http://www.wikidata.org/entity/Q123188138,Surety Insurance,635
+http://www.wikidata.org/entity/Q123190487,Commodity Traders,6793
+http://www.wikidata.org/entity/Q123188150,"Hotels, Rooming Houses, Camps, and Other Lodging Places",70
+http://www.wikidata.org/entity/Q123210110,Services to Buildings,734
+http://www.wikidata.org/entity/Q123210124,Miscellaneous Business Services,738
+http://www.wikidata.org/entity/Q123188190,Testing Laboratories,7397
+http://www.wikidata.org/entity/Q123188331,"Automotive Repair, Services, and Parking",75
+http://www.wikidata.org/entity/Q123187636,Passenger Car Rental,7514
+http://www.wikidata.org/entity/Q123210154,Motion Picture Production and Services,781
+http://www.wikidata.org/entity/Q123210168,"Producers, Orchestras, Entertainers",792
+http://www.wikidata.org/entity/Q123210173,Commercial Sports,794
+http://www.wikidata.org/entity/Q123188435,Health Services,80
+http://www.wikidata.org/entity/Q123188447,Educational Services,82
+http://www.wikidata.org/entity/Q123210222,Individual and Family Services [1987–present definition],832
+http://www.wikidata.org/entity/Q123187677,Child Day Care Services,835
+http://www.wikidata.org/entity/Q123188183,Museums and Art Galleries,8411
+http://www.wikidata.org/entity/Q123188189,Noncommercial Research Organizations,892
+http://www.wikidata.org/entity/Q123210265,Administration of Social and Human Resource Programs,944
+http://www.wikidata.org/entity/Q123187064,Silver Ores,1044
+http://www.wikidata.org/entity/Q123187811,Bituminous Coal and Lignite Surface Mining,1221
+http://www.wikidata.org/entity/Q123187933,"Nonmetallic Minerals, Except Fuels",14
+http://www.wikidata.org/entity/Q123209616,Sand and Gravel,144
+http://www.wikidata.org/entity/Q123209619,Chemical and Fertilizer Minerals,147
+http://www.wikidata.org/entity/Q123187085,Phosphate Rock,1475
+http://www.wikidata.org/entity/Q123187095,"General Contractors-Nonresidential Buildings, Other than Industrial Buildings and Warehouses",1542
+http://www.wikidata.org/entity/Q123187945,"Terrazzo, Tile, Marble, and Mosaic Work",1743
+http://www.wikidata.org/entity/Q123209639,Carpentry and Floor Work,175
+http://www.wikidata.org/entity/Q123187946,Concrete Work,177
+http://www.wikidata.org/entity/Q123187947,"Special Trade Contractors, Not Elsewhere Classified",1799
+http://www.wikidata.org/entity/Q123209653,preserved fruits and vegetables,203
+http://www.wikidata.org/entity/Q123187145,Beet Sugar,2063
+http://www.wikidata.org/entity/Q123187966,Malt Beverages,2082
+http://www.wikidata.org/entity/Q123209676,miscellaneous food and kindred products,209
+http://www.wikidata.org/entity/Q123188232,"Knitting Mills, Not Elsewhere Classified",2259
+http://www.wikidata.org/entity/Q123188234,"Textile Goods, Not Elsewhere Classified",2299
+http://www.wikidata.org/entity/Q123209720,Women’s and Children’s Undergarments,234
+http://www.wikidata.org/entity/Q123188253,Fur Goods,237
+http://www.wikidata.org/entity/Q123187180,Curtains and Draperies,2391
+http://www.wikidata.org/entity/Q123187977,Lumber and Wood Products,24
+http://www.wikidata.org/entity/Q123212305,"Millwork, Plywood and Structural Members",243
+http://www.wikidata.org/entity/Q123187983,"Wood Products, Not Elsewhere Classified",2499
+http://www.wikidata.org/entity/Q123187995,Paper Mills,2621
+http://www.wikidata.org/entity/Q123187203,Paperboard Mills,263
+http://www.wikidata.org/entity/Q123188009,"Industrial Inorganic Chemicals, Not Elsewhere Classified",2819
+http://www.wikidata.org/entity/Q123209792,Agricultural Chemicals,287
+http://www.wikidata.org/entity/Q123187248,Petroleum Refining,291
+http://www.wikidata.org/entity/Q123209802,Miscellaneous Petroleum and Coal Products,299
+http://www.wikidata.org/entity/Q123209811,"Miscellaneous Plastic Products, Not Elsewhere Classified",308
+http://www.wikidata.org/entity/Q123187261,Plastics Pipe,3084
+http://www.wikidata.org/entity/Q123188023,Leather Gloves and Mittens,315
+http://www.wikidata.org/entity/Q123188023,Leather Gloves and Mittens,3151
+http://www.wikidata.org/entity/Q123187274,Flat Glass,321
+http://www.wikidata.org/entity/Q123187278,"Cement, Hydraulic",324
+http://www.wikidata.org/entity/Q123211534,Structural Clay Products,325
+http://www.wikidata.org/entity/Q123211539,Miscellaneous Nonmetallic Mineral Products,329
+http://www.wikidata.org/entity/Q123209835,Blast Furnace and Basic Steel Products,331
+http://www.wikidata.org/entity/Q123187301,"Steel Foundries, Not Elsewhere Classified",3325
+http://www.wikidata.org/entity/Q123188264,Cutlery,3421
+http://www.wikidata.org/entity/Q123187831,Woodworking Machinery,3553
+http://www.wikidata.org/entity/Q123187363,Printing Trades Machinery and Equipment,3555
+http://www.wikidata.org/entity/Q123187386,"Scales and Balances, Except Laboratory",3576
+http://www.wikidata.org/entity/Q123209617,"Clay, Ceramic and Refractory Minerals",145
+http://www.wikidata.org/entity/Q123209629,"Heavy Construction, Except Highway",162
+http://www.wikidata.org/entity/Q123187108,"Masonry, Stone Setting, and Other Stone Work",1741
+http://www.wikidata.org/entity/Q123188216,Soybean Oil Mills,2075
+http://www.wikidata.org/entity/Q123187160,Cigarettes,2111
+http://www.wikidata.org/entity/Q123209702,Knitting Mills,225
+http://www.wikidata.org/entity/Q123209704,"Textile Finishing, Except Wool",226
+http://www.wikidata.org/entity/Q123187975,"Automotive Trimmings, Apparel Findings, and Related Products",2396
+http://www.wikidata.org/entity/Q123187202,Drapery Hardware and Window Blinds and Shades,2591
+http://www.wikidata.org/entity/Q123209741,Paperboard Containers and Boxes,265
+http://www.wikidata.org/entity/Q123209755,Commercial Printing,275
+http://www.wikidata.org/entity/Q123209826,"Glass and Glassware, Pressed or Blown",322
+http://www.wikidata.org/entity/Q123187306,"Aluminum Sheet, Plate, and Foil",3353
+http://www.wikidata.org/entity/Q123209853,Metal Forgings and Stampings,346
+http://www.wikidata.org/entity/Q123209861,Farm and Garden Machinery,352
+http://www.wikidata.org/entity/Q123187390,Carbon and Graphite Products,3624
+http://www.wikidata.org/entity/Q123188378,Noncurrent-Carrying Wiring Devices,3644
+http://www.wikidata.org/entity/Q123187402,"Lighting Equipment, Not Elsewhere Classified",3648
+http://www.wikidata.org/entity/Q123187418,Truck Trailers,3715
+http://www.wikidata.org/entity/Q123187425,Laboratory Apparatus and Furniture,3821
+http://www.wikidata.org/entity/Q123187452,Local Bus Charter Service,4141
+http://www.wikidata.org/entity/Q123187453,"Bus Charter Service, Except Local",4142
+http://www.wikidata.org/entity/Q123188067,Local Trucking with Storage,4214
+http://www.wikidata.org/entity/Q123187459,United States Postal Service,431
+http://www.wikidata.org/entity/Q123199437,Coastwise Transportation,4422
+http://www.wikidata.org/entity/Q123187461,Deep Sea Domestic Transportation of Freight,4424
+http://www.wikidata.org/entity/Q123199441,"Local Water Transportation, Not Elsewhere Classified",4459
+http://www.wikidata.org/entity/Q123209926,Water Transportation Services,449
+http://www.wikidata.org/entity/Q123188076,Marine Cargo Handling,4491
+http://www.wikidata.org/entity/Q123209954,Sanitary Services,495
+http://www.wikidata.org/entity/Q123187513,"Groceries, General Line",5141
+http://www.wikidata.org/entity/Q123187857,Mobile Home Dealers,527
+http://www.wikidata.org/entity/Q123187538,Fruit and Vegetable Markets,543
+http://www.wikidata.org/entity/Q123210837,Men’s and Boys’ Clothing Stores,561
+http://www.wikidata.org/entity/Q123187549,Family Clothing Stores,565
+http://www.wikidata.org/entity/Q123210854,Commercial Banks,602
+http://www.wikidata.org/entity/Q123188137,"Fire, Marine, and Casualty Insurance",633
+http://www.wikidata.org/entity/Q123187647,"Automotive Repair Shops, Not Elsewhere Classified",7539
+http://www.wikidata.org/entity/Q123210140,Electrical Repair Shops,762
+http://www.wikidata.org/entity/Q123199547,Motion Picture Production for TV,7814
+http://www.wikidata.org/entity/Q123210159,Motion Picture Theaters,783
+http://www.wikidata.org/entity/Q123188429,Professional Sports Clubs and Promoters,7941
+http://www.wikidata.org/entity/Q123188431,Coin-Operated Amusement Devices,7993
+http://www.wikidata.org/entity/Q123187872,Legal Services,8111
+http://www.wikidata.org/entity/Q123187683,Engineering Services,8711
+http://www.wikidata.org/entity/Q123188196,"Executive, Legislative, and General Government",91
+http://www.wikidata.org/entity/Q123187805,Iron Ores,1011
+http://www.wikidata.org/entity/Q123190458,Bauxite and Other Aluminum Ores,1051
+http://www.wikidata.org/entity/Q123187932,Oil and Gas Field Exploration Services,1382
+http://www.wikidata.org/entity/Q123190468,Gypsum,1492
+http://www.wikidata.org/entity/Q123209631,"Plumbing, Heating, and Air Conditioning",171
+http://www.wikidata.org/entity/Q123187109,"Plastering, Drywall, Acoustical, and Insulation Work",1742
+http://www.wikidata.org/entity/Q123187959,Candy and Other Confectionery Products,2064
+http://www.wikidata.org/entity/Q123188243,"Women's, Misses', and Juniors' Blouses and Shirts",2331
+http://www.wikidata.org/entity/Q123187990,"Office and Store Fixtures, Partitions, Shelving, and Lockers, Except Wood",2542
+http://www.wikidata.org/entity/Q123209765,Blankbooks and Bookbinding,278
+http://www.wikidata.org/entity/Q123209769,Printing Trade Services,279
+http://www.wikidata.org/entity/Q123187255,Rubber and Plastics Hose and Belting,304
+http://www.wikidata.org/entity/Q123187264,Plastics Plumbing Fixtures,3088
+http://www.wikidata.org/entity/Q123187303,Primary Production of Aluminum,3334
+http://www.wikidata.org/entity/Q123209839,Secondary Nonferrous Metals,334
+http://www.wikidata.org/entity/Q123187319,"Hand and Edge Tools, Except Machine Tools and Handsaws",3423
+http://www.wikidata.org/entity/Q123187827,Nonferrous Forgings,3463
+http://www.wikidata.org/entity/Q123188364,"Special Dies and Tools, Die Sets, Jigs and Fixtures, and Industrial Molds",3544
+http://www.wikidata.org/entity/Q123187358,Rolling Mill Machinery and Equipment,3547
+http://www.wikidata.org/entity/Q123188367,"Special  Industry Machinery, Not Elsewhere Classified",3559
+http://www.wikidata.org/entity/Q123187880,Electric Lamp Bulbs and Tubes,3641
+http://www.wikidata.org/entity/Q123187881,"Commercial, Industrial, and Institutional Electric Lighting Fixtures",3646
+http://www.wikidata.org/entity/Q123188040,Railroad Equipment,3743
+http://www.wikidata.org/entity/Q123199434,Optical Instruments and Lenses [1972–1987 definition],3832
+http://www.wikidata.org/entity/Q123210368,Costume Jewelry and Notions,396
+http://www.wikidata.org/entity/Q123199487,Buttons,3963
+http://www.wikidata.org/entity/Q123188074,Ferries,4452
+http://www.wikidata.org/entity/Q123187470,"Pipelines, Not Elsewhere Classified",4619
+http://www.wikidata.org/entity/Q123199500,Telegraph Communication,4821
+http://www.wikidata.org/entity/Q123209960,Furniture and Homefurnishings,502
+http://www.wikidata.org/entity/Q123209962,Lumber and Construction Materials,503
+http://www.wikidata.org/entity/Q123187488,Photographic Equipment and Supplies [Wholesale Trade],5043
+http://www.wikidata.org/entity/Q123221176,Chemicals and Allied Products [Wholesale Trade],516
+http://www.wikidata.org/entity/Q123188298,"Retail Nurseries, Lawn and Garden Supply Stores",5261
+http://www.wikidata.org/entity/Q123187536,Department Stores,531
+http://www.wikidata.org/entity/Q123188302,Grocery Stores,541
+http://www.wikidata.org/entity/Q123209996,"Candy, Nut and Confectionery Stores",544
+http://www.wikidata.org/entity/Q123188312,Apparel and Accessory Stores,56
+http://www.wikidata.org/entity/Q123187549,Family Clothing Stores,5651
+http://www.wikidata.org/entity/Q123199520,Clearinghouse Associations,6055
+http://www.wikidata.org/entity/Q123188322,Branches and Agencies of Foreign Banks,6081
+http://www.wikidata.org/entity/Q123187585,"Credit Unions, Federally Chartered",6142
+http://www.wikidata.org/entity/Q123187624,Credit Reporting Services,7323
+http://www.wikidata.org/entity/Q123187691,Legislative Bodies,912
+http://www.wikidata.org/entity/Q123187701,Administration of Educational Programs,941
+http://www.wikidata.org/entity/Q123210281,"Regulation, Miscellaneous Commercial Sectors",965
+http://www.wikidata.org/entity/Q123187714,Space Research and Technology,966
+http://www.wikidata.org/entity/Q123199464,Anthracite Mining Services,1112
+http://www.wikidata.org/entity/Q123187814,Coal Mining Services,1241
+http://www.wikidata.org/entity/Q123187953,"Dried and Dehydrated Fruits, Vegetables, and Soup Mixes",2034
+http://www.wikidata.org/entity/Q123188214,Chocolate and Cocoa Products,2066
+http://www.wikidata.org/entity/Q123188217,Animal and Marine Fats and Oils,2077
+http://www.wikidata.org/entity/Q123187157,"Potato Chips, Corn Chips, and Similar Snacks",2096
+http://www.wikidata.org/entity/Q123199470,"Carpets and Rugs, Not Elsewhere Classified",2279
+http://www.wikidata.org/entity/Q123209715,Men’s and Boys’ Suits and Coats,231
+http://www.wikidata.org/entity/Q123209719,Women’s and Misses’ Outerwear,233
+http://www.wikidata.org/entity/Q123209734,Wood Buildings and Mobile Homes,245
+http://www.wikidata.org/entity/Q123187201,"Office Furniture, Except Wood",2522
+http://www.wikidata.org/entity/Q123209795,Miscellaneous Chemical Products,289
+http://www.wikidata.org/entity/Q123187256,"Gaskets, Packing, and Sealing Devices",3053
+http://www.wikidata.org/entity/Q123187359,"Metalworking Machinery, Not Elsewhere Classified",3549
+http://www.wikidata.org/entity/Q123187837,Computer Storage Devices,3572
+http://www.wikidata.org/entity/Q123190478,Typewriters,3572
+http://www.wikidata.org/entity/Q123290232,SIC code 3572 -Computer Storage Devices,3572
+http://www.wikidata.org/entity/Q123187384,Fluid Power Cylinders and Actuators,3593
+http://www.wikidata.org/entity/Q123188381,"Electronic Components, Not Elsewhere Classified",3679
+http://www.wikidata.org/entity/Q123188385,Motor Vehicle Parts and Accessories,3714
+http://www.wikidata.org/entity/Q123209901,"Pens, Pencils, Office and Art Supplies",395
+http://www.wikidata.org/entity/Q123187444,"Fasteners, Buttons, Needles, and Pins",3965
+http://www.wikidata.org/entity/Q123199493,Freight Forwarding,471
+http://www.wikidata.org/entity/Q123188086,Rental of Railroad Cars,474
+http://www.wikidata.org/entity/Q123187480,Gas and Other Services Combined,4932
+http://www.wikidata.org/entity/Q123187521,Grain and Field Beans,5153
+http://www.wikidata.org/entity/Q123188315,Miscellaneous Apparel and Accessory Stores,569
+http://www.wikidata.org/entity/Q123187560,Liquor Stores,5921
+http://www.wikidata.org/entity/Q123188325,Computer Maintenance and Repair,7378
+http://www.wikidata.org/entity/Q123188428,"Bands, Orchestras, Actors, and Other Entertainers and Entertainment Groups",7929
+http://www.wikidata.org/entity/Q123187112,"Floor Laying and Other Floor Work, Not Elsewhere Classified",1752
+http://www.wikidata.org/entity/Q123187163,Chewing and Smoking Tobacco and Snuff,2131
+http://www.wikidata.org/entity/Q123188225,"Broadwoven Fabric Mills, Wool (Including Dyeing and Finishing)",2231
+http://www.wikidata.org/entity/Q123199471,Men's and Boys' Separate Trousers,2327
+http://www.wikidata.org/entity/Q123187980,"Special Product Sawmills, Not Elsewhere Classified",2429
+http://www.wikidata.org/entity/Q123187195,Reconstituted Wood Products,2493
+http://www.wikidata.org/entity/Q123187209,"Folding Paperboard Boxes, Including Sanitary",2651
+http://www.wikidata.org/entity/Q123187221,Typesetting,2791
+http://www.wikidata.org/entity/Q123187226,Industrial Gases,2813
+http://www.wikidata.org/entity/Q123188010,In Vitro and In Vivo Diagnostic Substances,2835
+http://www.wikidata.org/entity/Q123187249,Asphalt Paving Mixtures and Blocks,2951
+http://www.wikidata.org/entity/Q123187277,"Glass Products, Made of Purchased Glass",3231
+http://www.wikidata.org/entity/Q123187314,Copper Foundries,3366
+http://www.wikidata.org/entity/Q123187334,Small Arms Ammunition,3482
+http://www.wikidata.org/entity/Q123187407,Electronic Capacitors,3675
+http://www.wikidata.org/entity/Q123187420,"Motorcycles, Bicycles, and Parts",3751
+http://www.wikidata.org/entity/Q123188043,"Guided Missile Space Vehicle Parts and Auxiliary Equipment, Not Elsewhere Classified",3769
+http://www.wikidata.org/entity/Q123188048,Surgical and Medical Instruments and Apparatus,3841
+http://www.wikidata.org/entity/Q123187431,Dental Equipment and Supplies,3843
+http://www.wikidata.org/entity/Q123188066,"Trucking, Except Local",4213
+http://www.wikidata.org/entity/Q123209920,Freight Transportation on the Great Lakes,443
+http://www.wikidata.org/entity/Q123187491,Metals Service Centers and Offices,5051
+http://www.wikidata.org/entity/Q123187514,Packaged Frozen Foods,5142
+http://www.wikidata.org/entity/Q123188293,"Flowers, Nursery Stock, and Florists' Supplies",5193
+http://www.wikidata.org/entity/Q123209999,New and Used Car Dealers,551
+http://www.wikidata.org/entity/Q123187575,Liquefied Petroleum Gas (Bottled Gas) Dealers,5984
+http://www.wikidata.org/entity/Q123188118,National Commercial Banks,6021
+http://www.wikidata.org/entity/Q123199516,"Mutual Savings Banks, Not FDIC",6034
+http://www.wikidata.org/entity/Q123199446,Foreign Exchange Establishments,6052
+http://www.wikidata.org/entity/Q123210032,"Commodity Contracts Brokers, Dealers",622
+http://www.wikidata.org/entity/Q123210048,Real Estate Operators and Lessors,651
+http://www.wikidata.org/entity/Q123210124,Miscellaneous Business Services,739
+http://www.wikidata.org/entity/Q123187642,"Top, Body, and Upholstery Repair Shops and Paint Shops",7532
+http://www.wikidata.org/entity/Q123210177,"Miscellaneous Amusement, Recreation Services",799
+http://www.wikidata.org/entity/Q123210215,Vocational Schools,824
+http://www.wikidata.org/entity/Q123188183,Museums and Art Galleries,841
+http://www.wikidata.org/entity/Q123188455,"Accounting, Auditing, and Bookkeeping Services",893
+http://www.wikidata.org/entity/Q123187690,Executive Offices,911
+http://www.wikidata.org/entity/Q123187709,Administration of Urban Planning and Community and Rural Development,9532
+http://www.wikidata.org/entity/Q123187716,International Affairs,9721
+http://www.wikidata.org/entity/Q123187101,"Plumbing, Heating, and Air-Conditioning",1711
+http://www.wikidata.org/entity/Q123199412,Wool Yarn Mills,2283
+http://www.wikidata.org/entity/Q123187188,Softwood Veneer and Plywood,2436
+http://www.wikidata.org/entity/Q123187215,"Newspapers:  Publishing, or Publishing and Printing",2711
+http://www.wikidata.org/entity/Q123187254,Rubber and Plastics Footwear,302
+http://www.wikidata.org/entity/Q123187273,"Leather Goods, Not Elsewhere Classified",3199
+http://www.wikidata.org/entity/Q123187281,"Structural Clay Products, Not Elsewhere Classified",3259
+http://www.wikidata.org/entity/Q123188027,Abrasive Products,3291
+http://www.wikidata.org/entity/Q123188262,Drawing and Insulating of Nonferrous Wire,3357
+http://www.wikidata.org/entity/Q123187335,"Ammunition, Except for Small Arms",3483
+http://www.wikidata.org/entity/Q123188380,Telephone and Telegraph Apparatus,3661
+http://www.wikidata.org/entity/Q123188046,Instruments for Measuring and Testing of Electricity and Electrical Signals,3825
+http://www.wikidata.org/entity/Q123188056,"Games, Toys, and Children's Vehicles, Except Dolls and Bicycles",3944
+http://www.wikidata.org/entity/Q123188086,Rental of Railroad Cars,4741
+http://www.wikidata.org/entity/Q123209963,Professional and Commercial Equipment,504
+http://www.wikidata.org/entity/Q123187502,Toys and Hobby Goods and Supplies,5042
+http://www.wikidata.org/entity/Q123187543,Recreational Vehicle Dealers,5561
+http://www.wikidata.org/entity/Q123188317,"Drapery, Curtain, and Upholstery Stores",5714
+http://www.wikidata.org/entity/Q123210852,"Retail Stores, Not Elsewhere Classified",599
+http://www.wikidata.org/entity/Q123187587,Nondeposit Trust Facilities,6091
+http://www.wikidata.org/entity/Q123221201,Savings and Loan Associations,612
+http://www.wikidata.org/entity/Q123187589,Security and Commodity Exchanges,6231
+http://www.wikidata.org/entity/Q123187601,"Management Investment Offices, Open-End",6722
+http://www.wikidata.org/entity/Q123187646,General Automotive Repair Shops,7538
+http://www.wikidata.org/entity/Q123210193,Medical and Dental Laboratories,807
+http://www.wikidata.org/entity/Q123187951,Fluid Milk,2026
+http://www.wikidata.org/entity/Q123187139,"Bread and Other Bakery Products, Except Cookies and Crackers",2051
+http://www.wikidata.org/entity/Q123188221,"Food Preparations, Not Elsewhere Classified",2099
+http://www.wikidata.org/entity/Q123187161,Cigars,2121
+http://www.wikidata.org/entity/Q123190470,"Felt Goods, Excluding Woven Felts and Hats",2291
+http://www.wikidata.org/entity/Q123187974,"Pleating, Decorative and Novelty Stitching, and Tucking for the Trade",2395
+http://www.wikidata.org/entity/Q123199427,Paper Coating and Glazing,2641
+http://www.wikidata.org/entity/Q123188003,"Commercial Printing, Lithographic",2752
+http://www.wikidata.org/entity/Q123209771,Industrial Inorganic Chemicals,281
+http://www.wikidata.org/entity/Q123187288,Ready-Mixed Concrete,3273
+http://www.wikidata.org/entity/Q123187256,"Gaskets, Packing, and Sealing Devices",3293
+http://www.wikidata.org/entity/Q123187340,Industrial Valves,3491
+http://www.wikidata.org/entity/Q123188369,"General Industrial Machinery and Equipment, Not Elsewhere Classified",3569
+http://www.wikidata.org/entity/Q123187389,Motors and Generators,3621
+http://www.wikidata.org/entity/Q123187879,Household Vacuum Cleaners,3635
+http://www.wikidata.org/entity/Q123188377,"Household Appliances, Not Elsewhere Classified",3639
+http://www.wikidata.org/entity/Q123187882,Vehicular Lighting Equipment,3647
+http://www.wikidata.org/entity/Q123188050,Electromedical and Electrotherapeutic Apparatus,3845
+http://www.wikidata.org/entity/Q123210365,"Watches, Clocks, Watchcases and Parts",387
+http://www.wikidata.org/entity/Q123187434,"Watches, Clocks, Clockwork Operated Devices and Parts",3873
+http://www.wikidata.org/entity/Q123187466,Air Courier Services,4513
+http://www.wikidata.org/entity/Q123209933,Passenger Transportation Arrangement,472
+http://www.wikidata.org/entity/Q123210851,Nonstore Retailers,596
+http://www.wikidata.org/entity/Q123187578,Tobacco Stores and Stands,5993
+http://www.wikidata.org/entity/Q123199510,"National Banks, Federal Reserve",6025
+http://www.wikidata.org/entity/Q123210074,Membership-Basis Organization Hotels,704
+http://www.wikidata.org/entity/Q123187641,Automobile Parking,7521
+http://www.wikidata.org/entity/Q123199543,Parking Structures,7525
+http://www.wikidata.org/entity/Q123199548,Motion Picture Film Exchanges,7823
+http://www.wikidata.org/entity/Q123187666,Dental Laboratories,8072
+http://www.wikidata.org/entity/Q123221177,"Miscellaneous Health and Allied Services, Not Elsewhere Classified",809
+http://www.wikidata.org/entity/Q123188450,"Vocational Schools, Not Elsewhere Classified",8249
+http://www.wikidata.org/entity/Q123210904,Executive and Legislative Combined,913
+http://www.wikidata.org/entity/Q123187699,"Public Order and Safety, Not Elsewhere Classified",9229
+http://www.wikidata.org/entity/Q123210274,"Regulation, Administration of Transportation",962
+http://www.wikidata.org/entity/Q123187938,"General Contractors-Residential Buildings, Other Than Single-Family",1522
+http://www.wikidata.org/entity/Q123188248,"Women's, Misses', Children's, and Infants' Underwear and Nightwear",2341
+http://www.wikidata.org/entity/Q123188256,Waterproof Outerwear,2385
+http://www.wikidata.org/entity/Q123187981,Millwork,2431
+http://www.wikidata.org/entity/Q123209780,"Soap, Cleaners and Toilet Goods",284
+http://www.wikidata.org/entity/Q123187235,"Speciality Cleaning, Polishing, and Sanitary Preparations",2842
+http://www.wikidata.org/entity/Q123199413,Miscellaneous Plastics Products,3079
+http://www.wikidata.org/entity/Q123199431,Aluminum Foundries [1972–1987 definition],3361
+http://www.wikidata.org/entity/Q123188265,"Hardware, Not Elsewhere Classified",3429
+http://www.wikidata.org/entity/Q123187408,Electronic Resistors,3676
+http://www.wikidata.org/entity/Q123199438,Intercoastal Transportation,4423
+http://www.wikidata.org/entity/Q123187476,Television Broadcasting Stations,4833
+http://www.wikidata.org/entity/Q123188407,"Professional Equipment and Supplies, Not Elsewhere Classified",5049
+http://www.wikidata.org/entity/Q123199501,Piece Goods,5133
+http://www.wikidata.org/entity/Q123188289,Meats and Meat Products,5147
+http://www.wikidata.org/entity/Q123187856,Hardware Stores,525
+http://www.wikidata.org/entity/Q123190486,Furriers and Fur Shops,568
+http://www.wikidata.org/entity/Q123199447,Corporations for Banking Abroad,6056
+http://www.wikidata.org/entity/Q123188134,Life Insurance,6311
+http://www.wikidata.org/entity/Q123199450,Holding Offices [1972–1987 definition],6711
+http://www.wikidata.org/entity/Q123187656,Bowling Centers,793
+http://www.wikidata.org/entity/Q123221322,Bowling and Billiard Establishments,793
+http://www.wikidata.org/entity/Q123290236,SIC code 793 [unspecified definition],793
+http://www.wikidata.org/entity/Q123187664,General Medical and Surgical Hospitals,8062
+http://www.wikidata.org/entity/Q123188181,Residential Care,8361
+http://www.wikidata.org/entity/Q123187928,"Ferroalloy Ores, Except Vanadium",1061
+http://www.wikidata.org/entity/Q123187088,"Chemical and Fertilizer Mineral Mining, Not Elsewhere Classified",1479
+http://www.wikidata.org/entity/Q123187099,"Bridge, Tunnel, and Elevated Highway Construction",1622
+http://www.wikidata.org/entity/Q123187134,Flour and Other Grain Mill Products,2041
+http://www.wikidata.org/entity/Q123188250,"Hats, Caps, and Millinery",2353
+http://www.wikidata.org/entity/Q123187246,Printing Ink,2893
+http://www.wikidata.org/entity/Q123187255,Rubber and Plastics Hose and Belting,3041
+http://www.wikidata.org/entity/Q123187255,Rubber and Plastics Hose and Belting,3052
+http://www.wikidata.org/entity/Q123187294,Nonclay Refractories,3297
+http://www.wikidata.org/entity/Q123187374,Electronic Computers,3571
+http://www.wikidata.org/entity/Q123199414,Electronic Computing Equipment,3573
+http://www.wikidata.org/entity/Q123308898,Electric Measuring Instruments and Test Equipment,3611
+http://www.wikidata.org/entity/Q123188042,Guided Missile and Space Vehicle Propulsion Units and Propulsion Unit Parts,3764
+http://www.wikidata.org/entity/Q123211286,Miscellaneous Transportation Equipment,379
+http://www.wikidata.org/entity/Q123187499,"Transportation Equipment and Supplies, Except Motor Vehicles",5088
+http://www.wikidata.org/entity/Q123188288,"Piece Goods, Notions, and Other Dry Goods",5131
+http://www.wikidata.org/entity/Q123187854,"Chemicals and Allied Products, Not Elsewhere Classified",5169
+http://www.wikidata.org/entity/Q123187560,Liquor Stores,592
+http://www.wikidata.org/entity/Q123187586,"Credit Unions, Not Federally Chartered",6062
+http://www.wikidata.org/entity/Q123188333,"Automotive Services, Except Repair and Carwashes",7549
+http://www.wikidata.org/entity/Q123187692,"Executive and Legislative Offices, Combined",9131
+http://www.wikidata.org/entity/Q123187697,Correctional Institutions,9223
+http://www.wikidata.org/entity/Q123187702,Administration of Public Health Programs,9431
+http://www.wikidata.org/entity/Q123187955,Cereal Breakfast Foods,2043
+http://www.wikidata.org/entity/Q123187144,Cane Sugar Refining,2062
+http://www.wikidata.org/entity/Q123188230,Weft Knit Fabric Mills,2257
+http://www.wikidata.org/entity/Q123187182,Canvas and Related Products,2394
+http://www.wikidata.org/entity/Q123187218,"Commercial Printing, Gravure",2754
+http://www.wikidata.org/entity/Q123187265,Leather Tanning and Finishing,3111
+http://www.wikidata.org/entity/Q123188355,Wire Springs,3495
+http://www.wikidata.org/entity/Q123188047,"Measuring and Controlling Devices, Not Elsewhere Classified",3829
+http://www.wikidata.org/entity/Q123188057,"Lead Pencils, Crayons, and Artist's Materials",3952
+http://www.wikidata.org/entity/Q123187450,Taxicabs,4121
+http://www.wikidata.org/entity/Q123187451,Intercity and Rural Bus Transportation,4131
+http://www.wikidata.org/entity/Q123199491,Airports and Flying Fields,4582
+http://www.wikidata.org/entity/Q123188399,Furniture,5021
+http://www.wikidata.org/entity/Q123199419,Professional Equipment and Supplies,5086
+http://www.wikidata.org/entity/Q123188297,"Paint, Glass, and Wallpaper Stores",5231
+http://www.wikidata.org/entity/Q123188305,Retail Bakeries,546
+http://www.wikidata.org/entity/Q123187546,"Automotive Dealers, Not Elsewhere Classified",5599
+http://www.wikidata.org/entity/Q123210035,Security and Commodity Services [1987–present definition],628
+http://www.wikidata.org/entity/Q123210062,Trusts,673
+http://www.wikidata.org/entity/Q123187617,"Photographic Studios, Portrait",7221
+http://www.wikidata.org/entity/Q123188156,Barber Shops,724
+http://www.wikidata.org/entity/Q123187661,Offices and Clinics of Chiropractors,8041
+http://www.wikidata.org/entity/Q123221178,"Research, Development, And Testing Services",873
+http://www.wikidata.org/entity/Q123199424,Bituminous Coal and Lignite,1211
+http://www.wikidata.org/entity/Q123187065,Dimension Stone,1411
+http://www.wikidata.org/entity/Q123187252,"Products of Petroleum and Coal, Not Elsewhere Classified",2999
+http://www.wikidata.org/entity/Q123188269,Miscellaneous Structural Metal Work,3449
+http://www.wikidata.org/entity/Q123187848,"Communications Equipment, Not Elsewhere Classified",3669
+http://www.wikidata.org/entity/Q123187405,Printed Circuit Boards,3672
+http://www.wikidata.org/entity/Q123190479,Cathode Ray Television Picture Tubes,3672
+http://www.wikidata.org/entity/Q123290228,SIC code 3672 [unspecified definition],3672
+http://www.wikidata.org/entity/Q123187410,"Electronic Coils, Transformers, and Other Inductors",3677
+http://www.wikidata.org/entity/Q123187419,Motor  Homes,3716
+http://www.wikidata.org/entity/Q123188065,Local Trucking Without Storage,4212
+http://www.wikidata.org/entity/Q123187459,United States Postal Service,4311
+http://www.wikidata.org/entity/Q123199496,Railroad Car Rental Without Service,4743
+http://www.wikidata.org/entity/Q123187511,Footwear,5139
+http://www.wikidata.org/entity/Q123210812,"Paint, Glass and Wallpaper Stores",523
+http://www.wikidata.org/entity/Q123199506,Retail Bakeries: Selling Only,5463
+http://www.wikidata.org/entity/Q123188311,Gasoline Service Stations,554
+http://www.wikidata.org/entity/Q123187547,Women's Clothing Stores,5621
+http://www.wikidata.org/entity/Q113663664,Analog Man,5736
+http://www.wikidata.org/entity/Q123187557,Musical Instrument Stores,5736
+http://www.wikidata.org/entity/Q123187864,News Dealers and Newsstands,5994
+http://www.wikidata.org/entity/Q123199509,"State Banks, Not Federal Reserve, Not FDIC",6024
+http://www.wikidata.org/entity/Q123199517,"Nondeposit Trust, Federal Reserve",6042
+http://www.wikidata.org/entity/Q123188120,"Functions Related to Deposit Banking, Not Elsewhere Classified",6099
+http://www.wikidata.org/entity/Q123188123,Personal Credit Institutions,6141
+http://www.wikidata.org/entity/Q123188139,Title Insurance,636
+http://www.wikidata.org/entity/Q123210183,Office and Clinics of Dentists,802
+http://www.wikidata.org/entity/Q123190491,Correspondence Schools,8241
+http://www.wikidata.org/entity/Q123187131,"Frozen Fruits, Fruit Juices, and Vegetables",2037
+http://www.wikidata.org/entity/Q123188215,Cottonseed Oil Mills,2074
+http://www.wikidata.org/entity/Q123188239,Men's and Boys' Neckwear,2323
+http://www.wikidata.org/entity/Q123190475,Reclaimed Rubber,3031
+http://www.wikidata.org/entity/Q123187269,"Footwear, Except Rubber, Not Elsewhere Classified",3149
+http://www.wikidata.org/entity/Q123187284,Fine Earthenware (Whiteware) Table and Kitchen Articles,3263
+http://www.wikidata.org/entity/Q123187824,Screw Machine Products,3451
+http://www.wikidata.org/entity/Q123188365,"Cutting Tools, Machine Tool Accessories, and Machinists' Precision Measuring Devices",3545
+http://www.wikidata.org/entity/Q123187430,Optical Instruments and Lenses [1987–present definition],3827
+http://www.wikidata.org/entity/Q123308903,Morticians' Goods,3994
+http://www.wikidata.org/entity/Q123188084,"Arrangement of Passenger Transportation, Not Elsewhere Classified",4729
+http://www.wikidata.org/entity/Q123188085,Arrangement of Transportation of  Freight and Cargo,4731
+http://www.wikidata.org/entity/Q123209940,Telephone Communications [1987–present definition],481
+http://www.wikidata.org/entity/Q123187501,Sporting and Recreational Goods and Supplies,5041
+http://www.wikidata.org/entity/Q123188117,Optical Goods Stores,5995
+http://www.wikidata.org/entity/Q123199514,"Mutual Savings Banks, Federal Reserve",6032
+http://www.wikidata.org/entity/Q123221200,"Trust Companies, Nondeposit",604
+http://www.wikidata.org/entity/Q123187600,"Offices of Holding Companies, Not Elsewhere Classified",6719
+http://www.wikidata.org/entity/Q123188151,Hotels and Motels,7011
+http://www.wikidata.org/entity/Q123210107,"Mailing, Reproduction, Stenographic",733
+http://www.wikidata.org/entity/Q123187626,Commercial Art and Graphic Design,7336
+http://www.wikidata.org/entity/Q123188342,Services Allied to Motion Picture Production,7819
+http://www.wikidata.org/entity/Q123188347,"Dance Studios, Schools, and Halls",7911
+http://www.wikidata.org/entity/Q123188438,"Offices and Clinics of Health Practitioners, Not Elsewhere Classified",8049
+http://www.wikidata.org/entity/Q123188183,Museums and Art Galleries,8412
+http://www.wikidata.org/entity/Q123187688,Facilities Support Management Services,8744
+http://www.wikidata.org/entity/Q123187812,Bituminous Coal Underground Mining,1222
+http://www.wikidata.org/entity/Q123187076,Industrial Sand,1446
+http://www.wikidata.org/entity/Q123187081,"Potash, Soda, and Borate Minerals",1474
+http://www.wikidata.org/entity/Q123187994,Pulp Mills,2611
+http://www.wikidata.org/entity/Q123187216,"Periodicals: Publishing, or Publishing and Printing",2721
+http://www.wikidata.org/entity/Q123187251,Lubricating Oils and Greases,2992
+http://www.wikidata.org/entity/Q123187278,"Cement, Hydraulic",3241
+http://www.wikidata.org/entity/Q123187828,Automotive Stamping,3465
+http://www.wikidata.org/entity/Q123190457,Sewing Machines,3636
+http://www.wikidata.org/entity/Q123187404,Electron Tubes,3671
+http://www.wikidata.org/entity/Q123187422,Tanks and Tank Components,3795
+http://www.wikidata.org/entity/Q123187445,Brooms and Brushes,3991
+http://www.wikidata.org/entity/Q123188073,"Deep Sea Transportation of Passengers, Except by Ferry",4481
+http://www.wikidata.org/entity/Q123188084,"Arrangement of Passenger Transportation, Not Elsewhere Classified",4722
+http://www.wikidata.org/entity/Q123188093,Cable and Other Pay Television Services,4841
+http://www.wikidata.org/entity/Q123187485,Automobiles and Other Motor Vehicles,5012
+http://www.wikidata.org/entity/Q123190485,Cotton [1972–1987 definition],5152
+http://www.wikidata.org/entity/Q123199519,Safe Deposit Companies,6054
+http://www.wikidata.org/entity/Q123199532,Installment Sales Finance Companies,6146
+http://www.wikidata.org/entity/Q123199533,Miscellaneous Personal Credit Institutions,6149
+http://www.wikidata.org/entity/Q123190489,Window Cleaning,7341
+http://www.wikidata.org/entity/Q123188327,"Detective, Guard, and Armored Car Services",7381
+http://www.wikidata.org/entity/Q123188409,"Equipment Rental and Leasing, Not Elsewhere Classified",7394
+http://www.wikidata.org/entity/Q123188457,"Services, Not Elsewhere Classified",899
+http://www.wikidata.org/entity/Q123187716,International Affairs,972
+http://www.wikidata.org/entity/Q123187097,"Highway and Street Construction, Except Elevated Highways",1611
+http://www.wikidata.org/entity/Q123187129,Ice Cream and Frozen Desserts,2024
+http://www.wikidata.org/entity/Q123187143,"Cane Sugar, Except Refining",2061
+http://www.wikidata.org/entity/Q123188241,Men's and Boys' Work Clothing [1987–present definition],2326
+http://www.wikidata.org/entity/Q123187181,Textile Bags,2393
+http://www.wikidata.org/entity/Q123187986,Metal Household Furniture,2514
+http://www.wikidata.org/entity/Q123187220,Bookbinding and Related Work,2789
+http://www.wikidata.org/entity/Q123187234,"Soaps and Other Detergents, Except Speciality Cleaners",2841
+http://www.wikidata.org/entity/Q123187305,"Rolling, Drawing, and Extruding of Copper",3351
+http://www.wikidata.org/entity/Q123187360,Textile Machinery,3552
+http://www.wikidata.org/entity/Q123187377,Automatic Vending Machines,3581
+http://www.wikidata.org/entity/Q123188374,"Industrial and Commercial Machinery and Equipment, Not Elsewhere Classified",3599
+http://www.wikidata.org/entity/Q123188041,Guided Missiles and Space Vehicles,3761
+http://www.wikidata.org/entity/Q123199416,Engineering and Scientific Instruments,3811
+http://www.wikidata.org/entity/Q123187429,Laboratory Analytical Instruments,3826
+http://www.wikidata.org/entity/Q123188473,Ophthalmic Goods [Instruments and Related Products],3851
+http://www.wikidata.org/entity/Q123188059,"Manufacturing Industries, Not Elsewhere Classified",3999
+http://www.wikidata.org/entity/Q123187465,Marinas,4493
+http://www.wikidata.org/entity/Q123187571,"Sewing, Needlework, and Piece Goods Stores",5949
+http://www.wikidata.org/entity/Q123187867,"Insurance Carriers, Not Elsewhere Classified",6399
+http://www.wikidata.org/entity/Q123187592,Operators of Dwellings Other Than Apartment Buildings,6514
+http://www.wikidata.org/entity/Q123188439,Skilled Nursing Care Facilities,8051
+http://www.wikidata.org/entity/Q123187714,Space Research and Technology,9661
+http://www.wikidata.org/entity/Q123187092,General Contractors-Single-Family Houses,1521
+http://www.wikidata.org/entity/Q123188251,"Girls', Children's, and Infants' Dresses, Blouses, and Shirts",2361
+http://www.wikidata.org/entity/Q123199484,Lithographic Plate Making Services,2795
+http://www.wikidata.org/entity/Q123187821,"Nonferrous Foundries, Except Aluminum and Copper",3369
+http://www.wikidata.org/entity/Q123188314,Women's Accessory and Specialty Stores,5631
+http://www.wikidata.org/entity/Q123188314,Women's Accessory and Specialty Stores,5632
+http://www.wikidata.org/entity/Q123188329,News Syndicates,7351
+http://www.wikidata.org/entity/Q123199542,Parking Lots,7523
+http://www.wikidata.org/entity/Q123187655,Video Tape Rental,7841
+http://www.wikidata.org/entity/Q123188181,Residential Care,836
+http://www.wikidata.org/entity/Q123188188,Surveying Services,8713
+http://www.wikidata.org/entity/Q123188189,Noncommercial Research Organizations,8922
+http://www.wikidata.org/entity/Q123187916,Agricultural Services,07
+http://www.wikidata.org/entity/Q123187158,Manufactured Ice,2097
+http://www.wikidata.org/entity/Q123188227,"Hosiery, Not Elsewhere Classified",2252
+http://www.wikidata.org/entity/Q123187320,Saw Blades and Handsaws,3425
+http://www.wikidata.org/entity/Q123187455,Terminal and Service Facilities for Motor Vehicle Passenger Transportation,4173
+http://www.wikidata.org/entity/Q123187472,Tour Operators,4725
+http://www.wikidata.org/entity/Q123209934,Freight Transportation Arrangement [1987–present definition],473
+http://www.wikidata.org/entity/Q123199536,Unit Investment Trusts,6724
+http://www.wikidata.org/entity/Q123188147,"Trusts, Except Educational, Religious, and Charitable",6733
+http://www.wikidata.org/entity/Q123187607,Sporting and Recreational Camps,7032
+http://www.wikidata.org/entity/Q123188152,"Organization Hotels and Lodging Houses, on Membership Basis",7041
+http://www.wikidata.org/entity/Q123188165,Disinfecting and Pest Control Services,7342
+http://www.wikidata.org/entity/Q123199456,Detective and Protective Services,7393
+http://www.wikidata.org/entity/Q123187681,Political Organizations,8651
+http://www.wikidata.org/entity/Q50820826,"Slalom, Inc.",8742
+http://www.wikidata.org/entity/Q123188192,Management Consulting Services,8742
+http://www.wikidata.org/entity/Q123188220,Flavoring Extracts and Flavoring Syrups Not Elsewhere Classified,2087
+http://www.wikidata.org/entity/Q123188238,Men's and Boys' Underwear and Nightwear,2322
+http://www.wikidata.org/entity/Q123187971,Apparel Belts,2387
+http://www.wikidata.org/entity/Q123187819,"Stationery, Tablets, and Related Products",2678
+http://www.wikidata.org/entity/Q123187243,Adhesives and Sealants,2891
+http://www.wikidata.org/entity/Q123188257,Asbestos Products,3292
+http://www.wikidata.org/entity/Q123199439,Great Lakes Transportation,4431
+http://www.wikidata.org/entity/Q123187503,Scrap and Waste Materials,5093
+http://www.wikidata.org/entity/Q123209975,"Apparel, Piece Goods and Notions",513
+http://www.wikidata.org/entity/Q123199504,Meat and Fish (Seafood) Markets,5423
+http://www.wikidata.org/entity/Q123199444,Radio and Television Stores,5732
+http://www.wikidata.org/entity/Q123199507,"Fuel and Ice Dealers, Not Elsewhere Classified",5982
+http://www.wikidata.org/entity/Q138773250,Heimdell Tech Ai,62012
+http://www.wikidata.org/entity/Q123210038,Medical Service and Health Insurance,632
+http://www.wikidata.org/entity/Q123187654,Drive-In Motion Picture Theaters,7833
+http://www.wikidata.org/entity/Q123188445,"Health and Allied Services, Not Elsewhere Classified",8091
+http://www.wikidata.org/entity/Q123187686,Commercial Physical and Biological Research,8731
+http://www.wikidata.org/entity/Q123187412,Storage Batteries,3691
+http://www.wikidata.org/entity/Q123308901,Locomotives and Parts,3741
+http://www.wikidata.org/entity/Q123188076,Marine Cargo Handling,4463
+http://www.wikidata.org/entity/Q123199418,Commercial Machines and Equipment,5081
+http://www.wikidata.org/entity/Q123199502,Notions and Other Dry Goods,5134
+http://www.wikidata.org/entity/Q123199513,"National Banks, Not FDIC",6027
+http://www.wikidata.org/entity/Q123188126,Mortgage Bankers and Loan Correspondents,6162
+http://www.wikidata.org/entity/Q123187603,"Education, Religious, and Charitable Trusts",6732
+http://www.wikidata.org/entity/Q123188436,Offices and Clinics of Doctors of Medicine,8011
+http://www.wikidata.org/entity/Q123188186,"Civic, Social, and Fraternal Associations",8641
+http://www.wikidata.org/entity/Q123187681,Political Organizations,865
+http://www.wikidata.org/entity/Q123187707,"Land, Mineral, Wildlife, and Forest Conservation",9512
+http://www.wikidata.org/entity/Q123190460,Bentonite,1452
+http://www.wikidata.org/entity/Q123187127,"Natural, Processed, and Imitation Cheese",2022
+http://www.wikidata.org/entity/Q123199474,"Hats and Caps, Except Millinery",2352
+http://www.wikidata.org/entity/Q123187973,"Housefurnishings, Except Curtains and Draperies",2392
+http://www.wikidata.org/entity/Q123187191,"Wood Containers, Not Elsewhere Classified",2449
+http://www.wikidata.org/entity/Q123187205,Corrugated and Solid Fiber Boxes,2653
+http://www.wikidata.org/entity/Q123188004,"Commercial Printing, Not Elsewhere Classified",2759
+http://www.wikidata.org/entity/Q123187266,House Slippers,3142
+http://www.wikidata.org/entity/Q123187295,"Electrometallurgical Products, Except Steel",3313
+http://www.wikidata.org/entity/Q123188359,"Internal Combustion Engines, Not Elsewhere Classified",3519
+http://www.wikidata.org/entity/Q123187385,Fluid Power Pumps and Motors,3594
+http://www.wikidata.org/entity/Q123187391,Relays and Industrial Controls,3625
+http://www.wikidata.org/entity/Q123188070,"Special Warehousing and Storage, Not Elsewhere Classified",4226
+http://www.wikidata.org/entity/Q123187467,Crude Petroleum Pipelines,4612
+http://www.wikidata.org/entity/Q123209976,Groceries and Related Products,514
+http://www.wikidata.org/entity/Q123187530,"Books, Periodicals, and Newspapers",5192
+http://www.wikidata.org/entity/Q123187865,"Central Reserve Depository Institutions, Not Elsewhere Classified",6019
+http://www.wikidata.org/entity/Q123187629,Computer Processing and Data Preparation and Processing Services,7374
+http://www.wikidata.org/entity/Q123199421,Data Processing Services,7374
+http://www.wikidata.org/entity/Q123290226,SIC code 7374 [unspecified definition],7374
+http://www.wikidata.org/entity/Q123187640,Utility Trailer and Recreational Vehicle Rental,7519
+http://www.wikidata.org/entity/Q123199423,Engineering and Architectural Services [1972–1987 definition],8911
+http://www.wikidata.org/entity/Q123190464,Barite,1472
+http://www.wikidata.org/entity/Q123187152,"Wines, Brandy, and Brandy Spirits",2084
+http://www.wikidata.org/entity/Q123190472,Paddings and Upholstery Filling,2293
+http://www.wikidata.org/entity/Q123199426,Men's and Boys' Work Clothing [1972–1987 definition],2328
+http://www.wikidata.org/entity/Q137126869,Sm@rt Technology,27900
+http://www.wikidata.org/entity/Q123187259,Unsupported Plastics Profile Shapes,3082
+http://www.wikidata.org/entity/Q123187304,"Primary Smelting and Refining of Nonferrous Metals, Except Copper and Aluminum",3339
+http://www.wikidata.org/entity/Q123187355,Industrial Patterns,3543
+http://www.wikidata.org/entity/Q123187888,"Industrial Instruments for Measurement, Display, and Control of Process Variables; and Related Products",3823
+http://www.wikidata.org/entity/Q123187462,Freight Transportation on the Great Lakes - St. Lawrence Seaway,4432
+http://www.wikidata.org/entity/Q123188077,"Water Transportation Services, Not Elsewhere Classified",4469
+http://www.wikidata.org/entity/Q123199505,Retail Bakeries: Baking and Selling,5462
+http://www.wikidata.org/entity/Q123199522,Rediscounting for Agricultural,6113
+http://www.wikidata.org/entity/Q123188129,Commodity Contracts Brokers and Dealers,6221
+http://www.wikidata.org/entity/Q123188440,Intermediate Care Facilities,8052
+http://www.wikidata.org/entity/Q123210246,Civic and Social Associations,864
+http://www.wikidata.org/entity/Q123188453,"Membership Organizations, Not Elsewhere Classified",869
+http://www.wikidata.org/entity/Q123187211,Uncoated Paper and Multiwall Bags,2674
+http://www.wikidata.org/entity/Q123188267,Fabricated Plate Work (Boiler Shops),3443
+http://www.wikidata.org/entity/Q123187352,"Overhead Traveling Cranes, Hoists, and Monorail Systems",3536
+http://www.wikidata.org/entity/Q123188370,"Computer Peripheral Equipment, Not Elsewhere Classified",3577
+http://www.wikidata.org/entity/Q123187478,Natural Gas Distribution,4924
+http://www.wikidata.org/entity/Q123187540,Motor Vehicle Dealers (New and Used),5511
+http://www.wikidata.org/entity/Q123188172,Help Supply Services,7363
+http://www.wikidata.org/entity/Q123187657,Physical Fitness Facilities,7991
+http://www.wikidata.org/entity/Q123187316,Metal Heat Treating,3398
+http://www.wikidata.org/entity/Q123187325,Architectural and Ornamental Metal Work,3446
+http://www.wikidata.org/entity/Q123187832,Paper Industries Machinery,3554
+http://www.wikidata.org/entity/Q123187381,"Carburetors, Pistons, Piston Rings, and Valves",3592
+http://www.wikidata.org/entity/Q123187840,"Electrical Industrial Apparatus, Not Elsewhere Classified",3629
+http://www.wikidata.org/entity/Q123187878,Household Laundry Equipment,3633
+http://www.wikidata.org/entity/Q123187458,Terminal and Joint Terminal Maintenance Facilities for Motor Freight Transportation,4231
+http://www.wikidata.org/entity/Q123199443,Telephone Communications [1972–1987 definition],4811
+http://www.wikidata.org/entity/Q123209942,Telegraph and Other Communications,482
+http://www.wikidata.org/entity/Q123188404,Office Equipment,5044
+http://www.wikidata.org/entity/Q123187494,"Electronic Parts and Equipment, Not Elsewhere Classified",5065
+http://www.wikidata.org/entity/Q123187520,Fresh Fruits and Vegetables,5148
+http://www.wikidata.org/entity/Q123199503,Freezer and Locker Meat Provisioners,5422
+http://www.wikidata.org/entity/Q123188113,Eating Places,5812
+http://www.wikidata.org/entity/Q123199508,"State Banks, Not Federal Reserve, FDIC",6023
+http://www.wikidata.org/entity/Q123187615,Carpet and Upholstery Cleaning,7217
+http://www.wikidata.org/entity/Q123188157,Shoe Repair Shops and Shoeshine Parlors,7251
+http://www.wikidata.org/entity/Q123188162,Direct Mail Advertising Services,7331
+http://www.wikidata.org/entity/Q123188168,Heavy Construction Equipment Rental and Leasing,7353
+http://www.wikidata.org/entity/Q123199540,Temporary Help Supply Services,7362
+http://www.wikidata.org/entity/Q123187868,Carwashes,7542
+http://www.wikidata.org/entity/Q123188335,Radio and Television Repair Shops,7622
+http://www.wikidata.org/entity/Q123210165,"Dance Studios, Schools and Halls",791
+http://www.wikidata.org/entity/Q123187872,Legal Services,811
+http://www.wikidata.org/entity/Q123187673,Libraries,8231
+http://www.wikidata.org/entity/Q123187067,Crushed and Broken Limestone,1422
+http://www.wikidata.org/entity/Q123190466,Rock Salt,1476
+http://www.wikidata.org/entity/Q123187135,Rice Milling,2044
+http://www.wikidata.org/entity/Q123187173,"Yarn Texturizing, Throwing, Twisting, and Winding Mills",2282
+http://www.wikidata.org/entity/Q123187190,Wood Pallets and Skids,2448
+http://www.wikidata.org/entity/Q123199479,"Converted Paper Products, Not Elsewhere Classified",2649
+http://www.wikidata.org/entity/Q123187213,Envelopes,2677
+http://www.wikidata.org/entity/Q123188008,Inorganic Pigments,2816
+http://www.wikidata.org/entity/Q123187257,"Molded, Extruded, and Lathe-Cut Mechanical Rubber Goods",3061
+http://www.wikidata.org/entity/Q123187299,Malleable Iron Foundries,3322
+http://www.wikidata.org/entity/Q123187309,"Aluminum Rolling and Drawing, Not Elsewhere Classified",3355
+http://www.wikidata.org/entity/Q123187823,Prefabricated Metal Buildings and Components,3448
+http://www.wikidata.org/entity/Q123188389,Ship Building and Repairing,3731
+http://www.wikidata.org/entity/Q123188049,"Orthopedic, Prosthetic, and Surgical Appliances and Supplies",3842
+http://www.wikidata.org/entity/Q123187443,"Costume Jewelry and Costume Novelties, Except Precious Metals",3961
+http://www.wikidata.org/entity/Q123190481,Artificial Flowers,3962
+http://www.wikidata.org/entity/Q123199490,Bus Service Facilities,4172
+http://www.wikidata.org/entity/Q123188069,General Warehousing and Storage,4225
+http://www.wikidata.org/entity/Q123199493,Freight Forwarding,4712
+http://www.wikidata.org/entity/Q123187517,Poultry and Poultry Products,5144
+http://www.wikidata.org/entity/Q123210020,Fuel Dealers,598
+http://www.wikidata.org/entity/Q123188166,"Building Cleaning and Maintenance Services, Not Elsewhere Classified",7349
+http://www.wikidata.org/entity/Q123188190,Testing Laboratories,8734
+http://www.wikidata.org/entity/Q123187689,Private Households,881
+http://www.wikidata.org/entity/Q123187934,Nonmetallic Minerals Services Except Fuels,1481
+http://www.wikidata.org/entity/Q123187231,Medicinal Chemicals and Botanical Products,2833
+http://www.wikidata.org/entity/Q123187258,Unsupported Plastics Film and Sheet,3081
+http://www.wikidata.org/entity/Q123187260,"Laminated Plastics Plate, Sheet, and Profile Shapes",3083
+http://www.wikidata.org/entity/Q123188020,"Plastics Products, Not Elsewhere Classified",3089
+http://www.wikidata.org/entity/Q123188260,"Steel Works, Blast Furnaces (Including Coke Ovens), and Rolling Mills",3312
+http://www.wikidata.org/entity/Q123188360,Farm Machinery and Equipment,3523
+http://www.wikidata.org/entity/Q123187350,Conveyors and Conveying Equipment,3535
+http://www.wikidata.org/entity/Q123188388,"Aircraft Parts and Auxiliary Equipment, Not Elsewhere Classified",3728
+http://www.wikidata.org/entity/Q123199434,Optical Instruments and Lenses [1972–1987 definition],383
+http://www.wikidata.org/entity/Q123188405,Computers and Computer Peripheral Equipment and Software,5045
+http://www.wikidata.org/entity/Q123187498,Industrial Machinery and Equipment [Wholesale Trade],5084
+http://www.wikidata.org/entity/Q123188285,Service Establishment Equipment and Supplies,5087
+http://www.wikidata.org/entity/Q123187858,Motor Vehicle Dealers (Used Only),5521
+http://www.wikidata.org/entity/Q123187570,Luggage and Leather Goods Stores,5948
+http://www.wikidata.org/entity/Q123188122,Federal and Federally-Sponsored Credit Agencies,611
+http://www.wikidata.org/entity/Q123188128,"Security Brokers, Dealers, and Flotation Companies",6211
+http://www.wikidata.org/entity/Q123187620,Outdoor Advertising Services,7312
+http://www.wikidata.org/entity/Q123187633,Security Systems Services,7382
+http://www.wikidata.org/entity/Q124343310,Atrisk,7382
+http://www.wikidata.org/entity/Q123188338,Reupholstery and Furniture Repair,764
+http://www.wikidata.org/entity/Q123188191,Management Services,8741
+http://www.wikidata.org/entity/Q123187704,"Administration of Veterans' Affairs, Except Health Insurance",9451
+http://www.wikidata.org/entity/Q123190467,Sulfur,1477
+http://www.wikidata.org/entity/Q123187124,Meat Packing Plants,2011
+http://www.wikidata.org/entity/Q123190471,Lace Goods,2292
+http://www.wikidata.org/entity/Q123187976,"Fabricated Textile Products, Not Elsewhere Classified",2399
+http://www.wikidata.org/entity/Q123187230,"Manmade Organic Fibers, Except Cellulosic",2824
+http://www.wikidata.org/entity/Q123188361,Lawn and Garden Tractors and Home Lawn and Garden  Equipment,3524
+http://www.wikidata.org/entity/Q123187449,"Railroads, Line-haul Operating",4011
+http://www.wikidata.org/entity/Q123188081,"Airports, Flying Fields, and Airport Terminal Services",4581
+http://www.wikidata.org/entity/Q123188095,"Communications Services, Not Elsewhere Classified",489
+http://www.wikidata.org/entity/Q123187866,"Commercial Banks, Not Elsewhere Classified",6029
+http://www.wikidata.org/entity/Q123210028,Mortgage Bankers and Brokers,616
+http://www.wikidata.org/entity/Q123188411,"Repair Shops and Related Services, Not Elsewhere Classified",7699
+http://www.wikidata.org/entity/Q123187690,Executive Offices,9111
+http://www.wikidata.org/entity/Q123187701,Administration of Educational Programs,9411
+http://www.wikidata.org/entity/Q123209526,"Finance, Insurance, and Real Estate",H
+http://www.wikidata.org/entity/Q123187115,Structural Steel Erection,1791
+http://www.wikidata.org/entity/Q123187123,"Installation or Erection of Building Equipment, Not Elsewhere Classified",1796
+http://www.wikidata.org/entity/Q123187128,"Dry, Condensed, and Evaporated Dairy Products",2023
+http://www.wikidata.org/entity/Q123187194,Wood Preserving,2491
+http://www.wikidata.org/entity/Q123187992,"Furniture and Fixtures, Not Elsewhere Classified",2599
+http://www.wikidata.org/entity/Q123188001,"Books: Publishing, or Publishing and Printing",2731
+http://www.wikidata.org/entity/Q123199415,Radio and TV Communications Equipment,3662
+http://www.wikidata.org/entity/Q123190483,Lighterage,4453
+http://www.wikidata.org/entity/Q123187475,Telegraph and Other  Message Communications,4822
+http://www.wikidata.org/entity/Q123187482,Sewerage Systems,4952
+http://www.wikidata.org/entity/Q123187497,Construction and Mining (Except Petroleum) Machinery and Equipment,5082
+http://www.wikidata.org/entity/Q123187516,"Dairy Products, Except Dried or Canned",5143
+http://www.wikidata.org/entity/Q123188303,"Meat and Fish (Seafood) Markets, Including Freezer Provisioners",5421
+http://www.wikidata.org/entity/Q123188189,Noncommercial Research Organizations,8733
+http://www.wikidata.org/entity/Q123187691,Legislative Bodies,9121
+http://www.wikidata.org/entity/Q123187693,"General Government, Not Elsewhere Classified",919
+http://www.wikidata.org/entity/Q123187813,Anthracite Mining,1231
+http://www.wikidata.org/entity/Q123188218,"Shortening, Table Oils, Margarine, and Other Edible Fats and Oils, Not Elsewhere Classified",2079
+http://www.wikidata.org/entity/Q123187169,Finishers of Broadwoven Fabrics of Manmade Fiber and Silk,2262
+http://www.wikidata.org/entity/Q123187203,Paperboard Mills,2631
+http://www.wikidata.org/entity/Q123187238,Gum and Wood Chemicals,2861
+http://www.wikidata.org/entity/Q123188353,"Metal Stamping, Not Elsewhere Classified",3469
+http://www.wikidata.org/entity/Q123199435,Deep Sea Foreign Transportation,4411
+http://www.wikidata.org/entity/Q123210024,Credit Unions,606
+http://www.wikidata.org/entity/Q123188135,Accident and Health Insurance,6321
+http://www.wikidata.org/entity/Q123187632,Computer Rental and Leasing,7377
+http://www.wikidata.org/entity/Q123187644,Automotive Glass Replacement Shops,7536
+http://www.wikidata.org/entity/Q123210260,"Finance, Taxation and Monetary Policy",931
+http://www.wikidata.org/entity/Q123187114,Water Well Drilling,1781
+http://www.wikidata.org/entity/Q123187154,Prepared Fresh or Frozen Fish and Seafoods,2092
+http://www.wikidata.org/entity/Q123187204,Setup Paperboard Boxes,2652
+http://www.wikidata.org/entity/Q123187293,Mineral Wool,3296
+http://www.wikidata.org/entity/Q123188261,Steel Wiredrawing and Steel Nails and Spikes,3315
+http://www.wikidata.org/entity/Q123187302,Primary Smelting and Refining of Copper,3331
+http://www.wikidata.org/entity/Q123187323,Fabricated Structural Metal,3441
+http://www.wikidata.org/entity/Q123187825,"Bolts, Nuts, Screws, Rivets, and Washers",3452
+http://www.wikidata.org/entity/Q123188088,"Transportation Services, Not Elsewhere Classified",4789
+http://www.wikidata.org/entity/Q123188311,Gasoline Service Stations,5541
+http://www.wikidata.org/entity/Q123187569,"Gift, Novelty, and Souvenir Shops",5947
+http://www.wikidata.org/entity/Q123187660,Offices and Clinics of Dentists,8021
+http://www.wikidata.org/entity/Q123199550,Individual and Family Services [1972–1987 definition],8321
+http://www.wikidata.org/entity/Q123187807,Copper Ores,1021
+http://www.wikidata.org/entity/Q123187808,Gold Ores,1041
+http://www.wikidata.org/entity/Q123187140,"Frozen Bakery Products, Except Bread",2053
+http://www.wikidata.org/entity/Q123199425,Confectionery Products,2065
+http://www.wikidata.org/entity/Q123187276,"Pressed and Blown Glass and Glassware, Not Elsewhere Classified",3229
+http://www.wikidata.org/entity/Q123187342,Fluid Power Valves and Hose Fittings,3492
+http://www.wikidata.org/entity/Q123308896,Farm Machinery,3522
+http://www.wikidata.org/entity/Q123188109,Furniture Stores,5712
+http://www.wikidata.org/entity/Q123187595,"Lessors of Real Property, Not Elsewhere Classified",6519
+http://www.wikidata.org/entity/Q123187609,"Power Laundries, Family and Commercial",7211
+http://www.wikidata.org/entity/Q123188159,"Miscellaneous Personal Services, Not Elsewhere Classified",7299
+http://www.wikidata.org/entity/Q123188329,News Syndicates,7383
+http://www.wikidata.org/entity/Q123209517,"Agriculture, Forestry, and Fishing",A
+http://www.wikidata.org/entity/Q123187810,"Miscellaneous Metal Ores, Not Elsewhere Classified",1099
+http://www.wikidata.org/entity/Q123187271,Women's Handbags and Purses,3171
+http://www.wikidata.org/entity/Q123187428,Totalizing Fluid Meters and Counting Devices,3824
+http://www.wikidata.org/entity/Q123187469,Refined Petroleum Pipelines,4613
+http://www.wikidata.org/entity/Q123187861,Drug Stores and Proprietary Stores,5912
+http://www.wikidata.org/entity/Q123188115,Used Merchandise Stores,593
+http://www.wikidata.org/entity/Q123187567,Camera and Photographic Supply Stores,5946
+http://www.wikidata.org/entity/Q123199521,"Functions Related to Banking, Not Elsewhere Classified",6059
+http://www.wikidata.org/entity/Q123199531,Licensed Small Loan Lenders,6145
+http://www.wikidata.org/entity/Q123187618,Tax Return Preparation Services,7291
+http://www.wikidata.org/entity/Q123187077,Kaolin and Ball Clay,1455
+http://www.wikidata.org/entity/Q123187172,Yarn Spinning Mills,2281
+http://www.wikidata.org/entity/Q123188013,"Industrial Organic Chemicals, Not Elsewhere Classified",2869
+http://www.wikidata.org/entity/Q123187253,Tires and Inner Tubes,3011
+http://www.wikidata.org/entity/Q123188382,"Electrical Machinery, Equipment, and Supplies, Not Elsewhere Classified",3699
+http://www.wikidata.org/entity/Q123187537,Variety Stores,533
+http://www.wikidata.org/entity/Q123187562,Book Stores,5942
+http://www.wikidata.org/entity/Q123210059,Investment Offices,672
+http://www.wikidata.org/entity/Q123199535,"Management Investment, Closed-end",6723
+http://www.wikidata.org/entity/Q123187668,Kidney Dialysis Centers,8092
+http://www.wikidata.org/entity/Q123188246,"Women's, Misses' and Juniors' Suits, Skirts, and Coats",2337
+http://www.wikidata.org/entity/Q123187217,Book Printing,2732
+http://www.wikidata.org/entity/Q123199481,"Commercial Printing, Letterpress",2751
+http://www.wikidata.org/entity/Q123187317,Metal Cans,3411
+http://www.wikidata.org/entity/Q123187355,Industrial Patterns,3565
+http://www.wikidata.org/entity/Q123187370,Packaging Machinery,3565
+http://www.wikidata.org/entity/Q123290227,SIC code 3565 [unspecified definition],3565
+http://www.wikidata.org/entity/Q123187371,"Speed Changers, Industrial High-Speed Drives, and Gears",3566
+http://www.wikidata.org/entity/Q123188082,"Pipelines, Except Natural Gas",461
+http://www.wikidata.org/entity/Q123199498,Inspection and Weighing Services,4782
+http://www.wikidata.org/entity/Q123188300,Miscellaneous General Merchandise Stores,539
+http://www.wikidata.org/entity/Q123188330,Photofinishing Laboratories,7384
+http://www.wikidata.org/entity/Q123199458,Outpatient Care Facilities,8081
+http://www.wikidata.org/entity/Q123188448,Data Processing Schools,8243
+http://www.wikidata.org/entity/Q123187104,Painting and Paper Hanging,1721
+http://www.wikidata.org/entity/Q123187954,"Pickled Fruits and Vegetables, Vegetable Sauces and Seasonings, and Salad Dressings",2035
+http://www.wikidata.org/entity/Q123187159,"Macaroni, Spaghetti, Vermicelli, and Noodles",2098
+http://www.wikidata.org/entity/Q123190473,Processed Textile Waste,2294
+http://www.wikidata.org/entity/Q123187972,"Apparel and Accessories, Not Elsewhere Classified",2389
+http://www.wikidata.org/entity/Q123187207,"Sanitary Food Containers, Except Folding",2654
+http://www.wikidata.org/entity/Q123187232,Pharmaceutical Preparations,2834
+http://www.wikidata.org/entity/Q123187280,Clay Refractories,3255
+http://www.wikidata.org/entity/Q123188259,"Nonmetallic Mineral Products, Not Elsewhere Classified",3299
+http://www.wikidata.org/entity/Q123187471,Travel Agencies,4724
+http://www.wikidata.org/entity/Q123188397,Tires and Tubes,5014
+http://www.wikidata.org/entity/Q123187505,"Durable Goods, Not Elsewhere Classified",5099
+http://www.wikidata.org/entity/Q123188307,Miscellaneous Food Stores,5499
+http://www.wikidata.org/entity/Q123187554,Computer and Computer Software Stores,5734
+http://www.wikidata.org/entity/Q123199515,"Mutual Savings Banks, Not Elsewhere Classified",6033
+http://www.wikidata.org/entity/Q123188119,Foreign Trade and International Banking Institutions,6082
+http://www.wikidata.org/entity/Q123199448,"Rediscounting, Not for Agricultural",6112
+http://www.wikidata.org/entity/Q123187677,Child Day Care Services,8351
+http://www.wikidata.org/entity/Q123188184,Arboreta and Botanical or Zoological Gardens,8422
+http://www.wikidata.org/entity/Q123188457,"Services, Not Elsewhere Classified",8999
+http://www.wikidata.org/entity/Q123187120,Excavation Work,1794
+http://www.wikidata.org/entity/Q123187167,"Narrow  Fabric and Other Smallware Mills:  Cotton, Wool, Silk, and Manmade Fiber",2241
+http://www.wikidata.org/entity/Q123187985,"Wood Household Furniture, Except Upholstered",2511
+http://www.wikidata.org/entity/Q123187989,"Wood Office and Store Fixtures, Partitions, Shelving, and Lockers",2541
+http://www.wikidata.org/entity/Q123187248,Petroleum Refining,2911
+http://www.wikidata.org/entity/Q123187200,Wood Office Furniture,2521
+http://www.wikidata.org/entity/Q123187995,Paper Mills,262
+http://www.wikidata.org/entity/Q123187998,Die-Cut Paper and Paperboard and Cardboard,2645
+http://www.wikidata.org/entity/Q123199480,Building Paper and Board Mills,2661
+http://www.wikidata.org/entity/Q123199430,Biological Products,2831
+http://www.wikidata.org/entity/Q123209800,Asphalt Paving and Roofing Materials,295
+http://www.wikidata.org/entity/Q123187275,Glass Containers,3221
+http://www.wikidata.org/entity/Q123187279,Ceramic Wall and Floor Tile,3253
+http://www.wikidata.org/entity/Q123188266,Plumbing Fixture Fittings and Trim,3432
+http://www.wikidata.org/entity/Q123187322,"Heating Equipment, Except Electric and Warm Air Furnaces",3433
+http://www.wikidata.org/entity/Q123187333,"Electroplating, Plating, Polishing, Anodizing, and Coloring",3471
+http://www.wikidata.org/entity/Q123187336,Small Arms,3484
+http://www.wikidata.org/entity/Q123188272,"Valves and Pipe Fittings, Not Elsewhere Classified",3494
+http://www.wikidata.org/entity/Q123188277,"Fabricated Metal Products, Not Elsewhere Classified",3499
+http://www.wikidata.org/entity/Q123188363,"Industrial Trucks, Tractors, Trailers, and Stackers",3537
+http://www.wikidata.org/entity/Q123187373,"Mechanical Power Transmission Equipment, Not Elsewhere Classified",3568
+http://www.wikidata.org/entity/Q123187376,Computer Terminals,3575
+http://www.wikidata.org/entity/Q123187393,Household Cooking Equipment,3631
+http://www.wikidata.org/entity/Q123187394,Household Refrigerators and Home and Farm Freezers,3632
+http://www.wikidata.org/entity/Q123188387,Aircraft Engines and Engine Parts,3724
+http://www.wikidata.org/entity/Q123187440,"Pens, Mechanical Pencils, and Parts",3951
+http://www.wikidata.org/entity/Q123199565,Railway Express Service,4041
+http://www.wikidata.org/entity/Q123188062,Local and Suburban Transit,4111
+http://www.wikidata.org/entity/Q123209907,Bus Charter Service,414
+http://www.wikidata.org/entity/Q123190484,Canal Operation,4464
+http://www.wikidata.org/entity/Q123188097,Electric Services,491
+http://www.wikidata.org/entity/Q123209951,Combination Utility Services,493
+http://www.wikidata.org/entity/Q123188394,"Combination Utilities, Not Elsewhere Classified",4939
+http://www.wikidata.org/entity/Q123187484,Irrigation Systems,4971
+http://www.wikidata.org/entity/Q123188403,"Construction Materials, Not Elsewhere Classified",5039
+http://www.wikidata.org/entity/Q123209968,"Hardware, Plumbing and Heating Equipment",507
+http://www.wikidata.org/entity/Q123209972,Paper and Paper Products,511
+http://www.wikidata.org/entity/Q123210804,"Beer, Wine and Distilled Beverages",518
+http://www.wikidata.org/entity/Q123187544,Motorcycle Dealers,5571
+http://www.wikidata.org/entity/Q123188115,Used Merchandise Stores,5931
+http://www.wikidata.org/entity/Q123187565,"Hobby, Toy, and Game Shops",5945
+http://www.wikidata.org/entity/Q123188141,"Insurance Agents, Brokers, and Service",641
+http://www.wikidata.org/entity/Q123210054,Subdividers and Developers,655
+http://www.wikidata.org/entity/Q137298825,Q137298825,70229
+http://www.wikidata.org/entity/Q123188409,"Equipment Rental and Leasing, Not Elsewhere Classified",7359
+http://www.wikidata.org/entity/Q123187630,Information Retrieval Services,7375
+http://www.wikidata.org/entity/Q123210134,Automotive Repair Shops,753
+http://www.wikidata.org/entity/Q123188332,Tire Retreading and Repair Shops,7534
+http://www.wikidata.org/entity/Q123210150,Miscellaneous Repair Shops,769
+http://www.wikidata.org/entity/Q123187658,Public Golf Courses,7992
+http://www.wikidata.org/entity/Q123210181,Offices and Clinics of Medical Doctors,801
+http://www.wikidata.org/entity/Q123187663,Offices and Clinics of Podiatrists,8043
+http://www.wikidata.org/entity/Q123210189,Nursing and Personal Care Facilities,805
+http://www.wikidata.org/entity/Q123187667,Home Health Care Services,8082
+http://www.wikidata.org/entity/Q123210209,Colleges and Universities,822
+http://www.wikidata.org/entity/Q123188179,"Schools and Educational Services, Not Elsewhere Classified",829
+http://www.wikidata.org/entity/Q123210410,"Accounting, Auditing and Bookkeeping",872
+http://www.wikidata.org/entity/Q123187705,Air and Water Resource and Solid Waste Management,9511
+http://www.wikidata.org/entity/Q123187710,Administration of General Economic Programs,961
+http://www.wikidata.org/entity/Q123308895,Mica,1493
+http://www.wikidata.org/entity/Q123187949,Sausages and Other Prepared Meats,2013
+http://www.wikidata.org/entity/Q123187132,"Frozen Specialties, Not Elsewhere Classified",2038
+http://www.wikidata.org/entity/Q123187153,Canned and Cured Fish and Seafood,2091
+http://www.wikidata.org/entity/Q123187168,Finishers of Broadwoven Fabrics of Cotton,2261
+http://www.wikidata.org/entity/Q123187183,Schiffli Machine Embroideries,2397
+http://www.wikidata.org/entity/Q123187994,Pulp Mills,261
+http://www.wikidata.org/entity/Q123187213,Envelopes,2642
+http://www.wikidata.org/entity/Q123188002,Miscellaneous Publishing,274
+http://www.wikidata.org/entity/Q123187291,Cut Stone and Stone Products,328
+http://www.wikidata.org/entity/Q123190476,Primary Lead,3332
+http://www.wikidata.org/entity/Q123187313,Aluminum Foundries [1987–present definition],3365
+http://www.wikidata.org/entity/Q123188268,Sheet Metal Work,3444
+http://www.wikidata.org/entity/Q123188356,Miscellaneous Fabricated Wire Products,3496
+http://www.wikidata.org/entity/Q123187368,Ball and Roller Bearings,3562
+http://www.wikidata.org/entity/Q123211277,Electric Lighting and Wiring Equipment,364
+http://www.wikidata.org/entity/Q123187416,Magnetic and Optical Recording Media,3695
+http://www.wikidata.org/entity/Q123188384,Motor Vehicles and Passenger Car Bodies,3711
+http://www.wikidata.org/entity/Q123188055,"Jewelers' Findings and Materials, and Lapidary Work",3915
+http://www.wikidata.org/entity/Q123187437,Dolls and Stuffed Toys,3942
+http://www.wikidata.org/entity/Q123187442,Carbon Paper and Inked Ribbons,3955
+http://www.wikidata.org/entity/Q123188091,"Telephone Communications, Except Radiotelephone",4813
+http://www.wikidata.org/entity/Q123209950,Gas Production and Distribution,492
+http://www.wikidata.org/entity/Q123210803,Petroleum and Petroleum Products,517
+http://www.wikidata.org/entity/Q123187855,Beer and Ale,5181
+http://www.wikidata.org/entity/Q123210810,Lumber and Other Building Materials,521
+http://www.wikidata.org/entity/Q123188300,Miscellaneous General Merchandise Stores,5399
+http://www.wikidata.org/entity/Q123188310,Auto and Home Supply Stores,5531
+http://www.wikidata.org/entity/Q123187553,Household Appliance Stores,572
+http://www.wikidata.org/entity/Q123188111,Eating and Drinking Places,581
+http://www.wikidata.org/entity/Q123187577,Florists,5992
+http://www.wikidata.org/entity/Q123188145,Real Estate Agents and Managers,653
+http://www.wikidata.org/entity/Q123210056,Holding Offices [1987–present definition],671
+http://www.wikidata.org/entity/Q123187602,"Unit Investment Trusts, Face-Amount Certificate Offices, and Closed-End Management Investment Offices",6726
+http://www.wikidata.org/entity/Q106309601,Duck Creek Technologies,737
+http://www.wikidata.org/entity/Q123210120,Computer and Data Processing Services,737
+http://www.wikidata.org/entity/Q124220545,Mitratech,737
+http://www.wikidata.org/entity/Q123187674,Business and Secretarial Schools,8244
+http://www.wikidata.org/entity/Q123187684,Architectural Services,8712
+http://www.wikidata.org/entity/Q123210266,Administration of Veterans’ Affairs,945
+http://www.wikidata.org/entity/Q123210279,Regulation of Agricultural Marketing,964
+http://www.wikidata.org/entity/Q123187813,Anthracite Mining,1111
+http://www.wikidata.org/entity/Q123187149,Salted and Roasted Nuts and Seeds,2068
+http://www.wikidata.org/entity/Q123187150,Malt,2083
+http://www.wikidata.org/entity/Q123187156,Roasted Coffee,2095
+http://www.wikidata.org/entity/Q123187165,"Broadwoven Fabric Mills, Cotton",2211
+http://www.wikidata.org/entity/Q123187274,Flat Glass,3211
+http://www.wikidata.org/entity/Q123188379,Phonograph Records and Prerecorded Audio Tapes and Disks,3652
+http://www.wikidata.org/entity/Q123187897,X-Ray Apparatus and Tubes and Related Irradiation Apparatus,3693
+http://www.wikidata.org/entity/Q123199489,Bus Terminal Facilities,4171
+http://www.wikidata.org/entity/Q123187493,"Electrical Appliances, Television and Radio Sets",5064
+http://www.wikidata.org/entity/Q123188321,State Commercial Banks,6022
+http://www.wikidata.org/entity/Q123199524,Federal Savings and Loan Associations,6122
+http://www.wikidata.org/entity/Q123188144,Operators of Nonresidential Buildings,6512
+http://www.wikidata.org/entity/Q123199549,Film or Tape Distribution for TV,7824
+http://www.wikidata.org/entity/Q123188427,Theatrical Producers (Except Motion Picture) and Miscellaneous Theatrical Services,7922
+http://www.wikidata.org/entity/Q123188441,"Nursing and Personal Care Facilities, Not Elsewhere Classified",8059
+http://www.wikidata.org/entity/Q123188184,Arboreta and Botanical or Zoological Gardens,8421
+http://www.wikidata.org/entity/Q123188455,"Accounting, Auditing, and Bookkeeping Services",8721
+http://www.wikidata.org/entity/Q123187193,Prefabricated Wood Buildings and Components,2452
+http://www.wikidata.org/entity/Q123199428,"Bags, Except Textile Bags",2643
+http://www.wikidata.org/entity/Q123188018,"Fabricated Rubber Products, Not Elsewhere Classified [excluding Mechanical Rubber Goods]",3069
+http://www.wikidata.org/entity/Q123188036,"Primary Metal Products, Not Elsewhere Classified",3399
+http://www.wikidata.org/entity/Q123188044,"Transportation Equipment, Not Elsewhere Classified",3799
+http://www.wikidata.org/entity/Q123199492,Airport Terminal Services,4583
+http://www.wikidata.org/entity/Q123188282,Plumbing and Heating Equipment and Supplies (Hydronics),5074
+http://www.wikidata.org/entity/Q123188283,Farm and Garden Machinery and Equipment,5083
+http://www.wikidata.org/entity/Q123187502,Toys and Hobby Goods and Supplies,5092
+http://www.wikidata.org/entity/Q123187860,Record and Prerecorded Tape Stores,5735
+http://www.wikidata.org/entity/Q123187593,Operators of Residential Mobile Home Sites,6515
+http://www.wikidata.org/entity/Q123188161,"Advertising, Not Elsewhere Classified",7319
+http://www.wikidata.org/entity/Q123187651,Motion Picture and Video Tape Production,7812
+http://www.wikidata.org/entity/Q123188425,Services Allied to Motion Picture Distribution,7829
+http://www.wikidata.org/entity/Q123188437,Offices and Clinics of Doctors of Osteopathy,8031
+http://www.wikidata.org/entity/Q123199423,Engineering and Architectural Services [1972–1987 definition],891
+http://www.wikidata.org/entity/Q123187703,"Administration of Social, Human Resource and Income Maintenance Programs",9441
+http://www.wikidata.org/entity/Q123187936,"Miscellaneous Nonmetallic Minerals, Except Fuels",1499
+http://www.wikidata.org/entity/Q123187121,Wrecking and Demolition Work,1795
+http://www.wikidata.org/entity/Q123187166,"Broadwoven Fabric Mills, Manmade Fiber and Silk",2221
+http://www.wikidata.org/entity/Q123187970,Leather and Sheep-Lined Clothing,2386
+http://www.wikidata.org/entity/Q123187987,"Mattresses, Foundations, and Convertible Beds",2515
+http://www.wikidata.org/entity/Q123187250,Asphalt Felts and Coatings,2952
+http://www.wikidata.org/entity/Q123188022,Boot and Shoe Cut Stock and Findings,3131
+http://www.wikidata.org/entity/Q123187272,"Personal Leather Goods, Except Women's Handbags and Purses",3172
+http://www.wikidata.org/entity/Q123188354,"Coating, Engraving, and Allied Services, Not Elsewhere Classified",3479
+http://www.wikidata.org/entity/Q123187884,Radio and Television Broadcasting and Communications Equipment,3663
+http://www.wikidata.org/entity/Q123187492,Coal and Other Minerals and Ores,5052
+http://www.wikidata.org/entity/Q123188284,Industrial Supplies,5085
+http://www.wikidata.org/entity/Q123187525,Plastics Materials and Basic Forms and Shapes,5162
+http://www.wikidata.org/entity/Q123188294,"Nondurable Goods, Not Elsewhere Classified",5199
+http://www.wikidata.org/entity/Q123188110,"Radio, Television, and Consumer Electronics Stores",5731
+http://www.wikidata.org/entity/Q123187583,"Savings Institutions, Federally Chartered",6035
+http://www.wikidata.org/entity/Q123199537,Face-amount Certificate Offices,6725
+http://www.wikidata.org/entity/Q123187606,Rooming and Boarding Houses,7021
+http://www.wikidata.org/entity/Q123187610,"Garment Pressing, and Agents for Laundries and Drycleaners",7212
+http://www.wikidata.org/entity/Q123187612,Linen Supply,7213
+http://www.wikidata.org/entity/Q123188339,Armature Rewinding Shops,7694
+http://www.wikidata.org/entity/Q123188445,"Health and Allied Services, Not Elsewhere Classified",8099
+http://www.wikidata.org/entity/Q123188179,"Schools and Educational Services, Not Elsewhere Classified",8299
+http://www.wikidata.org/entity/Q829080,professional association,8621
+http://www.wikidata.org/entity/Q123187679,professional membership organisation,8621
+http://www.wikidata.org/entity/Q123210244,Labor Organizations,863
+http://www.wikidata.org/entity/Q123188453,"Membership Organizations, Not Elsewhere Classified",8699
+http://www.wikidata.org/entity/Q123187717,Nonclassifiable Establishments,9999
+http://www.wikidata.org/entity/Q123209525,Retail Trade,G
+http://www.wikidata.org/entity/Q123188223,Tobacco Stemming and Redrying,2141
+http://www.wikidata.org/entity/Q123188236,"Men's and Boys' Suits, Coats, and Overcoats",2311
+http://www.wikidata.org/entity/Q123188237,"Men's and Boys' Shirts, Except Work Shirts",2321
+http://www.wikidata.org/entity/Q123187236,"Surface Active Agents, Finishing Agents, Sulfonated Oils, and Assistants",2843
+http://www.wikidata.org/entity/Q123187237,"Paints, Varnishes, Lacquers, Enamels, and Allied Products",2851
+http://www.wikidata.org/entity/Q123187283,Vitreous China Table and Kitchen Articles,3262
+http://www.wikidata.org/entity/Q123187290,Gypsum Products,3275
+http://www.wikidata.org/entity/Q123188362,Construction Machinery and Equipment,3531
+http://www.wikidata.org/entity/Q123187354,"Machine Tools, Metal Forming Type",3542
+http://www.wikidata.org/entity/Q123188054,"Silverware, Plated Ware, and Stainless Steel Ware",3914
+http://www.wikidata.org/entity/Q123187456,Farm Product Warehousing and Storage,4221
+http://www.wikidata.org/entity/Q123187483,Steam and Air-Conditioning Supply,4961
+http://www.wikidata.org/entity/Q123188287,Stationery and Office Supplies,5112
+http://www.wikidata.org/entity/Q123187548,Children's and Infants' Wear Stores,5641
+http://www.wikidata.org/entity/Q123187553,Household Appliance Stores,5722
+http://www.wikidata.org/entity/Q123199512,"National Banks, Not Federal Reserve, FDIC",6026
+http://www.wikidata.org/entity/Q123210859,Functions Closely Related to Banking,609
+http://www.wikidata.org/entity/Q123188138,Surety Insurance,6351
+http://www.wikidata.org/entity/Q123187710,Administration of General Economic Programs,9611
+http://www.wikidata.org/entity/Q123187906,Deciduous Tree Fruits,0175
+http://www.wikidata.org/entity/Q123187118,Glass and Glazing Work,1793
+http://www.wikidata.org/entity/Q123188249,"Brassieres, Girdles, and Allied Garments",2342
+http://www.wikidata.org/entity/Q123187184,Logging,2411
+http://www.wikidata.org/entity/Q123187185,Wood Kitchen Cabinets,2434
+http://www.wikidata.org/entity/Q123187187,Hardwood Veneer and Plywood,2435
+http://www.wikidata.org/entity/Q123187982,"Structural Wood Members, Not Elsewhere Classified",2439
+http://www.wikidata.org/entity/Q123199475,Particleboard,2492
+http://www.wikidata.org/entity/Q123187197,"Wood Household Furniture, Upholstered",2512
+http://www.wikidata.org/entity/Q123187207,"Sanitary Food Containers, Except Folding",2656
+http://www.wikidata.org/entity/Q123187998,Die-Cut Paper and Paperboard and Cardboard,2675
+http://www.wikidata.org/entity/Q123187212,Sanitary Paper Products,2676
+http://www.wikidata.org/entity/Q123188005,Greeting Cards,2771
+http://www.wikidata.org/entity/Q123188012,"Cyclic Organic Crudes and Intermediates, and Organic Dyes and Pigments",2865
+http://www.wikidata.org/entity/Q123188258,"Minerals and Earths, Ground or Otherwise Treated",3295
+http://www.wikidata.org/entity/Q123187297,Steel Pipe and Tubes,3317
+http://www.wikidata.org/entity/Q123187324,"Metal Doors, Sash, Frames, Molding, and Trim Manufacturing",3442
+http://www.wikidata.org/entity/Q123187347,"Mining Machinery and Equipment, Except Oil and Gas Field  Machinery and Equipment",3532
+http://www.wikidata.org/entity/Q123187457,Refrigerated Warehousing and Storage,4222
+http://www.wikidata.org/entity/Q123187464,Towing and Tugboat Services,4454
+http://www.wikidata.org/entity/Q123187527,"Petroleum and Petroleum Products Wholesalers, Except Bulk Stations and Terminals",5172
+http://www.wikidata.org/entity/Q123188296,Lumber and Other Building Materials Dealers,5211
+http://www.wikidata.org/entity/Q123188318,Miscellaneous Homefurnishings Stores,5719
+http://www.wikidata.org/entity/Q123199530,Nondeposit Industrial Loan Companies,6144
+http://www.wikidata.org/entity/Q123187597,"Land Subdividers and Developers, Except Cemeteries",6552
+http://www.wikidata.org/entity/Q123188170,Employment Agencies,7361
+http://www.wikidata.org/entity/Q123187645,Automotive Transmission Repair Shops,7537
+http://www.wikidata.org/entity/Q123188413,Motion Picture and Video Tape Distribution,7822
+http://www.wikidata.org/entity/Q123188455,"Accounting, Auditing, and Bookkeeping Services",8931
+http://www.wikidata.org/entity/Q123187078,"Clay, Ceramic, and Refractory Minerals, Not Elsewhere Classified",1459
+http://www.wikidata.org/entity/Q123188219,Distilled and Blended Liquors,2085
+http://www.wikidata.org/entity/Q123187968,Bottled and Canned Soft Drinks and Carbonated Waters,2086
+http://www.wikidata.org/entity/Q123188231,Lace and Warp Knit Fabric Mills,2258
+http://www.wikidata.org/entity/Q123187206,"Fiber Cans, Tubes, Drums, and Similar Products",2655
+http://www.wikidata.org/entity/Q123199483,Electrotyping and Stereotyping,2794
+http://www.wikidata.org/entity/Q123187254,Rubber and Plastics Footwear,3021
+http://www.wikidata.org/entity/Q123187268,"Women's Footwear, Except Athletic",3144
+http://www.wikidata.org/entity/Q123187344,"Steel Springs, Except Wire",3493
+http://www.wikidata.org/entity/Q123187348,Oil and Gas Field Machinery and Equipment,3533
+http://www.wikidata.org/entity/Q123188075,"Water Transportation of Passengers, Not Elsewhere Classified",4489
+http://www.wikidata.org/entity/Q123188101,Refuse Systems,4953
+http://www.wikidata.org/entity/Q123187489,"Commercial Equipment, Not Elsewhere Classified",5046
+http://www.wikidata.org/entity/Q123188281,"Electrical Apparatus and Equipment Wiring Supplies, and Construction Materials",5063
+http://www.wikidata.org/entity/Q123187509,Men's and Boys' Clothing and Furnishings,5136
+http://www.wikidata.org/entity/Q123187857,Mobile Home Dealers,5271
+http://www.wikidata.org/entity/Q123187561,Sporting Goods Stores and Bicycle Shops,5941
+http://www.wikidata.org/entity/Q123210853,Central Reserve Depositories,601
+http://www.wikidata.org/entity/Q123199526,"State Associations, Noninsured, FHLB",6124
+http://www.wikidata.org/entity/Q123190488,Diaper Service,7214
+http://www.wikidata.org/entity/Q123187869,Welding Repair,7692
+http://www.wikidata.org/entity/Q123210190,Hospitals,8061
+http://www.wikidata.org/entity/Q123187874,"Colleges, Universities, and Professional Schools",8221
+http://www.wikidata.org/entity/Q123188182,"Social Services, Not Elsewhere Classified",8399
+http://www.wikidata.org/entity/Q123188456,"Commercial Economic, Sociological, and Educational Research",8732
+http://www.wikidata.org/entity/Q123187696,Legal Counsel and Prosecution,9222
+http://www.wikidata.org/entity/Q123209520,Construction,C
+http://www.wikidata.org/entity/Q123209524,Wholesale Trade,F
+http://www.wikidata.org/entity/Q123187199,"Household Furniture, Not Elsewhere Classified",2519
+http://www.wikidata.org/entity/Q123188006,"Blankbooks, Loose-leaf Binders and Devices",2782
+http://www.wikidata.org/entity/Q123188012,"Cyclic Organic Crudes and Intermediates, and Organic Dyes and Pigments",2815
+http://www.wikidata.org/entity/Q123187820,Custom Compounding of Purchased Plastics Resins,3087
+http://www.wikidata.org/entity/Q123187270,Luggage,3161
+http://www.wikidata.org/entity/Q123187460,Deep Sea Foreign Transportation of  Freight,4412
+http://www.wikidata.org/entity/Q123188074,Ferries,4482
+http://www.wikidata.org/entity/Q123187479,"Mixed, Manufactured, or Liquefied Petroleum Gas Production and/or Distribution",4925
+http://www.wikidata.org/entity/Q123187487,"Roofing, Siding, and Insulation Materials",5033
+http://www.wikidata.org/entity/Q123187533,"Paint, Varnishes, and Supplies",5198
+http://www.wikidata.org/entity/Q123187856,Hardware Stores,5251
+http://www.wikidata.org/entity/Q123187536,Department Stores,5311
+http://www.wikidata.org/entity/Q123187538,Fruit and Vegetable Markets,5431
+http://www.wikidata.org/entity/Q123187585,"Credit Unions, Federally Chartered",6061
+http://www.wikidata.org/entity/Q123199525,"State Associations, Insured",6123
+http://www.wikidata.org/entity/Q123187594,Lessors of Railroad Property,6517
+http://www.wikidata.org/entity/Q123187608,Recreational Vehicle Parks and Campsites,7033
+http://www.wikidata.org/entity/Q123188155,Beauty Shops,7231
+http://www.wikidata.org/entity/Q123188410,"Business Services, Not Elsewhere Classified",7389
+http://www.wikidata.org/entity/Q139540154,Concierge Unique,7389
+http://www.wikidata.org/entity/Q123188336,Refrigeration and Air-Conditioning Services and Repair Shops,7623
+http://www.wikidata.org/entity/Q123188337,"Electrical and Electronic Repair Shops, Not Elsewhere Classified",7629
+http://www.wikidata.org/entity/Q123187871,Offices and Clinics of Optometrists,8042
+http://www.wikidata.org/entity/Q123187873,Elementary and Secondary Schools,8211
+http://www.wikidata.org/entity/Q123188193,"Business Consulting Services, Not Elsewhere Classified",8748
+http://www.wikidata.org/entity/Q123187054,Ornamental Shrub and Tree Services,0783
+http://www.wikidata.org/entity/Q123199465,Bituminous & Lignite Mining Services,1213
+http://www.wikidata.org/entity/Q123188229,Knit Underwear and Nightwear Mills,2254
+http://www.wikidata.org/entity/Q123187174,"Coated Fabrics, Not Rubberized",2295
+http://www.wikidata.org/entity/Q123188014,"Chemicals and Chemical Preparations, Not Elsewhere Classified",2899
+http://www.wikidata.org/entity/Q123187287,Concrete Block and Brick,3271
+http://www.wikidata.org/entity/Q123187296,"Cold-Rolled Steel Sheet, Strip, and Bars",3316
+http://www.wikidata.org/entity/Q123187337,"Ordnance and Accessories, Not Elsewhere Classified [excluding Ammunition and Small Arms]",3489
+http://www.wikidata.org/entity/Q123187830,"Steam, Gas, and Hydraulic Turbines, and Turbine Generator Set Units",3511
+http://www.wikidata.org/entity/Q123187834,Pumps and Pumping Equipment,3561
+http://www.wikidata.org/entity/Q123188406,"Medical, Dental, and Hospital Equipment and Supplies",5047
+http://www.wikidata.org/entity/Q123188116,Direct Selling Establishments,5963
+http://www.wikidata.org/entity/Q123187863,"Fuel Dealers, Not Elsewhere Classified",5989
+http://www.wikidata.org/entity/Q123199518,"Nondeposit Trust, Not FDIC",6044
+http://www.wikidata.org/entity/Q123199422,Management and Public Relations [1972–1987 definition],7392
+http://www.wikidata.org/entity/Q123187037,"Broiler, Fryers, and Roaster Chickens",0251
+http://www.wikidata.org/entity/Q123187801,Forestry Services,0851
+http://www.wikidata.org/entity/Q123187815,Crude Petroleum and Natural Gas,1311
+http://www.wikidata.org/entity/Q123187130,"Canned Fruits, Vegetables, Preserves, Jams, and Jellies",2033
+http://www.wikidata.org/entity/Q123188228,Knit Outerwear Mills,2253
+http://www.wikidata.org/entity/Q123188255,Robes and Dressing Gowns,2384
+http://www.wikidata.org/entity/Q123187229,Cellulosic Manmade Fibers,2823
+http://www.wikidata.org/entity/Q123187233,"Biological Products, Except Diagnostic Substances",2836
+http://www.wikidata.org/entity/Q123187310,"Rolling, Drawing, and Extruding of Nonferrous Metals, Except Copper and Aluminum",3356
+http://www.wikidata.org/entity/Q123187486,"Lumber, Plywood, Millwork, and Wood Panels",5031
+http://www.wikidata.org/entity/Q123188402,"Brick, Stone and Related Construction Materials",5032
+http://www.wikidata.org/entity/Q123187490,Ophthalmic Goods [Wholesale Trade],5048
+http://www.wikidata.org/entity/Q123187508,"Drugs, Drug Proprietaries, and Druggists' Sundries",5122
+http://www.wikidata.org/entity/Q123187519,Fish and Seafoods,5146
+http://www.wikidata.org/entity/Q123199534,"Combinations of Real Estate, Insurance, Loans, Law Offices",6611
+http://www.wikidata.org/entity/Q123187627,Computer Programming Services,7371
+http://www.wikidata.org/entity/Q123187649,"Watch, Clock, and Jewelry Repair",7631
+http://www.wikidata.org/entity/Q123188444,"Specialty Outpatient Facilities, Not Elsewhere Classified",8093
+http://www.wikidata.org/entity/Q123187902,Sugarcane and Sugar Beets,0133
+http://www.wikidata.org/entity/Q123187910,Agricultural Production: Livestock,02
+http://www.wikidata.org/entity/Q123187069,Crushed and Broken Granite,1423
+http://www.wikidata.org/entity/Q123199469,Tufted Carpets and Rugs,2272
+http://www.wikidata.org/entity/Q123187212,Sanitary Paper Products,2647
+http://www.wikidata.org/entity/Q123187997,"Plastics, Foil, and Coated Paper Bags",2673
+http://www.wikidata.org/entity/Q123187219,Manifold Business Forms,2761
+http://www.wikidata.org/entity/Q123188011,"Perfumes, Cosmetics, and Other Toilet Preparations",2844
+http://www.wikidata.org/entity/Q123187240,Phosphatic Fertilizers,2874
+http://www.wikidata.org/entity/Q123187378,"Commercial Laundry, Drycleaning, and Pressing Machines",3582
+http://www.wikidata.org/entity/Q123188077,"Water Transportation Services, Not Elsewhere Classified",4499
+http://www.wikidata.org/entity/Q123187477,Natural Gas Transmission,4922
+http://www.wikidata.org/entity/Q123188393,Natural Gas Transmission and Distribution,4923
+http://www.wikidata.org/entity/Q123188104,Motor Vehicle Supplies and New Parts,5013
+http://www.wikidata.org/entity/Q123188398,"Motor Vehicle Parts, Used",5015
+http://www.wikidata.org/entity/Q123190486,Furriers and Fur Shops,5681
+http://www.wikidata.org/entity/Q123187573,Automatic Merchandising Machine Operator,5962
+http://www.wikidata.org/entity/Q123188136,Hospital and Medical Service Plans,6324
+http://www.wikidata.org/entity/Q123188154,"Laundry and Garment Services, Not Elsewhere Classified",7219
+http://www.wikidata.org/entity/Q123187621,"Radio, Television, and Publishers' Advertising Representatives",7313
+http://www.wikidata.org/entity/Q123187638,Passenger Car Leasing,7515
+http://www.wikidata.org/entity/Q123187656,Bowling Centers,7933
+http://www.wikidata.org/entity/Q123187672,Junior Colleges and Technical Institutes,8222
+http://www.wikidata.org/entity/Q123187678,business associations,8611
+http://www.wikidata.org/entity/Q123187689,Private Households,8811
+http://www.wikidata.org/entity/Q123188254,"Dress and Work Gloves, Except Knit and All-Leather",2381
+http://www.wikidata.org/entity/Q123188226,"Women's Full-Length and Knee-Length Hosiery, Except Socks",2251
+http://www.wikidata.org/entity/Q123187978,"Sawmills and Planing Mills, General",2421
+http://www.wikidata.org/entity/Q123187245,Explosives,2892
+http://www.wikidata.org/entity/Q123199538,Blueprinting and Photocopying,7332
+http://www.wikidata.org/entity/Q123187694,Courts,9211
+http://www.wikidata.org/entity/Q123187708,Administration of Housing Programs,9531
+http://www.wikidata.org/entity/Q123187900,Agricultural Production: Crops,01
+http://www.wikidata.org/entity/Q123187901,"Cash Grains, Not Elsewhere Classified",0119
+http://www.wikidata.org/entity/Q123187030,Tree Nuts,0173
+http://www.wikidata.org/entity/Q123187817,Drilling Oil and Gas Wells,1381
+http://www.wikidata.org/entity/Q123187175,Tire Cord and Fabrics,2296
+http://www.wikidata.org/entity/Q123199476,Pressed and Molded Pulp Goods,2646
+http://www.wikidata.org/entity/Q123199429,Engraving and Plate Printing,2753
+http://www.wikidata.org/entity/Q123187836,Industrial Process Furnaces and Ovens,3567
+http://www.wikidata.org/entity/Q123187463,"Water Transportation of Freight, Not Elsewhere Classified",4449
+http://www.wikidata.org/entity/Q123187523,Livestock,5154
+http://www.wikidata.org/entity/Q123187862,Stationery Stores,5943
+http://www.wikidata.org/entity/Q123187572,Catalog and Mail-Order Houses,5961
+http://www.wikidata.org/entity/Q123188319,"Miscellaneous Retail Stores, Not Elsewhere Classified",5999
+http://www.wikidata.org/entity/Q123187866,"Commercial Banks, Not Elsewhere Classified",6028
+http://www.wikidata.org/entity/Q123188145,Real Estate Agents and Managers,6531
+http://www.wikidata.org/entity/Q123188149,"Investors, Not Elsewhere Classified",6799
+http://www.wikidata.org/entity/Q123187616,Industrial Launderers,7218
+http://www.wikidata.org/entity/Q123188167,Medical Equipment Rental and Leasing,7352
+http://www.wikidata.org/entity/Q123188330,Photofinishing Laboratories,7395
+http://www.wikidata.org/entity/Q123187635,"Truck Rental and Leasing, Without Drivers",7513
+http://www.wikidata.org/entity/Q123188201,Regulation and Administration of Transportation Programs,9621
+http://www.wikidata.org/entity/Q123187711,"Regulation and Administration of Communications, Electric, Gas, and Other Utilities",9631
+http://www.wikidata.org/entity/Q123188095,"Communications Services, Not Elsewhere Classified",4899
+http://www.wikidata.org/entity/Q123187481,Water Supply,4941
+http://www.wikidata.org/entity/Q123187495,Warm Air Heating and Air-Conditioning Equipment and Supplies,5075
+http://www.wikidata.org/entity/Q123188304,"Candy, Nut, and Confectionery Stores",5441
+http://www.wikidata.org/entity/Q123187552,Floor Covering Stores,5713
+http://www.wikidata.org/entity/Q123187580,Federal Reserve Banks,6011
+http://www.wikidata.org/entity/Q123199528,Agricultural Credit Institutions,6131
+http://www.wikidata.org/entity/Q123188131,"Services Allied With the Exchange of Securities or Commodities, Not Elsewhere Classified",6289
+http://www.wikidata.org/entity/Q123199452,Commercial Photography and Art,7333
+http://www.wikidata.org/entity/Q123187628,Computer Integrated Systems Design,7373
+http://www.wikidata.org/entity/Q123188443,Medical Laboratories,8071
+http://www.wikidata.org/entity/Q123188180,Individual and Family Social Services,8322
+http://www.wikidata.org/entity/Q123187680,Labor Unions and Similar Labor Organizations,8631
+http://www.wikidata.org/entity/Q123187715,National Security,9711
+http://www.wikidata.org/entity/Q123187914,Animal Aquaculture,0273
+http://www.wikidata.org/entity/Q123188013,"Industrial Organic Chemicals, Not Elsewhere Classified",2818
+http://www.wikidata.org/entity/Q123187242,"Pesticides and Agricultural Chemicals, Not Elsewhere Classified",2879
+http://www.wikidata.org/entity/Q123187247,Carbon Black,2895
+http://www.wikidata.org/entity/Q123199499,"Fixed Facilities for Vehicles, Not Elsewhere Classified",4784
+http://www.wikidata.org/entity/Q123188087,Fixed Facilities and Inspection and Weighing Services for Motor Vehicle Transportation,4785
+http://www.wikidata.org/entity/Q123187501,Sporting and Recreational Goods and Supplies,5091
+http://www.wikidata.org/entity/Q123187507,Industrial and Personal Service Paper,5113
+http://www.wikidata.org/entity/Q123188290,"Groceries and Related Products, Not Elsewhere Classified",5149
+http://www.wikidata.org/entity/Q123187854,"Chemicals and Allied Products, Not Elsewhere Classified",5161
+http://www.wikidata.org/entity/Q123187584,"Savings institutions, Not Federally Chartered",6036
+http://www.wikidata.org/entity/Q123187686,Commercial Physical and Biological Research,7391
+http://www.wikidata.org/entity/Q847017,sports club,7997
+http://www.wikidata.org/entity/Q123188432,Membership Sports and Recreation Clubs,7997
+http://www.wikidata.org/entity/Q123187682,Religious Organizations,8661
+http://www.wikidata.org/entity/Q123187698,Fire Protection,9224
+http://www.wikidata.org/entity/Q123209522,manufacturing,D
+http://www.wikidata.org/entity/Q123187170,"Finishers of Textiles, Not Elsewhere Classified",2269
+http://www.wikidata.org/entity/Q123199473,Millinery,2351
+http://www.wikidata.org/entity/Q123187189,Nailed and Lock Corner Wood Boxes and Shook,2441
+http://www.wikidata.org/entity/Q123187988,Public Building and Related Furniture,2531
+http://www.wikidata.org/entity/Q123188140,"Pension, Health, and Welfare Funds",6371
+http://www.wikidata.org/entity/Q123209523,"Transportation, Communications, Electric, Gas, and Sanitary Services",E
+http://www.wikidata.org/entity/Q123187717,Nonclassifiable Establishments,K
+http://www.wikidata.org/entity/Q123188097,Electric Services,4911
+http://www.wikidata.org/entity/Q123188408,Hardware,5072
+http://www.wikidata.org/entity/Q123187524,"Farm-Product Raw Materials, Not Elsewhere Classified",5159
+http://www.wikidata.org/entity/Q123187574,Fuel Oil Dealers,5983
+http://www.wikidata.org/entity/Q123199527,"State Associations, Noninsured, Not Elsewhere Classified",6125
+http://www.wikidata.org/entity/Q123187870,Amusement Parks,7996
+http://www.wikidata.org/entity/Q123188002,Miscellaneous Publishing,2741
+http://www.wikidata.org/entity/Q123199449,Security and Commodity Services [1972–1987 definition],6281
+http://www.wikidata.org/entity/Q123187605,Real Estate Investment Trusts,6798
+http://www.wikidata.org/entity/Q123199457,Passenger Car Rental and Leasing,7512
+http://www.wikidata.org/entity/Q123187693,"General Government, Not Elsewhere Classified",9199
+http://www.wikidata.org/entity/Q123221198,Gathering of Miscellaneous Forest Products,084
+http://www.wikidata.org/entity/Q123187267,"Men's Footwear, Except Athletic",3143
+http://www.wikidata.org/entity/Q123187687,Public Relations Services,8743
+http://www.wikidata.org/entity/Q123187619,Advertising Agencies,7311
+http://www.wikidata.org/entity/Q123187040,Poultry Hatcheries,0254
+http://www.wikidata.org/entity/Q123209528,Public Administration,J
+http://www.wikidata.org/entity/Q123209553,Poultry and Eggs,025
+http://www.wikidata.org/entity/Q123187631,Computer Facilities Management Services,7376
+http://www.wikidata.org/entity/Q123187025,Cotton [1987–present definition],0131
+http://www.wikidata.org/entity/Q123187924,"Fishing, Hunting, and Trapping",09
+http://www.wikidata.org/entity/Q123188430,"Racing, Including Track Operations",7948
+http://www.wikidata.org/entity/Q123187022,Rice,0112
+http://www.wikidata.org/entity/Q138773250,Heimdell Tech Ai,62020
+http://www.wikidata.org/entity/Q123187031,"General Farms, Primarily Crop",0191
+http://www.wikidata.org/entity/Q123187920,Landscape Counseling and Planning,0781
+http://www.wikidata.org/entity/Q123187925,Miscellaneous Marine Products,0919
+http://www.wikidata.org/entity/Q123187041,"Poultry and Eggs, Not Elsewhere Classified",0259
+http://www.wikidata.org/entity/Q123187909,Food Crops Grown Under Cover,0182
+http://www.wikidata.org/entity/Q123187035,Hogs,0213
+http://www.wikidata.org/entity/Q123209546,Horticultural Specialties,018
+http://www.wikidata.org/entity/Q123187903,"Field Crops, Except Cash Grains, Not Elsewhere Classified",0139
+http://www.wikidata.org/entity/Q123187921,Forestry,08
+http://www.wikidata.org/entity/Q123209589,"Hunting, Trapping and Game Propagation",097
+http://www.wikidata.org/entity/Q123187045,Soil Preparation Services,0711
+http://www.wikidata.org/entity/Q141451554,Mobility Bathing Group Limited,82990
+http://www.wikidata.org/entity/Q123187804,"Hunting and Trapping, and Game Propagation",0971
+http://www.wikidata.org/entity/Q123187908,Ornamental Floriculture and Nursery Products,0181
+http://www.wikidata.org/entity/Q123187904,Berry Crops,0171
+http://www.wikidata.org/entity/Q123187044,"General Farms, Primarily Livestock and Animal Specialties",0291
+http://www.wikidata.org/entity/Q123187026,Tobacco,0132
+http://www.wikidata.org/entity/Q123187803,Finfish,0912
+http://www.wikidata.org/entity/Q123209572,Landscape and Horticultural Services,078
+http://www.wikidata.org/entity/Q123187033,"Beef Cattle, Except Feedlots",0212
+http://www.wikidata.org/entity/Q123187029,Grapes,0172
+http://www.wikidata.org/entity/Q123187912,Dairy Farms,0241
+http://www.wikidata.org/entity/Q123187911,Sheep and Goats,0214
+http://www.wikidata.org/entity/Q123187032,Beef Cattle Feedlots,0211
+http://www.wikidata.org/entity/Q123187050,Veterinary Services for Animal Specialties,0742
+http://www.wikidata.org/entity/Q123187923,Forest Nurseries and Gathering of Forest Products,0831
+http://www.wikidata.org/entity/Q123209566,"Animal Services, Except Veterinary",075
+http://www.wikidata.org/entity/Q123187046,"Crop Planting, Cultivating, and Protecting",0721
+http://www.wikidata.org/entity/Q123187907,"Fruits and Tree Nuts, Not Elsewhere Classified",0179
+http://www.wikidata.org/entity/Q123187053,Lawn and Garden Services,0782
+http://www.wikidata.org/entity/Q123187049,Veterinary Services For Livestock,0741
+http://www.wikidata.org/entity/Q123187905,Citrus Fruits,0174
+http://www.wikidata.org/entity/Q123199462,Extraction of Pine Gum,0843
+http://www.wikidata.org/entity/Q123187027,Irish Potatoes,0134
+http://www.wikidata.org/entity/Q123190455,"Horticultural Specialties, Not Elsewhere Classified",0189
+http://www.wikidata.org/entity/Q123187036,"General Livestock,  Except Dairy and Poultry",0219
+http://www.wikidata.org/entity/Q123187926,Fish Hatcheries and Preserves,0921
+http://www.wikidata.org/entity/Q123187042,Fur-Bearing Animals and Rabbits,0271
+http://www.wikidata.org/entity/Q123209541,"Field Crops, Except Cash Grains",013
+http://www.wikidata.org/entity/Q123199461,Forest Nurseries and Seed Gathering,0821
+http://www.wikidata.org/entity/Q123187021,Wheat,0111
+http://www.wikidata.org/entity/Q123187044,"General Farms, Primarily Livestock and Animal Specialties",029
+http://www.wikidata.org/entity/Q123187043,Horses and Other Equines,0272
+http://www.wikidata.org/entity/Q123209562,Crop Services,072
+http://www.wikidata.org/entity/Q123187047,"Crop Harvesting, Primarily by Machine",0722
+http://www.wikidata.org/entity/Q123209556,Animal Specialties,027
+http://www.wikidata.org/entity/Q123187057,Shellfish,0913
+http://www.wikidata.org/entity/Q123209564,Veterinary Services,074
+http://www.wikidata.org/entity/Q123187919,"Animal Specialty Services, Except Veterinary",0752
+http://www.wikidata.org/entity/Q123209540,Cash Grains,011
+http://www.wikidata.org/entity/Q123187912,Dairy Farms,024
+http://www.wikidata.org/entity/Q123209549,"Livestock, Except Dairy and Poultry",021
+http://www.wikidata.org/entity/Q123187024,Soybeans,0116
+http://www.wikidata.org/entity/Q123187031,"General Farms, Primarily Crop",019
+http://www.wikidata.org/entity/Q123187051,Farm Labor Contractors and Crew Leaders,0761
+http://www.wikidata.org/entity/Q123209570,Farm Labor and Management Services,076
+http://www.wikidata.org/entity/Q123187028,Vegetables and Melons,016
+http://www.wikidata.org/entity/Q123187045,Soil Preparation Services,071
+http://www.wikidata.org/entity/Q123199461,Forest Nurseries and Seed Gathering,082
+http://www.wikidata.org/entity/Q123187801,Forestry Services,085
+http://www.wikidata.org/entity/Q123187028,Vegetables and Melons,0161
+http://www.wikidata.org/entity/Q123209544,Fruits and Tree Nuts,017
+http://www.wikidata.org/entity/Q123187800,Farm Management Services,0762
+http://www.wikidata.org/entity/Q123187922,Timber Tracts,081
+http://www.wikidata.org/entity/Q123187917,"Crop Preparation Services For Market, except Cotton Ginning",0723
+http://www.wikidata.org/entity/Q123187048,Cotton Ginning,0724
+http://www.wikidata.org/entity/Q123187926,Fish Hatcheries and Preserves,092
+http://www.wikidata.org/entity/Q123209578,Forest Products,083
+http://www.wikidata.org/entity/Q123187023,Corn,0115
+http://www.wikidata.org/entity/Q123209583,Commercial Fishing,091
+http://www.wikidata.org/entity/Q123187799,Chicken Eggs,0252
+http://www.wikidata.org/entity/Q123187922,Timber Tracts,0811
+http://www.wikidata.org/entity/Q123190456,General Crop Services,0729
+http://www.wikidata.org/entity/Q123187039,Turkey and Turkey Eggs,0253
+http://www.wikidata.org/entity/Q123199463,"Gathering of Forest Products, Not Elsewhere Classified",0849
+http://www.wikidata.org/entity/Q123187915,"Animal Specialities, Not Elsewhere Classified",0279
+http://www.wikidata.org/entity/Q123187918,"Livestock Services, Except Veterinary",0751
+http://www.wikidata.org/entity/Q119857284,Kairos Power,49119906
+http://www.wikidata.org/entity/Q135640134,Q135640134,"27,273"
+http://www.wikidata.org/entity/Q136373788,"KuaiKan World (Beijing) Technology Co., Ltd.","73,737"
+http://www.wikidata.org/entity/Q136420098,Childfree Wealth,62829902

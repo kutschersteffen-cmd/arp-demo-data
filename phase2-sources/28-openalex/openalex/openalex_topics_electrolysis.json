@@ -1,0 +1,1707 @@
+{
+ "meta": {
+  "count": 7,
+  "db_response_time_ms": 2,
+  "page": 1,
+  "per_page": 50,
+  "groups_count": null,
+  "x_query": {
+   "oql": "get topics where text has electrolysis",
+   "x_new_oql": "get topics where text has electrolysis",
+   "oqo": {
+    "get_rows": "topics",
+    "filter_rows": [
+     {
+      "column_id": "text.search",
+      "value": "electrolysis",
+      "operator": "has"
+     }
+    ]
+   },
+   "url": "/topics?filter=text.search:electrolysis&per_page=50",
+   "order": "best matches first",
+   "order_default": true
+  },
+  "cost_usd": 0.001
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/T10311",
+   "display_name": "Advancements in Solid Oxide Fuel Cells",
+   "description": "This cluster of papers focuses on the materials, technologies, and components related to solid oxide fuel cells (SOFCs), including electrolytes, cathodes, anodes, proton-conducting oxides, high temperature electrolysis, oxygen ion conductors, and ionic transport membranes. The papers cover a wide range of research areas such as performance enhancement, durability, and application prospects for SOFCs.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/solid-oxide-fuel-cells",
+     "display_name": "solid oxide fuel cells",
+     "score": 0.7903
+    },
+    {
+     "id": "https://openalex.org/keywords/solid-electrolytes",
+     "display_name": "solid electrolytes",
+     "score": 0.2315
+    },
+    {
+     "id": "https://openalex.org/keywords/perovskite-oxides",
+     "display_name": "perovskite oxides",
+     "score": 0.2404
+    },
+    {
+     "id": "https://openalex.org/keywords/yttria-stabilized-zirconia",
+     "display_name": "yttria-stabilized zirconia",
+     "score": 0.2762
+    },
+    {
+     "id": "https://openalex.org/keywords/intermediate-temperature-solid-oxide-fuel-cells",
+     "display_name": "intermediate temperature solid oxide fuel cells",
+     "score": 0.9801
+    },
+    {
+     "id": "https://openalex.org/keywords/solid-oxide-electrolysis-cells",
+     "display_name": "solid oxide electrolysis cells",
+     "score": 0.7665
+    },
+    {
+     "id": "https://openalex.org/keywords/polarization-resistance",
+     "display_name": "polarization resistance",
+     "score": 0.3309
+    },
+    {
+     "id": "https://openalex.org/keywords/oxide-ion-conductivity",
+     "display_name": "oxygen ion conductivity",
+     "score": 0.8962
+    },
+    {
+     "id": "https://openalex.org/keywords/gadolinium-doped-ceria",
+     "display_name": "gadolinium-doped ceria",
+     "score": 0.8582
+    },
+    {
+     "id": "https://openalex.org/keywords/solid-oxide-fuel-cell-cathodes",
+     "display_name": "solid oxide fuel cell cathodes",
+     "score": 0.959
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-carbonate-fuel-cell",
+     "display_name": "molten carbonate fuel cell",
+     "score": 0.4845
+    },
+    {
+     "id": "https://openalex.org/keywords/solid-oxide-fuel-cell-anode",
+     "display_name": "solid oxide fuel cell anode",
+     "score": 0.9082
+    },
+    {
+     "id": "https://openalex.org/keywords/area-specific-resistance",
+     "display_name": "area specific resistance",
+     "score": 0.7942
+    },
+    {
+     "id": "https://openalex.org/keywords/mixed-ionic-electronic-conductors",
+     "display_name": "mixed ionic-electronic conductors",
+     "score": 0.6421
+    },
+    {
+     "id": "https://openalex.org/keywords/triple-phase-boundary",
+     "display_name": "three-phase boundary",
+     "score": 0.6162
+    },
+    {
+     "id": "https://openalex.org/keywords/solid-oxide-cells",
+     "display_name": "solid oxide cells",
+     "score": 0.9215
+    },
+    {
+     "id": "https://openalex.org/keywords/yttria-stabilized-zirconia-electrolyte",
+     "display_name": "yttria-stabilized zirconia electrolyte",
+     "score": 0.8668
+    },
+    {
+     "id": "https://openalex.org/keywords/ni-ysz-anode",
+     "display_name": "Ni-YSZ anode",
+     "score": 0.9803
+    },
+    {
+     "id": "https://openalex.org/keywords/oxide-ion-conductors",
+     "display_name": "oxygen ion conductors",
+     "score": 0.8322
+    },
+    {
+     "id": "https://openalex.org/keywords/mixed-ionic-electronic-conduction",
+     "display_name": "mixed ionic-electronic conduction",
+     "score": 0.5611
+    },
+    {
+     "id": "https://openalex.org/keywords/oxygen-nonstoichiometry",
+     "display_name": "oxygen nonstoichiometry",
+     "score": 0.3903
+    },
+    {
+     "id": "https://openalex.org/keywords/oxygen-permeation",
+     "display_name": "oxygen permeation",
+     "score": 0.5141
+    },
+    {
+     "id": "https://openalex.org/keywords/anode-supported-cells",
+     "display_name": "anode-supported cells",
+     "score": 0.9904
+    },
+    {
+     "id": "https://openalex.org/keywords/high-temperature-fuel-cells",
+     "display_name": "high-temperature fuel cells",
+     "score": 0.4027
+    },
+    {
+     "id": "https://openalex.org/keywords/proton-conduction",
+     "display_name": "proton conduction",
+     "score": 0.213
+    }
+   ],
+   "legacy_keywords": "Solid Oxide Fuel Cells; Materials; Electrolytes; Cathodes; Anodes; Proton-Conducting Oxides; High Temperature Electrolysis; Oxygen Ion Conductors; Ionic Transport Membranes; Fuel Cell Technology",
+   "ids": {
+    "openalex": "https://openalex.org/T10311",
+    "wikipedia": "https://en.wikipedia.org/wiki/Solid_oxide_fuel_cell_technology"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T10074",
+     "display_name": "Carbon Nanotubes in Composites"
+    },
+    {
+     "id": "https://openalex.org/T10079",
+     "display_name": "Nanoparticles: synthesis and applications"
+    },
+    {
+     "id": "https://openalex.org/T10083",
+     "display_name": "Graphene research and applications"
+    },
+    {
+     "id": "https://openalex.org/T10090",
+     "display_name": "ZnO doping and properties"
+    },
+    {
+     "id": "https://openalex.org/T10097",
+     "display_name": "Luminescence Properties of Advanced Materials"
+    },
+    {
+     "id": "https://openalex.org/T10107",
+     "display_name": "Ferroelectric and Piezoelectric Materials"
+    },
+    {
+     "id": "https://openalex.org/T10192",
+     "display_name": "Catalytic Processes in Materials Science"
+    },
+    {
+     "id": "https://openalex.org/T10275",
+     "display_name": "2D Materials and Applications"
+    },
+    {
+     "id": "https://openalex.org/T10310",
+     "display_name": "Corrosion Behavior and Inhibition"
+    },
+    {
+     "id": "https://openalex.org/T10321",
+     "display_name": "Quantum Dots Synthesis And Properties"
+    },
+    {
+     "id": "https://openalex.org/T10440",
+     "display_name": "Advanced Thermoelectric Materials and Devices"
+    },
+    {
+     "id": "https://openalex.org/T10474",
+     "display_name": "Material Dynamics and Properties"
+    },
+    {
+     "id": "https://openalex.org/T10478",
+     "display_name": "Diamond and Carbon-based Materials Research"
+    },
+    {
+     "id": "https://openalex.org/T10592",
+     "display_name": "Fusion materials and technologies"
+    },
+    {
+     "id": "https://openalex.org/T10735",
+     "display_name": "Mesoporous Materials and Catalysis"
+    },
+    {
+     "id": "https://openalex.org/T10806",
+     "display_name": "Energetic Materials and Combustion"
+    },
+    {
+     "id": "https://openalex.org/T10811",
+     "display_name": "Hydrogen Storage and Materials"
+    },
+    {
+     "id": "https://openalex.org/T10865",
+     "display_name": "Shape Memory Alloy Transformations"
+    },
+    {
+     "id": "https://openalex.org/T10903",
+     "display_name": "Porphyrin and Phthalocyanine Chemistry"
+    },
+    {
+     "id": "https://openalex.org/T10922",
+     "display_name": "Magnetic Properties and Synthesis of Ferrites"
+    },
+    {
+     "id": "https://openalex.org/T11087",
+     "display_name": "Solidification and crystal growth phenomena"
+    },
+    {
+     "id": "https://openalex.org/T11169",
+     "display_name": "Silicon Nanostructures and Photoluminescence"
+    },
+    {
+     "id": "https://openalex.org/T11240",
+     "display_name": "Luminescence and Fluorescent Materials"
+    },
+    {
+     "id": "https://openalex.org/T11242",
+     "display_name": "Nuclear Materials and Properties"
+    },
+    {
+     "id": "https://openalex.org/T11277",
+     "display_name": "Thermal properties of materials"
+    },
+    {
+     "id": "https://openalex.org/T11279",
+     "display_name": "Lanthanide and Transition Metal Complexes"
+    },
+    {
+     "id": "https://openalex.org/T11286",
+     "display_name": "Polyoxometalates: Synthesis and Applications"
+    },
+    {
+     "id": "https://openalex.org/T11315",
+     "display_name": "Phase-change materials and chalcogenides"
+    },
+    {
+     "id": "https://openalex.org/T11341",
+     "display_name": "Boron and Carbon Nanomaterials Research"
+    },
+    {
+     "id": "https://openalex.org/T11342",
+     "display_name": "Carbon and Quantum Dots Applications"
+    },
+    {
+     "id": "https://openalex.org/T11442",
+     "display_name": "Titanium Alloys Microstructure and Properties"
+    },
+    {
+     "id": "https://openalex.org/T11471",
+     "display_name": "Block Copolymer Self-Assembly"
+    },
+    {
+     "id": "https://openalex.org/T11708",
+     "display_name": "Photochromic and Fluorescence Chemistry"
+    },
+    {
+     "id": "https://openalex.org/T11877",
+     "display_name": "Iron oxide chemistry and applications"
+    },
+    {
+     "id": "https://openalex.org/T11878",
+     "display_name": "Solid-state spectroscopy and crystallography"
+    },
+    {
+     "id": "https://openalex.org/T11881",
+     "display_name": "Crystallization and Solubility Studies"
+    },
+    {
+     "id": "https://openalex.org/T11887",
+     "display_name": "Quasicrystal Structures and Properties"
+    },
+    {
+     "id": "https://openalex.org/T11907",
+     "display_name": "Copper-based nanomaterials and applications"
+    },
+    {
+     "id": "https://openalex.org/T11915",
+     "display_name": "Pickering emulsions and particle stabilization"
+    },
+    {
+     "id": "https://openalex.org/T11940",
+     "display_name": "Layered Double Hydroxides Synthesis and Applications"
+    },
+    {
+     "id": "https://openalex.org/T11948",
+     "display_name": "Machine Learning in Materials Science"
+    },
+    {
+     "id": "https://openalex.org/T12038",
+     "display_name": "Covalent Organic Framework Applications"
+    },
+    {
+     "id": "https://openalex.org/T12046",
+     "display_name": "MXene and MAX Phase Materials"
+    },
+    {
+     "id": "https://openalex.org/T12149",
+     "display_name": "Nanocluster Synthesis and Applications"
+    },
+    {
+     "id": "https://openalex.org/T12195",
+     "display_name": "Aerogels and thermal insulation"
+    },
+    {
+     "id": "https://openalex.org/T12299",
+     "display_name": "Radiation Shielding Materials Analysis"
+    },
+    {
+     "id": "https://openalex.org/T12302",
+     "display_name": "Advanced Nanomaterials in Catalysis"
+    },
+    {
+     "id": "https://openalex.org/T12340",
+     "display_name": "Anodic Oxide Films and Nanostructures"
+    },
+    {
+     "id": "https://openalex.org/T12358",
+     "display_name": "Thermal and Kinetic Analysis"
+    },
+    {
+     "id": "https://openalex.org/T12420",
+     "display_name": "Silicone and Siloxane Chemistry"
+    },
+    {
+     "id": "https://openalex.org/T12506",
+     "display_name": "Nuclear materials and radiation effects"
+    },
+    {
+     "id": "https://openalex.org/T12588",
+     "display_name": "Electronic and Structural Properties of Oxides"
+    },
+    {
+     "id": "https://openalex.org/T12613",
+     "display_name": "X-ray Diffraction in Crystallography"
+    },
+    {
+     "id": "https://openalex.org/T12875",
+     "display_name": "Thermal Expansion and Ionic Conductivity"
+    },
+    {
+     "id": "https://openalex.org/T13039",
+     "display_name": "Magnesium Oxide Properties and Applications"
+    },
+    {
+     "id": "https://openalex.org/T13104",
+     "display_name": "Chemical and Physical Properties of Materials"
+    },
+    {
+     "id": "https://openalex.org/T13159",
+     "display_name": "Structural mechanics and materials"
+    },
+    {
+     "id": "https://openalex.org/T13232",
+     "display_name": "Laser-Ablation Synthesis of Nanoparticles"
+    },
+    {
+     "id": "https://openalex.org/T13249",
+     "display_name": "Dielectric properties of ceramics"
+    },
+    {
+     "id": "https://openalex.org/T13463",
+     "display_name": "Nanoporous metals and alloys"
+    },
+    {
+     "id": "https://openalex.org/T13465",
+     "display_name": "Graphite, nuclear technology, radiation studies"
+    },
+    {
+     "id": "https://openalex.org/T13889",
+     "display_name": "Advanced Materials and Semiconductor Technologies"
+    },
+    {
+     "id": "https://openalex.org/T14076",
+     "display_name": "Material Properties and Failure Mechanisms"
+    }
+   ],
+   "relevance_score": 8468.063,
+   "works_count": 96230,
+   "cited_by_count": 1845023,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T10311",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:06"
+  },
+  {
+   "id": "https://openalex.org/T11007",
+   "display_name": "Hybrid Renewable Energy Systems",
+   "description": "This cluster of papers focuses on the advancements, challenges, and potential of hydrogen energy systems and technologies. It covers various aspects such as renewable energy integration, electrolysis, power-to-gas technology, sustainability, energy storage, techno-economic analysis, fuel cells, and environmental impact.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/green-hydrogen",
+     "display_name": "green hydrogen",
+     "score": 0.4709
+    },
+    {
+     "id": "https://openalex.org/keywords/hybrid-renewable-energy-systems",
+     "display_name": "hybrid renewable energy systems",
+     "score": 0.4986
+    },
+    {
+     "id": "https://openalex.org/keywords/water-electrolysis",
+     "display_name": "water electrolysis",
+     "score": 0.2034
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-economy",
+     "display_name": "hydrogen economy",
+     "score": 0.4866
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-energy",
+     "display_name": "hydrogen energy",
+     "score": 0.4376
+    },
+    {
+     "id": "https://openalex.org/keywords/off-grid-power-supply",
+     "display_name": "off-grid power supply",
+     "score": 0.2275
+    },
+    {
+     "id": "https://openalex.org/keywords/diesel-generator",
+     "display_name": "diesel generator",
+     "score": 0.2652
+    },
+    {
+     "id": "https://openalex.org/keywords/hybrid-energy-systems",
+     "display_name": "hybrid energy systems",
+     "score": 0.2311
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-infrastructure",
+     "display_name": "hydrogen infrastructure",
+     "score": 0.5153
+    },
+    {
+     "id": "https://openalex.org/keywords/electrolyzer",
+     "display_name": "electrolyzer",
+     "score": 0.4337
+    },
+    {
+     "id": "https://openalex.org/keywords/levelized-cost-of-hydrogen",
+     "display_name": "levelized cost of hydrogen",
+     "score": 0.7901
+    },
+    {
+     "id": "https://openalex.org/keywords/power-to-gas",
+     "display_name": "power-to-gas",
+     "score": 0.3839
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-transport",
+     "display_name": "hydrogen transport",
+     "score": 0.3336
+    },
+    {
+     "id": "https://openalex.org/keywords/wind-solar-hybrid-system",
+     "display_name": "photovoltaic-wind hybrid system",
+     "score": 0.4946
+    },
+    {
+     "id": "https://openalex.org/keywords/green-hydrogen-production",
+     "display_name": "green hydrogen production",
+     "score": 0.2652
+    },
+    {
+     "id": "https://openalex.org/keywords/net-present-cost",
+     "display_name": "net present cost",
+     "score": 0.6511
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-refueling-stations",
+     "display_name": "hydrogen refueling stations",
+     "score": 0.4099
+    },
+    {
+     "id": "https://openalex.org/keywords/proton-exchange-membrane-electrolyzer",
+     "display_name": "proton exchange membrane electrolyzer",
+     "score": 0.3311
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-production-cost",
+     "display_name": "hydrogen production cost",
+     "score": 0.6469
+    },
+    {
+     "id": "https://openalex.org/keywords/system-sizing",
+     "display_name": "system sizing",
+     "score": 0.2755
+    },
+    {
+     "id": "https://openalex.org/keywords/homer-pro",
+     "display_name": "HOMER Pro",
+     "score": 0.6812
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-energy-storage",
+     "display_name": "hydrogen energy storage",
+     "score": 0.4921
+    },
+    {
+     "id": "https://openalex.org/keywords/off-grid-electrification",
+     "display_name": "off-grid electrification",
+     "score": 0.2822
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-technology",
+     "display_name": "hydrogen technology",
+     "score": 0.4418
+    },
+    {
+     "id": "https://openalex.org/keywords/alkaline-electrolyzer",
+     "display_name": "alkaline electrolyzer",
+     "score": 0.4741
+    }
+   ],
+   "legacy_keywords": "Hydrogen; Renewable Energy; Electrolysis; Power-to-Gas; Sustainability; Energy Storage; Techno-Economic Analysis; Renewable Resources; Fuel Cell; Environmental Impact",
+   "ids": {
+    "openalex": "https://openalex.org/T11007",
+    "wikipedia": "https://en.wikipedia.org/wiki/Hydrogen_economy"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/2102",
+    "display_name": "Energy Engineering and Power Technology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T13856",
+     "display_name": "Advanced Power Generation Technologies"
+    },
+    {
+     "id": "https://openalex.org/T14444",
+     "display_name": "Power Systems and Renewable Energy"
+    }
+   ],
+   "relevance_score": 7549.0474,
+   "works_count": 73111,
+   "cited_by_count": 1163910,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11007",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:09"
+  },
+  {
+   "id": "https://openalex.org/T11947",
+   "display_name": "Molten salt chemistry and electrochemical processes",
+   "description": "This cluster of papers focuses on the electrochemical reduction and production processes in molten salts, including topics such as metal production, energy storage using liquid metal batteries, carbon capture, pyroprocessing technology, rare earth extraction, and the development of thermal battery technology. The research covers a wide range of applications and techniques for utilizing molten salt electrolysis in various industrial processes.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/molten-salts",
+     "display_name": "molten salts",
+     "score": 0.4472
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-salt-electrolysis",
+     "display_name": "molten salt electrolysis",
+     "score": 0.8211
+    },
+    {
+     "id": "https://openalex.org/keywords/aluminum-electrolysis",
+     "display_name": "aluminum electrolysis",
+     "score": 0.5175
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-salt-electrolyte",
+     "display_name": "molten salt electrolyte",
+     "score": 0.6684
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-salt-corrosion",
+     "display_name": "molten salt corrosion",
+     "score": 0.3037
+    },
+    {
+     "id": "https://openalex.org/keywords/licl-kcl-eutectic",
+     "display_name": "LiCl-KCl eutectic",
+     "score": 0.9171
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-salt-mixtures",
+     "display_name": "molten salt mixtures",
+     "score": 0.6544
+    },
+    {
+     "id": "https://openalex.org/keywords/pyroprocessing",
+     "display_name": "pyroprocessing",
+     "score": 0.3359
+    },
+    {
+     "id": "https://openalex.org/keywords/electrorefining",
+     "display_name": "electrorefining",
+     "score": 0.4088
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-fluoride-salts",
+     "display_name": "molten fluoride salts",
+     "score": 0.7222
+    },
+    {
+     "id": "https://openalex.org/keywords/aluminum-reduction-cell",
+     "display_name": "aluminum reduction cell",
+     "score": 0.5457
+    },
+    {
+     "id": "https://openalex.org/keywords/inert-anode",
+     "display_name": "inert anode",
+     "score": 0.6209
+    },
+    {
+     "id": "https://openalex.org/keywords/hall-heroult-process",
+     "display_name": "Hall-H\u00e9roult process",
+     "score": 0.5474
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-chloride-salts",
+     "display_name": "molten chloride salts",
+     "score": 0.6616
+    },
+    {
+     "id": "https://openalex.org/keywords/chloride-melts",
+     "display_name": "chloride melts",
+     "score": 0.8423
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-chlorides",
+     "display_name": "molten chlorides",
+     "score": 0.7861
+    },
+    {
+     "id": "https://openalex.org/keywords/thermal-batteries",
+     "display_name": "thermal batteries",
+     "score": 0.3303
+    },
+    {
+     "id": "https://openalex.org/keywords/titanium-production",
+     "display_name": "titanium production",
+     "score": 0.3788
+    },
+    {
+     "id": "https://openalex.org/keywords/anode-effect",
+     "display_name": "anode effect",
+     "score": 0.5725
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-carbonate",
+     "display_name": "molten carbonate",
+     "score": 0.3725
+    },
+    {
+     "id": "https://openalex.org/keywords/high-temperature-electrochemistry",
+     "display_name": "high-temperature electrochemistry",
+     "score": 0.3011
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-fluorides",
+     "display_name": "molten fluorides",
+     "score": 0.7835
+    },
+    {
+     "id": "https://openalex.org/keywords/fluoride-melts",
+     "display_name": "fluoride melts",
+     "score": 0.5957
+    },
+    {
+     "id": "https://openalex.org/keywords/molten-salt-chemistry",
+     "display_name": "molten salt chemistry",
+     "score": 0.6779
+    },
+    {
+     "id": "https://openalex.org/keywords/licl-kcl-molten-salt",
+     "display_name": "LiCl-KCl molten salt",
+     "score": 0.8008
+    }
+   ],
+   "legacy_keywords": "Molten Salt Electrolysis; Electrochemical Reduction; Metal Production; Energy Storage; Carbon Capture; Liquid Metal Batteries; Pyroprocessing Technology; Rare Earth Extraction; Thermal Battery Technology; Solid Oxide Membrane Process",
+   "ids": {
+    "openalex": "https://openalex.org/T11947",
+    "wikipedia": "https://en.wikipedia.org/wiki/Molten_salt_electrolysis"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/1603",
+    "display_name": "Electrochemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/16",
+    "display_name": "Chemistry"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T11434",
+     "display_name": "Electrochemical Analysis and Applications"
+    }
+   ],
+   "relevance_score": 3856.9531,
+   "works_count": 40808,
+   "cited_by_count": 341634,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11947",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:12"
+  },
+  {
+   "id": "https://openalex.org/T10030",
+   "display_name": "Electrocatalysts for Energy Conversion",
+   "description": "This cluster of papers focuses on advances in electrocatalysis for energy conversion, with a particular emphasis on oxygen reduction and hydrogen evolution reactions. The research covers various catalysts, nanomaterials, and methodologies for improving the efficiency and sustainability of energy conversion processes, such as water splitting and fuel cells.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/oxygen-evolution-reaction",
+     "display_name": "oxygen evolution reaction",
+     "score": 0.6902
+    },
+    {
+     "id": "https://openalex.org/keywords/oxygen-reduction-reaction",
+     "display_name": "oxygen reduction reaction",
+     "score": 0.627
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-evolution-reaction",
+     "display_name": "hydrogen evolution reaction",
+     "score": 0.5825
+    },
+    {
+     "id": "https://openalex.org/keywords/electrocatalysis",
+     "display_name": "electrocatalysis",
+     "score": 0.4673
+    },
+    {
+     "id": "https://openalex.org/keywords/electrocatalysts",
+     "display_name": "electrocatalysts",
+     "score": 0.7437
+    },
+    {
+     "id": "https://openalex.org/keywords/catalyst-stability",
+     "display_name": "catalyst stability",
+     "score": 0.3447
+    },
+    {
+     "id": "https://openalex.org/keywords/bifunctional-electrocatalysts",
+     "display_name": "bifunctional electrocatalysts",
+     "score": 0.9044
+    },
+    {
+     "id": "https://openalex.org/keywords/water-splitting",
+     "display_name": "water splitting",
+     "score": 0.3901
+    },
+    {
+     "id": "https://openalex.org/keywords/alkaline-water-electrolysis",
+     "display_name": "alkaline water electrolysis",
+     "score": 0.7792
+    },
+    {
+     "id": "https://openalex.org/keywords/overpotential",
+     "display_name": "overpotential",
+     "score": 0.5971
+    },
+    {
+     "id": "https://openalex.org/keywords/electrocatalyst-stability",
+     "display_name": "electrocatalyst stability",
+     "score": 0.8724
+    },
+    {
+     "id": "https://openalex.org/keywords/water-electrolysis",
+     "display_name": "water electrolysis",
+     "score": 0.3871
+    },
+    {
+     "id": "https://openalex.org/keywords/methanol-oxidation",
+     "display_name": "methanol oxidation",
+     "score": 0.5627
+    },
+    {
+     "id": "https://openalex.org/keywords/alkaline-media",
+     "display_name": "alkaline solution",
+     "score": 0.3084
+    },
+    {
+     "id": "https://openalex.org/keywords/tafel-slope",
+     "display_name": "Tafel slope",
+     "score": 0.7928
+    },
+    {
+     "id": "https://openalex.org/keywords/overall-water-splitting",
+     "display_name": "overall water splitting",
+     "score": 0.8074
+    },
+    {
+     "id": "https://openalex.org/keywords/zinc-air-batteries",
+     "display_name": "zinc-air batteries",
+     "score": 0.6901
+    },
+    {
+     "id": "https://openalex.org/keywords/platinum-nanoparticles",
+     "display_name": "platinum nanoparticles",
+     "score": 0.2591
+    },
+    {
+     "id": "https://openalex.org/keywords/electrocatalytic-activity",
+     "display_name": "electrocatalytic activity",
+     "score": 0.4705
+    },
+    {
+     "id": "https://openalex.org/keywords/nickel-foam",
+     "display_name": "nickel foam",
+     "score": 0.4843
+    },
+    {
+     "id": "https://openalex.org/keywords/non-precious-metal-catalysts",
+     "display_name": "non-noble metal catalysts",
+     "score": 0.5255
+    },
+    {
+     "id": "https://openalex.org/keywords/nitrogen-doped-carbon",
+     "display_name": "nitrogen-doped carbon",
+     "score": 0.3121
+    },
+    {
+     "id": "https://openalex.org/keywords/alkaline-electrolyte",
+     "display_name": "alkaline electrolyte",
+     "score": 0.5473
+    },
+    {
+     "id": "https://openalex.org/keywords/electrochemically-active-surface-area",
+     "display_name": "electrochemically active surface area",
+     "score": 0.5708
+    },
+    {
+     "id": "https://openalex.org/keywords/single-atom-catalysts",
+     "display_name": "single-atom catalysts",
+     "score": 0.2942
+    }
+   ],
+   "legacy_keywords": "Electrocatalysis; Energy Conversion; Oxygen Reduction; Hydrogen Evolution; Catalysts; Water Splitting; Nanomaterials; Fuel Cells; Metal-Organic Frameworks; Sustainable Energy",
+   "ids": {
+    "openalex": "https://openalex.org/T10030",
+    "wikipedia": "https://en.wikipedia.org/wiki/Electrocatalysis"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T10024",
+     "display_name": "TiO2 Photocatalysis and Solar Cells"
+    },
+    {
+     "id": "https://openalex.org/T10078",
+     "display_name": "Advanced Photocatalysis Techniques"
+    },
+    {
+     "id": "https://openalex.org/T10284",
+     "display_name": "Anaerobic Digestion and Biogas Production"
+    },
+    {
+     "id": "https://openalex.org/T10468",
+     "display_name": "Photovoltaic System Optimization Techniques"
+    },
+    {
+     "id": "https://openalex.org/T10476",
+     "display_name": "Algal biology and biofuel production"
+    },
+    {
+     "id": "https://openalex.org/T10680",
+     "display_name": "Wind Energy Research and Development"
+    },
+    {
+     "id": "https://openalex.org/T10905",
+     "display_name": "Solar Thermal and Photovoltaic Systems"
+    },
+    {
+     "id": "https://openalex.org/T11225",
+     "display_name": "Geothermal Energy Systems and Applications"
+    },
+    {
+     "id": "https://openalex.org/T11276",
+     "display_name": "Solar Radiation and Photovoltaics"
+    },
+    {
+     "id": "https://openalex.org/T11784",
+     "display_name": "CO2 Reduction Techniques and Catalysts"
+    },
+    {
+     "id": "https://openalex.org/T11954",
+     "display_name": "Energy Efficiency and Management"
+    },
+    {
+     "id": "https://openalex.org/T12008",
+     "display_name": "Solar-Powered Water Purification Methods"
+    },
+    {
+     "id": "https://openalex.org/T12118",
+     "display_name": "Forest Biomass Utilization and Management"
+    },
+    {
+     "id": "https://openalex.org/T12271",
+     "display_name": "Renewable energy and sustainable power systems"
+    },
+    {
+     "id": "https://openalex.org/T12617",
+     "display_name": "Energy, Environment, and Transportation Policies"
+    },
+    {
+     "id": "https://openalex.org/T12639",
+     "display_name": "Global Energy and Sustainability Research"
+    },
+    {
+     "id": "https://openalex.org/T12838",
+     "display_name": "Photovoltaic Systems and Sustainability"
+    },
+    {
+     "id": "https://openalex.org/T13045",
+     "display_name": "Industrial Engineering and Technologies"
+    },
+    {
+     "id": "https://openalex.org/T13331",
+     "display_name": "Energy and Environmental Sustainability"
+    },
+    {
+     "id": "https://openalex.org/T13691",
+     "display_name": "Energy, Environment, Agriculture Analysis"
+    },
+    {
+     "id": "https://openalex.org/T13870",
+     "display_name": "Environmental and Ecological Studies"
+    },
+    {
+     "id": "https://openalex.org/T13975",
+     "display_name": "Energy, Economy, and Technology Trends"
+    },
+    {
+     "id": "https://openalex.org/T14224",
+     "display_name": "Oil, Gas, and Environmental Issues"
+    },
+    {
+     "id": "https://openalex.org/T14481",
+     "display_name": "Renewable Energy and Sustainability"
+    }
+   ],
+   "relevance_score": 3481.9546,
+   "works_count": 193011,
+   "cited_by_count": 7116269,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T10030",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:05"
+  },
+  {
+   "id": "https://openalex.org/T11231",
+   "display_name": "Microbial Fuel Cells and Bioremediation",
+   "description": "This cluster of papers focuses on the technology and methodology of microbial fuel cells, with an emphasis on extracellular electron transfer, electrogenic bacteria such as Shewanella and Geobacter, electricity generation, bioelectrochemical systems, wastewater treatment, electron transfer mechanisms, and hydrogen production.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/microbial-fuel-cells",
+     "display_name": "microbial fuel cells",
+     "score": 0.8417
+    },
+    {
+     "id": "https://openalex.org/keywords/bioelectricity-production",
+     "display_name": "bioelectricity generation",
+     "score": 0.8628
+    },
+    {
+     "id": "https://openalex.org/keywords/bioelectrochemical-systems",
+     "display_name": "bioelectrochemical systems",
+     "score": 0.7821
+    },
+    {
+     "id": "https://openalex.org/keywords/extracellular-electron-transfer",
+     "display_name": "extracellular electron transfer",
+     "score": 0.783
+    },
+    {
+     "id": "https://openalex.org/keywords/microbial-electrolysis-cells",
+     "display_name": "microbial electrolysis cells",
+     "score": 0.8415
+    },
+    {
+     "id": "https://openalex.org/keywords/bioelectricity",
+     "display_name": "bioelectricity",
+     "score": 0.2437
+    },
+    {
+     "id": "https://openalex.org/keywords/geobacter",
+     "display_name": "Geobacter",
+     "score": 0.5404
+    },
+    {
+     "id": "https://openalex.org/keywords/microbial-electrosynthesis",
+     "display_name": "microbial electrosynthesis",
+     "score": 0.8896
+    },
+    {
+     "id": "https://openalex.org/keywords/shewanella-oneidensis-mr-1",
+     "display_name": "Shewanella oneidensis MR-1",
+     "score": 0.5013
+    },
+    {
+     "id": "https://openalex.org/keywords/geobacter-sulfurreducens",
+     "display_name": "Geobacter sulfurreducens",
+     "score": 0.6409
+    },
+    {
+     "id": "https://openalex.org/keywords/anode-biofilm",
+     "display_name": "anode biofilm",
+     "score": 0.9836
+    },
+    {
+     "id": "https://openalex.org/keywords/bioelectrocatalysis",
+     "display_name": "bioelectrocatalysis",
+     "score": 0.2532
+    },
+    {
+     "id": "https://openalex.org/keywords/biocathode",
+     "display_name": "biocathode",
+     "score": 0.7114
+    },
+    {
+     "id": "https://openalex.org/keywords/microbial-electrochemical-systems",
+     "display_name": "microbial electrochemical systems",
+     "score": 0.8567
+    },
+    {
+     "id": "https://openalex.org/keywords/electroactive-bacteria",
+     "display_name": "electroactive bacteria",
+     "score": 0.8116
+    },
+    {
+     "id": "https://openalex.org/keywords/air-cathode",
+     "display_name": "air cathode",
+     "score": 0.2439
+    },
+    {
+     "id": "https://openalex.org/keywords/bioanode",
+     "display_name": "bioanode",
+     "score": 0.617
+    },
+    {
+     "id": "https://openalex.org/keywords/shewanella-oneidensis",
+     "display_name": "Shewanella oneidensis",
+     "score": 0.3696
+    },
+    {
+     "id": "https://openalex.org/keywords/sediment-microbial-fuel-cells",
+     "display_name": "sediment microbial fuel cells",
+     "score": 0.9793
+    },
+    {
+     "id": "https://openalex.org/keywords/exoelectrogenic-bacteria",
+     "display_name": "exoelectrogenic bacteria",
+     "score": 0.9478
+    },
+    {
+     "id": "https://openalex.org/keywords/electroactive-biofilms",
+     "display_name": "electroactive biofilms",
+     "score": 0.9091
+    },
+    {
+     "id": "https://openalex.org/keywords/bioelectrochemistry",
+     "display_name": "bioelectrochemistry",
+     "score": 0.3037
+    },
+    {
+     "id": "https://openalex.org/keywords/electrogenic-bacteria",
+     "display_name": "electrogenic bacteria",
+     "score": 0.921
+    },
+    {
+     "id": "https://openalex.org/keywords/electron-shuttles",
+     "display_name": "electron shuttles",
+     "score": 0.3631
+    },
+    {
+     "id": "https://openalex.org/keywords/exoelectrogens",
+     "display_name": "exoelectrogens",
+     "score": 0.9524
+    }
+   ],
+   "legacy_keywords": "Microbial Fuel Cells; Extracellular Electron Transfer; Electrogenic Bacteria; Electricity Generation; Bioelectrochemical Systems; Wastewater Treatment; Electron Transfer Mechanisms; Shewanella and Geobacter; Nanowires; Hydrogen Production",
+   "ids": {
+    "openalex": "https://openalex.org/T11231",
+    "wikipedia": "https://en.wikipedia.org/wiki/Microbial_fuel_cell_technology"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/2305",
+    "display_name": "Environmental Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/23",
+    "display_name": "Environmental Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T10435",
+     "display_name": "Environmental Impact and Sustainability"
+    },
+    {
+     "id": "https://openalex.org/T10766",
+     "display_name": "Urban Heat Island Mitigation"
+    },
+    {
+     "id": "https://openalex.org/T10894",
+     "display_name": "Groundwater flow and contamination studies"
+    },
+    {
+     "id": "https://openalex.org/T11119",
+     "display_name": "Urban Stormwater Management Solutions"
+    },
+    {
+     "id": "https://openalex.org/T11302",
+     "display_name": "CO2 Sequestration and Geologic Interactions"
+    },
+    {
+     "id": "https://openalex.org/T11312",
+     "display_name": "Soil Moisture and Remote Sensing"
+    },
+    {
+     "id": "https://openalex.org/T11371",
+     "display_name": "Wind and Air Flow Studies"
+    },
+    {
+     "id": "https://openalex.org/T11490",
+     "display_name": "Hydrological Forecasting Using AI"
+    },
+    {
+     "id": "https://openalex.org/T12078",
+     "display_name": "Environmental remediation with nanomaterials"
+    },
+    {
+     "id": "https://openalex.org/T12120",
+     "display_name": "Air Quality Monitoring and Forecasting"
+    },
+    {
+     "id": "https://openalex.org/T12126",
+     "display_name": "Maritime Transport Emissions and Efficiency"
+    },
+    {
+     "id": "https://openalex.org/T12247",
+     "display_name": "Microbial Applications in Construction Materials"
+    },
+    {
+     "id": "https://openalex.org/T12425",
+     "display_name": "Industrial Gas Emission Control"
+    },
+    {
+     "id": "https://openalex.org/T12543",
+     "display_name": "Groundwater and Watershed Analysis"
+    },
+    {
+     "id": "https://openalex.org/T12643",
+     "display_name": "Sustainability and Ecological Systems Analysis"
+    },
+    {
+     "id": "https://openalex.org/T13021",
+     "display_name": "Geology and Environmental Impact Studies"
+    },
+    {
+     "id": "https://openalex.org/T13046",
+     "display_name": "Electrokinetic Soil Remediation Techniques"
+    },
+    {
+     "id": "https://openalex.org/T13148",
+     "display_name": "Environmental and Air Quality Management"
+    },
+    {
+     "id": "https://openalex.org/T13517",
+     "display_name": "Environmental and Industrial Safety"
+    }
+   ],
+   "relevance_score": 1111.3638,
+   "works_count": 41819,
+   "cited_by_count": 1256835,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11231",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:09"
+  },
+  {
+   "id": "https://openalex.org/T11784",
+   "display_name": "CO2 Reduction Techniques and Catalysts",
+   "description": "This cluster of papers focuses on the electrochemical reduction of carbon dioxide to produce renewable fuels and chemicals. It covers topics such as electrocatalysis, catalysts for CO2 reduction, molecular and metallic surfaces, and selective reduction processes.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/electrochemical-co2-reduction",
+     "display_name": "electrochemical CO2 reduction",
+     "score": 0.8827
+    },
+    {
+     "id": "https://openalex.org/keywords/faradaic-efficiency",
+     "display_name": "Faradaic efficiency",
+     "score": 0.4123
+    },
+    {
+     "id": "https://openalex.org/keywords/co2-reduction",
+     "display_name": "CO2 reduction",
+     "score": 0.231
+    },
+    {
+     "id": "https://openalex.org/keywords/formate-production",
+     "display_name": "formate production",
+     "score": 0.4386
+    },
+    {
+     "id": "https://openalex.org/keywords/hydrogen-evolution-suppression",
+     "display_name": "hydrogen evolution suppression",
+     "score": 0.2738
+    },
+    {
+     "id": "https://openalex.org/keywords/co-selectivity",
+     "display_name": "CO selectivity",
+     "score": 0.3609
+    },
+    {
+     "id": "https://openalex.org/keywords/c-c-coupling",
+     "display_name": "C\u2013C coupling",
+     "score": 0.246
+    },
+    {
+     "id": "https://openalex.org/keywords/co2-to-co-conversion",
+     "display_name": "CO2 to CO conversion",
+     "score": 0.5075
+    },
+    {
+     "id": "https://openalex.org/keywords/gas-diffusion-electrode",
+     "display_name": "gas diffusion electrode",
+     "score": 0.3181
+    },
+    {
+     "id": "https://openalex.org/keywords/co2-electrolysis",
+     "display_name": "CO2 electrolysis",
+     "score": 0.4757
+    },
+    {
+     "id": "https://openalex.org/keywords/multi-carbon-products",
+     "display_name": "multi-carbon products",
+     "score": 0.923
+    },
+    {
+     "id": "https://openalex.org/keywords/c2-products",
+     "display_name": "C2+ products",
+     "score": 0.8242
+    },
+    {
+     "id": "https://openalex.org/keywords/copper-electrocatalysts",
+     "display_name": "copper electrocatalysts",
+     "score": 0.7608
+    },
+    {
+     "id": "https://openalex.org/keywords/formate-selectivity",
+     "display_name": "formate selectivity",
+     "score": 0.8044
+    },
+    {
+     "id": "https://openalex.org/keywords/cooh-intermediate",
+     "display_name": "COOH intermediate",
+     "score": 0.5076
+    },
+    {
+     "id": "https://openalex.org/keywords/c2-selectivity",
+     "display_name": "C2 selectivity",
+     "score": 0.3718
+    },
+    {
+     "id": "https://openalex.org/keywords/co-faradaic-efficiency",
+     "display_name": "CO Faradaic efficiency",
+     "score": 0.9349
+    },
+    {
+     "id": "https://openalex.org/keywords/electrochemical-co-reduction",
+     "display_name": "CO electroreduction",
+     "score": 0.8422
+    },
+    {
+     "id": "https://openalex.org/keywords/photoelectrochemical-co2-reduction",
+     "display_name": "photoelectrochemical CO2 reduction",
+     "score": 0.467
+    },
+    {
+     "id": "https://openalex.org/keywords/co2-reduction-reaction",
+     "display_name": "CO2 reduction reaction",
+     "score": 0.5476
+    },
+    {
+     "id": "https://openalex.org/keywords/molecular-catalysts",
+     "display_name": "molecular catalysts",
+     "score": 0.2005
+    },
+    {
+     "id": "https://openalex.org/keywords/electrochemical-co2-conversion",
+     "display_name": "electrochemical CO2 conversion",
+     "score": 0.5965
+    },
+    {
+     "id": "https://openalex.org/keywords/co-intermediate",
+     "display_name": "CO intermediate",
+     "score": 0.505
+    },
+    {
+     "id": "https://openalex.org/keywords/urea-electrosynthesis",
+     "display_name": "urea electrosynthesis",
+     "score": 0.725
+    },
+    {
+     "id": "https://openalex.org/keywords/co-dimerization",
+     "display_name": "CO dimerization",
+     "score": 0.8015
+    }
+   ],
+   "legacy_keywords": "Electrocatalysis; Carbon Dioxide; Catalysts; Renewable Fuels; Electrochemical Conversion; CO2 Reduction; Metallic Surfaces; Molecular Catalysis; Selective Reduction; Heterogeneous Electrocatalysts",
+   "ids": {
+    "openalex": "https://openalex.org/T11784",
+    "wikipedia": "https://en.wikipedia.org/wiki/Carbon_dioxide_electroreduction"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T10024",
+     "display_name": "TiO2 Photocatalysis and Solar Cells"
+    },
+    {
+     "id": "https://openalex.org/T10030",
+     "display_name": "Electrocatalysts for Energy Conversion"
+    },
+    {
+     "id": "https://openalex.org/T10078",
+     "display_name": "Advanced Photocatalysis Techniques"
+    },
+    {
+     "id": "https://openalex.org/T10284",
+     "display_name": "Anaerobic Digestion and Biogas Production"
+    },
+    {
+     "id": "https://openalex.org/T10468",
+     "display_name": "Photovoltaic System Optimization Techniques"
+    },
+    {
+     "id": "https://openalex.org/T10476",
+     "display_name": "Algal biology and biofuel production"
+    },
+    {
+     "id": "https://openalex.org/T10680",
+     "display_name": "Wind Energy Research and Development"
+    },
+    {
+     "id": "https://openalex.org/T10905",
+     "display_name": "Solar Thermal and Photovoltaic Systems"
+    },
+    {
+     "id": "https://openalex.org/T11225",
+     "display_name": "Geothermal Energy Systems and Applications"
+    },
+    {
+     "id": "https://openalex.org/T11276",
+     "display_name": "Solar Radiation and Photovoltaics"
+    },
+    {
+     "id": "https://openalex.org/T11954",
+     "display_name": "Energy Efficiency and Management"
+    },
+    {
+     "id": "https://openalex.org/T12008",
+     "display_name": "Solar-Powered Water Purification Methods"
+    },
+    {
+     "id": "https://openalex.org/T12118",
+     "display_name": "Forest Biomass Utilization and Management"
+    },
+    {
+     "id": "https://openalex.org/T12271",
+     "display_name": "Renewable energy and sustainable power systems"
+    },
+    {
+     "id": "https://openalex.org/T12617",
+     "display_name": "Energy, Environment, and Transportation Policies"
+    },
+    {
+     "id": "https://openalex.org/T12639",
+     "display_name": "Global Energy and Sustainability Research"
+    },
+    {
+     "id": "https://openalex.org/T12838",
+     "display_name": "Photovoltaic Systems and Sustainability"
+    },
+    {
+     "id": "https://openalex.org/T13045",
+     "display_name": "Industrial Engineering and Technologies"
+    },
+    {
+     "id": "https://openalex.org/T13331",
+     "display_name": "Energy and Environmental Sustainability"
+    },
+    {
+     "id": "https://openalex.org/T13691",
+     "display_name": "Energy, Environment, Agriculture Analysis"
+    },
+    {
+     "id": "https://openalex.org/T13870",
+     "display_name": "Environmental and Ecological Studies"
+    },
+    {
+     "id": "https://openalex.org/T13975",
+     "display_name": "Energy, Economy, and Technology Trends"
+    },
+    {
+     "id": "https://openalex.org/T14224",
+     "display_name": "Oil, Gas, and Environmental Issues"
+    },
+    {
+     "id": "https://openalex.org/T14481",
+     "display_name": "Renewable Energy and Sustainability"
+    }
+   ],
+   "relevance_score": 1036.2192,
+   "works_count": 31993,
+   "cited_by_count": 1268161,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T11784",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:11"
+  },
+  {
+   "id": "https://openalex.org/T13209",
+   "display_name": "Cold Fusion and Nuclear Reactions",
+   "description": "This cluster of papers explores piezonuclear reactions, including neutron emissions from brittle rocks, laboratory experiments on piezonuclear fission reactions, and their potential connection to the Shroud of Turin. It also covers topics such as deep learning-based pill recognition systems, low energy nuclear reactions, and deuterium gas permeation effects on elemental analysis.",
+   "keywords": [
+    {
+     "id": "https://openalex.org/keywords/low-energy-nuclear-reactions",
+     "display_name": "cold fusion",
+     "score": 0.5291
+    },
+    {
+     "id": "https://openalex.org/keywords/excess-heat",
+     "display_name": "excess heat",
+     "score": 0.5786
+    },
+    {
+     "id": "https://openalex.org/keywords/deuterium-deuterium-fusion",
+     "display_name": "deuterium-deuterium fusion",
+     "score": 0.2227
+    },
+    {
+     "id": "https://openalex.org/keywords/palladium-cathode",
+     "display_name": "palladium cathode",
+     "score": 0.7011
+    },
+    {
+     "id": "https://openalex.org/keywords/muon-catalyzed-fusion",
+     "display_name": "muon catalyzed fusion",
+     "score": 0.2573
+    },
+    {
+     "id": "https://openalex.org/keywords/fleischmann-pons-experiment",
+     "display_name": "Fleischmann-Pons experiment",
+     "score": 0.9732
+    },
+    {
+     "id": "https://openalex.org/keywords/palladium-deuteride",
+     "display_name": "palladium deuteride",
+     "score": 0.4242
+    },
+    {
+     "id": "https://openalex.org/keywords/deuterium-loading",
+     "display_name": "deuterium loading",
+     "score": 0.6131
+    },
+    {
+     "id": "https://openalex.org/keywords/heavy-water-electrolysis",
+     "display_name": "heavy water electrolysis",
+     "score": 0.7822
+    },
+    {
+     "id": "https://openalex.org/keywords/helium-4-production",
+     "display_name": "helium-4 production",
+     "score": 0.335
+    },
+    {
+     "id": "https://openalex.org/keywords/deuterium-fusion",
+     "display_name": "deuterium fusion",
+     "score": 0.4818
+    },
+    {
+     "id": "https://openalex.org/keywords/muon-catalysis",
+     "display_name": "muon catalysis",
+     "score": 0.3631
+    },
+    {
+     "id": "https://openalex.org/keywords/palladium-deuterium-system",
+     "display_name": "palladium-deuterium system",
+     "score": 0.726
+    },
+    {
+     "id": "https://openalex.org/keywords/excess-power",
+     "display_name": "excess power",
+     "score": 0.4104
+    },
+    {
+     "id": "https://openalex.org/keywords/titanium-deuteride",
+     "display_name": "titanium deuteride",
+     "score": 0.3676
+    },
+    {
+     "id": "https://openalex.org/keywords/low-temperature-nuclear-reactions",
+     "display_name": "low-temperature nuclear reactions",
+     "score": 0.6581
+    },
+    {
+     "id": "https://openalex.org/keywords/neutron-bursts",
+     "display_name": "neutron bursts",
+     "score": 0.2139
+    },
+    {
+     "id": "https://openalex.org/keywords/low-temperature-fusion",
+     "display_name": "low-temperature fusion",
+     "score": 0.4301
+    },
+    {
+     "id": "https://openalex.org/keywords/bubble-fusion",
+     "display_name": "bubble fusion",
+     "score": 0.3643
+    },
+    {
+     "id": "https://openalex.org/keywords/nuclear-reactions-in-solids",
+     "display_name": "nuclear reactions in solids",
+     "score": 0.3532
+    },
+    {
+     "id": "https://openalex.org/keywords/hot-fusion",
+     "display_name": "hot fusion",
+     "score": 0.267
+    },
+    {
+     "id": "https://openalex.org/keywords/low-energy-fusion",
+     "display_name": "low-energy fusion",
+     "score": 0.3056
+    },
+    {
+     "id": "https://openalex.org/keywords/palladium-wires",
+     "display_name": "palladium wires",
+     "score": 0.2919
+    }
+   ],
+   "legacy_keywords": "Piezonuclear Reactions; Neutron Emissions; Shroud of Turin; Deep Learning; Nuclear Fusion; Correlated States; Pill Recognition; Low Energy Nuclear Reactions; Deuterium Permeation; Electromagnetic Emissions",
+   "ids": {
+    "openalex": "https://openalex.org/T13209",
+    "wikipedia": "https://en.wikipedia.org/wiki/Piezonuclear_reaction"
+   },
+   "subfield": {
+    "id": "https://openalex.org/subfields/3106",
+    "display_name": "Nuclear and High Energy Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   },
+   "siblings": [
+    {
+     "id": "https://openalex.org/T10025",
+     "display_name": "Black Holes and Theoretical Physics"
+    },
+    {
+     "id": "https://openalex.org/T10048",
+     "display_name": "Particle physics theoretical and experimental studies"
+    },
+    {
+     "id": "https://openalex.org/T10093",
+     "display_name": "Nuclear physics research studies"
+    },
+    {
+     "id": "https://openalex.org/T10224",
+     "display_name": "Quantum Chromodynamics and Particle Interactions"
+    },
+    {
+     "id": "https://openalex.org/T10346",
+     "display_name": "Magnetic confinement fusion research"
+    },
+    {
+     "id": "https://openalex.org/T10384",
+     "display_name": "Laser-Plasma Interactions and Diagnostics"
+    },
+    {
+     "id": "https://openalex.org/T10527",
+     "display_name": "High-Energy Particle Collisions Research"
+    },
+    {
+     "id": "https://openalex.org/T10818",
+     "display_name": "Astrophysics and Cosmic Phenomena"
+    },
+    {
+     "id": "https://openalex.org/T10921",
+     "display_name": "Neutrino Physics Research"
+    },
+    {
+     "id": "https://openalex.org/T11044",
+     "display_name": "Particle Detector Development and Performance"
+    },
+    {
+     "id": "https://openalex.org/T11090",
+     "display_name": "Dark Matter and Cosmic Phenomena"
+    },
+    {
+     "id": "https://openalex.org/T11367",
+     "display_name": "Particle accelerators and beam dynamics"
+    },
+    {
+     "id": "https://openalex.org/T11415",
+     "display_name": "Noncommutative and Quantum Gravity Theories"
+    },
+    {
+     "id": "https://openalex.org/T13458",
+     "display_name": "Astronomical and nuclear sciences"
+    }
+   ],
+   "relevance_score": 171.1525,
+   "works_count": 7102,
+   "cited_by_count": 32336,
+   "works_api_url": "https://api.openalex.org/works?filter=topics.id:T13209",
+   "updated_date": "2026-12-03T01:01:31",
+   "created_date": "2024-01-23T15:27:17"
+  }
+ ],
+ "group_by": []
+}

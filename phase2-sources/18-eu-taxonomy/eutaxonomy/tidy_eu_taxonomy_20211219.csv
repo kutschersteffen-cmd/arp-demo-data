@@ -1,0 +1,1525 @@
+topic,nace,nace_2_digits,nace_siot,weight,activity_number,sector,activity
+Climate mitigation,A2,A2,A02,1,1.1,Forestry,Afforestation
+Climate mitigation,A2,A2,A02,1,1.2,Forestry,"Rehabilitation and restoration of forests, including reforestation and natural forest regeneration after an extreme event"
+Climate mitigation,A2,A2,A02,1,1.3,Forestry,Forest management
+Climate mitigation,A2,A2,A02,1,1.4,Forestry,Conservation forestry
+Climate mitigation,C25,C25,C25,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Climate mitigation,C27,C27,C27,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Climate mitigation,C28,C28,C28,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Climate mitigation,C25,C25,C25,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Climate mitigation,C27,C27,C27,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Climate mitigation,C28,C28,C28,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Climate mitigation,C29.1,C29,C29,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate mitigation,C30.1,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate mitigation,C30.2,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate mitigation,C30.9,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate mitigation,C33.15,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate mitigation,C33.17,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate mitigation,C27.2,C27,C27,0.5,3.4,Manufacturing,Manufacture of batteries
+Climate mitigation,E38.32,E38,E38,1,3.4,Manufacturing,Manufacture of batteries
+Climate mitigation,C16.23,C16,C16,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C23.11,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C23.20,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C23.31,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C23.32,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C23.43,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C23.61,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C25.11,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C25.12,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C25.21,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C25.29,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C25.93,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C27.31,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C27.32,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C27.33,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C27.40,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C27.51,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C28.11,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C28.12,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C28.13,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C28.14,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate mitigation,C22,C22,C22,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate mitigation,C25,C25,C25,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate mitigation,C26,C26,C26,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate mitigation,C27,C27,C27,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate mitigation,C28,C28,C28,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate mitigation,C23.51,C23,C23,0.5,3.7,Manufacturing,Manufacture of cement
+Climate mitigation,C24.42,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Climate mitigation,C24.53,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Climate mitigation,C24.10,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.20,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.31,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.32,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.33,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.34,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.51,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C24.52,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate mitigation,C20.11,C20,C20,0.5,3.10,Manufacturing,Manufacture of hydrogen
+Climate mitigation,C20.13,C20,C20,0.5,3.11,Manufacturing,Manufacture of carbon black
+Climate mitigation,C20.13,C20,C20,0.5,3.12,Manufacturing,Manufacture of soda ash
+Climate mitigation,C20.13,C20,C20,0.5,3.13,Manufacturing,Manufacture of chlorine
+Climate mitigation,C20.14,C20,C20,0.5,3.14,Manufacturing,Manufacture of organic basic chemicals
+Climate mitigation,C20.15,C20,C20,0.5,3.15,Manufacturing,Manufacture of anhydrous ammonia
+Climate mitigation,C20.15,C20,C20,0.5,3.16,Manufacturing,Manufacture of nitric acid
+Climate mitigation,C20.16,C20,C20,0.5,3.17,Manufacturing,Manufacture of plastics in primary form
+Climate mitigation,D35.11,D35,D,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Climate mitigation,F42.22,F42,F,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Climate mitigation,D35.11,D35,D,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Climate mitigation,F42.22,F42,F,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Climate mitigation,D35.11,D35,D,0,4.3,Energy,Electricity generation from wind power
+Climate mitigation,F42.22,F42,F,0,4.3,Energy,Electricity generation from wind power
+Climate mitigation,D35.11,D35,D,0,4.4,Energy,Electricity generation from ocean energy technologies
+Climate mitigation,F42.22,F42,F,0,4.4,Energy,Electricity generation from ocean energy technologies
+Climate mitigation,D35.11,D35,D,0,4.5,Energy,Electricity generation from hydropower
+Climate mitigation,F42.22,F42,F,0,4.5,Energy,Electricity generation from hydropower
+Climate mitigation,D35.11,D35,D,0,4.6,Energy,Electricity generation from geothermal energy
+Climate mitigation,F42.22,F42,F,0,4.6,Energy,Electricity generation from geothermal energy
+Climate mitigation,D35.11,D35,D,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Climate mitigation,F42.22,F42,F,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Climate mitigation,D35.11,D35,D,0,4.8,Energy,Electricity generation from bioenergy
+Climate mitigation,D35.12,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Climate mitigation,D35.13,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Climate mitigation,D35.21,D35,D,0,4.13,Energy,Manufacture of biogas and biofuels for use in transport and of bioliquids
+Climate mitigation,D35.22,D35,D35,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Climate mitigation,F42.21,F42,F42,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Climate mitigation,H49.50,H49,H49,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Climate mitigation,D35.30,D35,D,0,4.15,Energy,District heating/cooling distribution
+Climate mitigation,D35.30,D35,D,0,4.16,Energy,Installation and operation of electric heat pumps
+Climate mitigation,F43.22,F43,F,0,4.16,Energy,Installation and operation of electric heat pumps
+Climate mitigation,D35.11,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Climate mitigation,D35.30,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Climate mitigation,D35.11,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Climate mitigation,D35.30,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Climate mitigation,D35.11,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Climate mitigation,D35.30,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Climate mitigation,D35.11,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Climate mitigation,D35.30,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Climate mitigation,D35.30,D35,D,0,4.21,Energy,Production of heat/cool from solar thermal heating
+Climate mitigation,D35.30,D35,D,0,4.22,Energy,Production of heat/cool from geothermal energy
+Climate mitigation,D35.30,D35,D,0,4.23,Energy,Production of heat/cool from renewable non-fossil gaseous and liquid fuels
+Climate mitigation,D35.30,D35,D,0,4.24,Energy,Production of heat/cool from bioenergy
+Climate mitigation,D35.30,D35,D,0,4.25,Energy,Production of heat/cool using waste heat
+Climate mitigation,E36.00,E36,E36,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Climate mitigation,F42.99,F42,F42,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Climate mitigation,E36.00,E36,E36,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Climate mitigation,F42.99,F42,F42,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Climate mitigation,E37.00,E37,E37-39,1,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Climate mitigation,F42.99,F42,F,0.5,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Climate mitigation,E37.00,E37,E37-39,1,5.4,"Water supply, sewerage, waste management and remediation",Renewal of waste water collection and treatment
+Climate mitigation,E38.11,E38,E37-39,1,5.5,"Water supply, sewerage, waste management and remediation",Collection and transport of non-hazardous waste in source segregated fractions
+Climate mitigation,E37.00,E37,E37-39,1,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Climate mitigation,F42.99,F42,F,0.5,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Climate mitigation,E38.21,E38,E37-39,1,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Climate mitigation,F42.99,F42,F,0.5,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Climate mitigation,E38.21,E38,E37-39,1,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Climate mitigation,F42.99,F42,F,0.5,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Climate mitigation,E38.32,E38,E37-39,1,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Climate mitigation,F42.99,F42,F,0.5,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Climate mitigation,E38.21,E38,E37-39,1,5.10,"Water supply, sewerage, waste management and remediation",Landfill gas capture and utilisation
+Climate mitigation,F42.21,F42,F42,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Climate mitigation,H49.50,H49,H49,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Climate mitigation,E39.00,E39,E37-39,1,5.12,"Water supply, sewerage, waste management and remediation",Underground permanent geological storage of CO2
+Climate mitigation,H49.10,H49,H49,0.5,6.1,Transport,Passenger interurban rail transport
+Climate mitigation,N77.39,N77,N77,0.5,6.1,Transport,Passenger interurban rail transport
+Climate mitigation,H49.20,H49,H49,0.5,6.2,Transport,Freight rail transport
+Climate mitigation,N77.39,N77,N77,0.5,6.2,Transport,Freight rail transport
+Climate mitigation,H49.31,H49,H49,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate mitigation,H49.3.9,H49.3,H49.3,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate mitigation,N77.39,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate mitigation,N77.11,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate mitigation,N77.11,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Climate mitigation,N77.21,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Climate mitigation,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Climate mitigation,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Climate mitigation,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Climate mitigation,H49.4.1,H49.4,H49.4,0.5,6.6,Transport,Freight transport services by road
+Climate mitigation,H53.10,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Climate mitigation,H53.20,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Climate mitigation,N77.12,N77,N77,0.5,6.6,Transport,Freight transport services by road
+Climate mitigation,H50.30,H50,H50,0.5,6.7,Transport,Inland passenger water transport
+Climate mitigation,H50.4,H50,H50,0.5,6.8,Transport,Inland freight water transport
+Climate mitigation,H50.4,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Climate mitigation,H50.30,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Climate mitigation,C33.15,C33,C33,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Climate mitigation,H50.2,H50,H50,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Climate mitigation,H52.22,H52,H52,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Climate mitigation,N77.34,N77,N77,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Climate mitigation,H50.10,H50,H50,0.5,6.11,Transport,Sea and coastal passenger water transport
+Climate mitigation,N77.21,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Climate mitigation,N77.34,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Climate mitigation,H50.10,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate mitigation,H50.2,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate mitigation,H52.22,H52,H52,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate mitigation,C33.15,C33,C33,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate mitigation,N77.21,N77,N77,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate mitigation,F42.11,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate mitigation,F42.12,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate mitigation,F43.21,F43,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate mitigation,F71.1,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate mitigation,F71.20,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate mitigation,F42.12,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Climate mitigation,F42.13,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Climate mitigation,M71.12,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Climate mitigation,M71.20,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Climate mitigation,F43.21,F43,F43,0.5,6.14,Transport,Infrastructure for rail transport
+Climate mitigation,H52.21,H52,H52,0.5,6.14,Transport,Infrastructure for rail transport
+Climate mitigation,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate mitigation,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate mitigation,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate mitigation,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate mitigation,F42.91,F42,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Climate mitigation,F71.1,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Climate mitigation,F71.20,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Climate mitigation,F41.20,F41,F,0,6.17,Transport,Low carbon airport infrastructure
+Climate mitigation,F42.99,F42,F,0,6.17,Transport,Low carbon airport infrastructure
+Climate mitigation,F41.1,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Climate mitigation,F41.2,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Climate mitigation,F43,F43,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Climate mitigation,F41,F41,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Climate mitigation,F43,F43,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Climate mitigation,F42,F42,F42,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,F43,F43,F43,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,M71,M71,M71,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C16,C16,C16,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C17,C17,C17,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C22,C22,C22,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C23,C23,C23,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C25,C25,C25,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C27,C27,C27,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C28,C28,C28,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,S95.21,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,S95.22,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,C33.12,C33,C33,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate mitigation,F42,F42,F42,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,F43,F43,F43,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,M71,M71,M71,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C16,C16,C16,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C17,C17,C17,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C22,C22,C22,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C23,C23,C23,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C25,C25,C25,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C27,C27,C27,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,C28,C28,C28,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate mitigation,F42,F42,F42,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,F43,F43,F43,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,M71,M71,M71,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C16,C16,C16,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C17,C17,C17,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C22,C22,C22,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C23,C23,C23,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C25,C25,C25,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C27,C27,C27,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,C28,C28,C28,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate mitigation,F42,F42,F42,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,F43,F43,F43,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,M71,M71,M71,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C16,C16,C16,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C17,C17,C17,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C22,C22,C22,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C23,C23,C23,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C25,C25,C25,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C27,C27,C27,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,C28,C28,C28,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate mitigation,L68A,L68A,L68A,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Climate mitigation,L68B,L68B,L68B,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Climate mitigation,J63.11,J63,J62_63,1,8.1,Information and communication,"Data processing, hosting and related activities"
+Climate mitigation,J61,J61,J61,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Climate mitigation,J62,J62,J62,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Climate mitigation,J63.11,J63,J63,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Climate mitigation,M71.1.2,M71.1,M71.1,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Climate mitigation,M72.1,M72,M72,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Climate mitigation,M71.1.2,M71.1,M71.1,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Climate mitigation,M72.1,M72,M72,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Climate mitigation,M71,M71,M71,1,9.3,"Professional, scientific and technical activities",Professional services related to energy performance of buildings
+Climate mitigation,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Climate mitigation,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Climate mitigation,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Climate mitigation,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate mitigation,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate mitigation,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate mitigation,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate mitigation,F42.91,F42,F,0,6.16,Transport,Infrastructure for water transport
+Climate mitigation,F71.1,F71,F,0,6.16,Transport,Infrastructure for water transport
+Climate mitigation,F71.20,F71,F,0,6.16,Transport,Infrastructure for water transport
+Climate mitigation,F41.20,F41,F,0,6.17,Transport,Airport infrastructure
+Climate mitigation,F42.99,F42,F,0,6.17,Transport,Airport infrastructure
+Climate mitigation,J62,J62,J62_63,1,8.2,Information and communication,"Computer programming, consultancy and related activities"
+Climate mitigation,J60,J60,J59_60,1,8.3,Information and communication,Programming and broadcasting activities
+Climate mitigation,M71.12,M71,M71,0.5,9.1,"Professional, scientific and technical activities",Engineering activities and related technical consultancy dedicated to adaptation to climate change
+Climate mitigation,K65.12,K65,K65,0.5,10.1,Financial and insurance activities,Non-life insurance: underwriting of climate-related perils
+Climate mitigation,K65.20,K65,K65,0.5,10.2,Financial and insurance activities,Reinsurance
+Climate mitigation,P85,P85,P,0,11.1,Education,Education
+Climate mitigation,Q87,Q87,Q87_88,0,12.1,Human health and social work activities,Residential care activities
+Climate mitigation,R90,R90,R90-92,1,13.1,"Arts, entertainment and recreation","Creative, arts and entertainment activities"
+Climate mitigation,R91,R91,R90-92,1,13.2,"Arts, entertainment and recreation","Libraries, archives, museums and cultural activities"
+Climate mitigation,J59,J59,J59_60,1,13.3,"Arts, entertainment and recreation","Motion picture, video and television programme production, sound recording and music publishing activities"
+Climate adaptation,A2,A2,A02,1,1.1,Forestry,Afforestation
+Climate adaptation,A2,A2,A02,1,1.2,Forestry,"Rehabilitation and restoration of forests, including reforestation and natural forest regeneration after an extreme event"
+Climate adaptation,A2,A2,A02,1,1.3,Forestry,Forest management
+Climate adaptation,A2,A2,A02,1,1.4,Forestry,Conservation forestry
+Climate adaptation,C25,C25,C25,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Climate adaptation,C27,C27,C27,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Climate adaptation,C28,C28,C28,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Climate adaptation,C25,C25,C25,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Climate adaptation,C27,C27,C27,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Climate adaptation,C28,C28,C28,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Climate adaptation,C29.1,C29,C29,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate adaptation,C30.1,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate adaptation,C30.2,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate adaptation,C30.9,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate adaptation,C33.15,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate adaptation,C33.17,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Climate adaptation,C27.2,C27,C27,0.5,3.4,Manufacturing,Manufacture of batteries
+Climate adaptation,E38.32,E38,E38,1,3.4,Manufacturing,Manufacture of batteries
+Climate adaptation,C16.23,C16,C16,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C23.11,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C23.20,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C23.31,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C23.32,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C23.43,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C23.61,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C25.11,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C25.12,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C25.21,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C25.29,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C25.93,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C27.31,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C27.32,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C27.33,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C27.40,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C27.51,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C28.11,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C28.12,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C28.13,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C28.14,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Climate adaptation,C22,C22,C22,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate adaptation,C25,C25,C25,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate adaptation,C26,C26,C26,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate adaptation,C27,C27,C27,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate adaptation,C28,C28,C28,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Climate adaptation,C23.51,C23,C23,0.5,3.7,Manufacturing,Manufacture of cement
+Climate adaptation,C24.42,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Climate adaptation,C24.53,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Climate adaptation,C24.10,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.20,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.31,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.32,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.33,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.34,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.51,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C24.52,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Climate adaptation,C20.11,C20,C20,0.5,3.10,Manufacturing,Manufacture of hydrogen
+Climate adaptation,C20.13,C20,C20,0.5,3.11,Manufacturing,Manufacture of carbon black
+Climate adaptation,C20.13,C20,C20,0.5,3.12,Manufacturing,Manufacture of soda ash
+Climate adaptation,C20.13,C20,C20,0.5,3.13,Manufacturing,Manufacture of chlorine
+Climate adaptation,C20.14,C20,C20,0.5,3.14,Manufacturing,Manufacture of organic basic chemicals
+Climate adaptation,C20.15,C20,C20,0.5,3.15,Manufacturing,Manufacture of anhydrous ammonia
+Climate adaptation,C20.15,C20,C20,0.5,3.16,Manufacturing,Manufacture of nitric acid
+Climate adaptation,C20.16,C20,C20,0.5,3.17,Manufacturing,Manufacture of plastics in primary form
+Climate adaptation,D35.11,D35,D,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Climate adaptation,F42.22,F42,F,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Climate adaptation,D35.11,D35,D,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Climate adaptation,F42.22,F42,F,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Climate adaptation,D35.11,D35,D,0,4.3,Energy,Electricity generation from wind power
+Climate adaptation,F42.22,F42,F,0,4.3,Energy,Electricity generation from wind power
+Climate adaptation,D35.11,D35,D,0,4.4,Energy,Electricity generation from ocean energy technologies
+Climate adaptation,F42.22,F42,F,0,4.4,Energy,Electricity generation from ocean energy technologies
+Climate adaptation,D35.11,D35,D,0,4.5,Energy,Electricity generation from hydropower
+Climate adaptation,F42.22,F42,F,0,4.5,Energy,Electricity generation from hydropower
+Climate adaptation,D35.11,D35,D,0,4.6,Energy,Electricity generation from geothermal energy
+Climate adaptation,F42.22,F42,F,0,4.6,Energy,Electricity generation from geothermal energy
+Climate adaptation,D35.11,D35,D,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Climate adaptation,F42.22,F42,F,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Climate adaptation,D35.11,D35,D,0,4.8,Energy,Electricity generation from bioenergy
+Climate adaptation,D35.12,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Climate adaptation,D35.13,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Climate adaptation,D35.21,D35,D,0,4.13,Energy,Manufacture of biogas and biofuels for use in transport and of bioliquids
+Climate adaptation,D35.22,D35,D35,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Climate adaptation,F42.21,F42,F42,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Climate adaptation,H49.50,H49,H49,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Climate adaptation,D35.30,D35,D,0,4.15,Energy,District heating/cooling distribution
+Climate adaptation,D35.30,D35,D,0,4.16,Energy,Installation and operation of electric heat pumps
+Climate adaptation,F43.22,F43,F,0,4.16,Energy,Installation and operation of electric heat pumps
+Climate adaptation,D35.11,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Climate adaptation,D35.30,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Climate adaptation,D35.11,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Climate adaptation,D35.30,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Climate adaptation,D35.11,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Climate adaptation,D35.30,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Climate adaptation,D35.11,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Climate adaptation,D35.30,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Climate adaptation,D35.30,D35,D,0,4.21,Energy,Production of heat/cool from solar thermal heating
+Climate adaptation,D35.30,D35,D,0,4.22,Energy,Production of heat/cool from geothermal energy
+Climate adaptation,D35.30,D35,D,0,4.23,Energy,Production of heat/cool from renewable non-fossil gaseous and liquid fuels
+Climate adaptation,D35.30,D35,D,0,4.24,Energy,Production of heat/cool from bioenergy
+Climate adaptation,D35.30,D35,D,0,4.25,Energy,Production of heat/cool using waste heat
+Climate adaptation,E36.00,E36,E36,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Climate adaptation,F42.99,F42,F42,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Climate adaptation,E36.00,E36,E36,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Climate adaptation,F42.99,F42,F42,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Climate adaptation,E37.00,E37,E37-39,1,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Climate adaptation,F42.99,F42,F,0.5,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Climate adaptation,E37.00,E37,E37-39,1,5.4,"Water supply, sewerage, waste management and remediation",Renewal of waste water collection and treatment
+Climate adaptation,E38.11,E38,E37-39,1,5.5,"Water supply, sewerage, waste management and remediation",Collection and transport of non-hazardous waste in source segregated fractions
+Climate adaptation,E37.00,E37,E37-39,1,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Climate adaptation,F42.99,F42,F,0.5,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Climate adaptation,E38.21,E38,E37-39,1,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Climate adaptation,F42.99,F42,F,0.5,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Climate adaptation,E38.21,E38,E37-39,1,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Climate adaptation,F42.99,F42,F,0.5,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Climate adaptation,E38.32,E38,E37-39,1,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Climate adaptation,F42.99,F42,F,0.5,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Climate adaptation,E38.21,E38,E37-39,1,5.10,"Water supply, sewerage, waste management and remediation",Landfill gas capture and utilisation
+Climate adaptation,F42.21,F42,F42,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Climate adaptation,H49.50,H49,H49,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Climate adaptation,E39.00,E39,E37-39,1,5.12,"Water supply, sewerage, waste management and remediation",Underground permanent geological storage of CO2
+Climate adaptation,H49.10,H49,H49,0.5,6.1,Transport,Passenger interurban rail transport
+Climate adaptation,N77.39,N77,N77,0.5,6.1,Transport,Passenger interurban rail transport
+Climate adaptation,H49.20,H49,H49,0.5,6.2,Transport,Freight rail transport
+Climate adaptation,N77.39,N77,N77,0.5,6.2,Transport,Freight rail transport
+Climate adaptation,H49.31,H49,H49,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate adaptation,H49.3.9,H49.3,H49.3,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate adaptation,N77.39,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate adaptation,N77.11,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Climate adaptation,N77.11,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Climate adaptation,N77.21,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Climate adaptation,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Climate adaptation,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Climate adaptation,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Climate adaptation,H49.4.1,H49.4,H49.4,0.5,6.6,Transport,Freight transport services by road
+Climate adaptation,H53.10,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Climate adaptation,H53.20,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Climate adaptation,N77.12,N77,N77,0.5,6.6,Transport,Freight transport services by road
+Climate adaptation,H50.30,H50,H50,0.5,6.7,Transport,Inland passenger water transport
+Climate adaptation,H50.4,H50,H50,0.5,6.8,Transport,Inland freight water transport
+Climate adaptation,H50.4,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Climate adaptation,H50.30,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Climate adaptation,C33.15,C33,C33,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Climate adaptation,H50.2,H50,H50,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Climate adaptation,H52.22,H52,H52,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Climate adaptation,N77.34,N77,N77,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Climate adaptation,H50.10,H50,H50,0.5,6.11,Transport,Sea and coastal passenger water transport
+Climate adaptation,N77.21,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Climate adaptation,N77.34,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Climate adaptation,H50.10,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate adaptation,H50.2,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate adaptation,H52.22,H52,H52,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate adaptation,C33.15,C33,C33,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate adaptation,N77.21,N77,N77,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Climate adaptation,F42.11,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate adaptation,F42.12,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate adaptation,F43.21,F43,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate adaptation,F71.1,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate adaptation,F71.20,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Climate adaptation,F42.12,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Climate adaptation,F42.13,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Climate adaptation,M71.12,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Climate adaptation,M71.20,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Climate adaptation,F43.21,F43,F43,0.5,6.14,Transport,Infrastructure for rail transport
+Climate adaptation,H52.21,H52,H52,0.5,6.14,Transport,Infrastructure for rail transport
+Climate adaptation,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate adaptation,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate adaptation,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate adaptation,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Climate adaptation,F42.91,F42,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Climate adaptation,F71.1,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Climate adaptation,F71.20,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Climate adaptation,F41.20,F41,F,0,6.17,Transport,Low carbon airport infrastructure
+Climate adaptation,F42.99,F42,F,0,6.17,Transport,Low carbon airport infrastructure
+Climate adaptation,F41.1,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Climate adaptation,F41.2,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Climate adaptation,F43,F43,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Climate adaptation,F41,F41,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Climate adaptation,F43,F43,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Climate adaptation,F42,F42,F42,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,F43,F43,F43,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,M71,M71,M71,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C16,C16,C16,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C17,C17,C17,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C22,C22,C22,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C23,C23,C23,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C25,C25,C25,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C27,C27,C27,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C28,C28,C28,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,S95.21,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,S95.22,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,C33.12,C33,C33,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Climate adaptation,F42,F42,F42,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,F43,F43,F43,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,M71,M71,M71,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C16,C16,C16,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C17,C17,C17,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C22,C22,C22,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C23,C23,C23,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C25,C25,C25,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C27,C27,C27,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,C28,C28,C28,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Climate adaptation,F42,F42,F42,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,F43,F43,F43,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,M71,M71,M71,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C16,C16,C16,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C17,C17,C17,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C22,C22,C22,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C23,C23,C23,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C25,C25,C25,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C27,C27,C27,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,C28,C28,C28,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Climate adaptation,F42,F42,F42,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,F43,F43,F43,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,M71,M71,M71,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C16,C16,C16,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C17,C17,C17,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C22,C22,C22,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C23,C23,C23,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C25,C25,C25,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C27,C27,C27,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,C28,C28,C28,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Climate adaptation,L68A,L68A,L68A,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Climate adaptation,L68B,L68B,L68B,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Climate adaptation,J63.11,J63,J62_63,1,8.1,Information and communication,"Data processing, hosting and related activities"
+Climate adaptation,J61,J61,J61,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Climate adaptation,J62,J62,J62,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Climate adaptation,J63.11,J63,J63,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Climate adaptation,M71.1.2,M71.1,M71.1,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Climate adaptation,M72.1,M72,M72,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Climate adaptation,M71.1.2,M71.1,M71.1,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Climate adaptation,M72.1,M72,M72,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Climate adaptation,M71,M71,M71,1,9.3,"Professional, scientific and technical activities",Professional services related to energy performance of buildings
+Climate adaptation,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Climate adaptation,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Climate adaptation,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Climate adaptation,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate adaptation,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate adaptation,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate adaptation,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Climate adaptation,F42.91,F42,F,0,6.16,Transport,Infrastructure for water transport
+Climate adaptation,F71.1,F71,F,0,6.16,Transport,Infrastructure for water transport
+Climate adaptation,F71.20,F71,F,0,6.16,Transport,Infrastructure for water transport
+Climate adaptation,F41.20,F41,F,0,6.17,Transport,Airport infrastructure
+Climate adaptation,F42.99,F42,F,0,6.17,Transport,Airport infrastructure
+Climate adaptation,J62,J62,J62_63,1,8.2,Information and communication,"Computer programming, consultancy and related activities"
+Climate adaptation,J60,J60,J59_60,1,8.3,Information and communication,Programming and broadcasting activities
+Climate adaptation,M71.12,M71,M71,0.5,9.1,"Professional, scientific and technical activities",Engineering activities and related technical consultancy dedicated to adaptation to climate change
+Climate adaptation,K65.12,K65,K65,0.5,10.1,Financial and insurance activities,Non-life insurance: underwriting of climate-related perils
+Climate adaptation,K65.20,K65,K65,0.5,10.2,Financial and insurance activities,Reinsurance
+Climate adaptation,P85,P85,P,0,11.1,Education,Education
+Climate adaptation,Q87,Q87,Q87_88,0,12.1,Human health and social work activities,Residential care activities
+Climate adaptation,R90,R90,R90-92,1,13.1,"Arts, entertainment and recreation","Creative, arts and entertainment activities"
+Climate adaptation,R91,R91,R90-92,1,13.2,"Arts, entertainment and recreation","Libraries, archives, museums and cultural activities"
+Climate adaptation,J59,J59,J59_60,1,13.3,"Arts, entertainment and recreation","Motion picture, video and television programme production, sound recording and music publishing activities"
+Biodiversity,A2,A2,A02,1,1.1,Forestry,Afforestation
+Biodiversity,A2,A2,A02,1,1.2,Forestry,"Rehabilitation and restoration of forests, including reforestation and natural forest regeneration after an extreme event"
+Biodiversity,A2,A2,A02,1,1.3,Forestry,Forest management
+Biodiversity,A2,A2,A02,1,1.4,Forestry,Conservation forestry
+Biodiversity,C25,C25,C25,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Biodiversity,C27,C27,C27,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Biodiversity,C28,C28,C28,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Biodiversity,C25,C25,C25,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Biodiversity,C27,C27,C27,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Biodiversity,C28,C28,C28,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Biodiversity,C29.1,C29,C29,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Biodiversity,C30.1,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Biodiversity,C30.2,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Biodiversity,C30.9,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Biodiversity,C33.15,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Biodiversity,C33.17,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Biodiversity,C27.2,C27,C27,0.5,3.4,Manufacturing,Manufacture of batteries
+Biodiversity,E38.32,E38,E38,1,3.4,Manufacturing,Manufacture of batteries
+Biodiversity,C16.23,C16,C16,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C23.11,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C23.20,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C23.31,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C23.32,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C23.43,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C23.61,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C25.11,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C25.12,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C25.21,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C25.29,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C25.93,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C27.31,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C27.32,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C27.33,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C27.40,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C27.51,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C28.11,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C28.12,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C28.13,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C28.14,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Biodiversity,C22,C22,C22,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Biodiversity,C25,C25,C25,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Biodiversity,C26,C26,C26,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Biodiversity,C27,C27,C27,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Biodiversity,C28,C28,C28,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Biodiversity,C23.51,C23,C23,0.5,3.7,Manufacturing,Manufacture of cement
+Biodiversity,C24.42,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Biodiversity,C24.53,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Biodiversity,C24.10,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.20,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.31,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.32,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.33,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.34,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.51,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C24.52,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Biodiversity,C20.11,C20,C20,0.5,3.10,Manufacturing,Manufacture of hydrogen
+Biodiversity,C20.13,C20,C20,0.5,3.11,Manufacturing,Manufacture of carbon black
+Biodiversity,C20.13,C20,C20,0.5,3.12,Manufacturing,Manufacture of soda ash
+Biodiversity,C20.13,C20,C20,0.5,3.13,Manufacturing,Manufacture of chlorine
+Biodiversity,C20.14,C20,C20,0.5,3.14,Manufacturing,Manufacture of organic basic chemicals
+Biodiversity,C20.15,C20,C20,0.5,3.15,Manufacturing,Manufacture of anhydrous ammonia
+Biodiversity,C20.15,C20,C20,0.5,3.16,Manufacturing,Manufacture of nitric acid
+Biodiversity,C20.16,C20,C20,0.5,3.17,Manufacturing,Manufacture of plastics in primary form
+Biodiversity,D35.11,D35,D,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Biodiversity,F42.22,F42,F,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Biodiversity,D35.11,D35,D,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Biodiversity,F42.22,F42,F,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Biodiversity,D35.11,D35,D,0,4.3,Energy,Electricity generation from wind power
+Biodiversity,F42.22,F42,F,0,4.3,Energy,Electricity generation from wind power
+Biodiversity,D35.11,D35,D,0,4.4,Energy,Electricity generation from ocean energy technologies
+Biodiversity,F42.22,F42,F,0,4.4,Energy,Electricity generation from ocean energy technologies
+Biodiversity,D35.11,D35,D,0,4.5,Energy,Electricity generation from hydropower
+Biodiversity,F42.22,F42,F,0,4.5,Energy,Electricity generation from hydropower
+Biodiversity,D35.11,D35,D,0,4.6,Energy,Electricity generation from geothermal energy
+Biodiversity,F42.22,F42,F,0,4.6,Energy,Electricity generation from geothermal energy
+Biodiversity,D35.11,D35,D,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Biodiversity,F42.22,F42,F,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Biodiversity,D35.11,D35,D,0,4.8,Energy,Electricity generation from bioenergy
+Biodiversity,D35.12,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Biodiversity,D35.13,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Biodiversity,D35.21,D35,D,0,4.13,Energy,Manufacture of biogas and biofuels for use in transport and of bioliquids
+Biodiversity,D35.22,D35,D35,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Biodiversity,F42.21,F42,F42,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Biodiversity,H49.50,H49,H49,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Biodiversity,D35.30,D35,D,0,4.15,Energy,District heating/cooling distribution
+Biodiversity,D35.30,D35,D,0,4.16,Energy,Installation and operation of electric heat pumps
+Biodiversity,F43.22,F43,F,0,4.16,Energy,Installation and operation of electric heat pumps
+Biodiversity,D35.11,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Biodiversity,D35.30,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Biodiversity,D35.11,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Biodiversity,D35.30,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Biodiversity,D35.11,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Biodiversity,D35.30,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Biodiversity,D35.11,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Biodiversity,D35.30,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Biodiversity,D35.30,D35,D,0,4.21,Energy,Production of heat/cool from solar thermal heating
+Biodiversity,D35.30,D35,D,0,4.22,Energy,Production of heat/cool from geothermal energy
+Biodiversity,D35.30,D35,D,0,4.23,Energy,Production of heat/cool from renewable non-fossil gaseous and liquid fuels
+Biodiversity,D35.30,D35,D,0,4.24,Energy,Production of heat/cool from bioenergy
+Biodiversity,D35.30,D35,D,0,4.25,Energy,Production of heat/cool using waste heat
+Biodiversity,E36.00,E36,E36,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Biodiversity,F42.99,F42,F42,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Biodiversity,E36.00,E36,E36,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Biodiversity,F42.99,F42,F42,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Biodiversity,E37.00,E37,E37-39,1,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Biodiversity,F42.99,F42,F,0.5,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Biodiversity,E37.00,E37,E37-39,1,5.4,"Water supply, sewerage, waste management and remediation",Renewal of waste water collection and treatment
+Biodiversity,E38.11,E38,E37-39,1,5.5,"Water supply, sewerage, waste management and remediation",Collection and transport of non-hazardous waste in source segregated fractions
+Biodiversity,E37.00,E37,E37-39,1,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Biodiversity,F42.99,F42,F,0.5,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Biodiversity,E38.21,E38,E37-39,1,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Biodiversity,F42.99,F42,F,0.5,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Biodiversity,E38.21,E38,E37-39,1,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Biodiversity,F42.99,F42,F,0.5,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Biodiversity,E38.32,E38,E37-39,1,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Biodiversity,F42.99,F42,F,0.5,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Biodiversity,E38.21,E38,E37-39,1,5.10,"Water supply, sewerage, waste management and remediation",Landfill gas capture and utilisation
+Biodiversity,F42.21,F42,F42,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Biodiversity,H49.50,H49,H49,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Biodiversity,E39.00,E39,E37-39,1,5.12,"Water supply, sewerage, waste management and remediation",Underground permanent geological storage of CO2
+Biodiversity,H49.10,H49,H49,0.5,6.1,Transport,Passenger interurban rail transport
+Biodiversity,N77.39,N77,N77,0.5,6.1,Transport,Passenger interurban rail transport
+Biodiversity,H49.20,H49,H49,0.5,6.2,Transport,Freight rail transport
+Biodiversity,N77.39,N77,N77,0.5,6.2,Transport,Freight rail transport
+Biodiversity,H49.31,H49,H49,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Biodiversity,H49.3.9,H49.3,H49.3,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Biodiversity,N77.39,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Biodiversity,N77.11,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Biodiversity,N77.11,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Biodiversity,N77.21,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Biodiversity,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Biodiversity,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Biodiversity,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Biodiversity,H49.4.1,H49.4,H49.4,0.5,6.6,Transport,Freight transport services by road
+Biodiversity,H53.10,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Biodiversity,H53.20,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Biodiversity,N77.12,N77,N77,0.5,6.6,Transport,Freight transport services by road
+Biodiversity,H50.30,H50,H50,0.5,6.7,Transport,Inland passenger water transport
+Biodiversity,H50.4,H50,H50,0.5,6.8,Transport,Inland freight water transport
+Biodiversity,H50.4,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Biodiversity,H50.30,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Biodiversity,C33.15,C33,C33,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Biodiversity,H50.2,H50,H50,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Biodiversity,H52.22,H52,H52,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Biodiversity,N77.34,N77,N77,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Biodiversity,H50.10,H50,H50,0.5,6.11,Transport,Sea and coastal passenger water transport
+Biodiversity,N77.21,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Biodiversity,N77.34,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Biodiversity,H50.10,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Biodiversity,H50.2,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Biodiversity,H52.22,H52,H52,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Biodiversity,C33.15,C33,C33,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Biodiversity,N77.21,N77,N77,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Biodiversity,F42.11,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Biodiversity,F42.12,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Biodiversity,F43.21,F43,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Biodiversity,F71.1,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Biodiversity,F71.20,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Biodiversity,F42.12,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Biodiversity,F42.13,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Biodiversity,M71.12,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Biodiversity,M71.20,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Biodiversity,F43.21,F43,F43,0.5,6.14,Transport,Infrastructure for rail transport
+Biodiversity,H52.21,H52,H52,0.5,6.14,Transport,Infrastructure for rail transport
+Biodiversity,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Biodiversity,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Biodiversity,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Biodiversity,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Biodiversity,F42.91,F42,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Biodiversity,F71.1,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Biodiversity,F71.20,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Biodiversity,F41.20,F41,F,0,6.17,Transport,Low carbon airport infrastructure
+Biodiversity,F42.99,F42,F,0,6.17,Transport,Low carbon airport infrastructure
+Biodiversity,F41.1,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Biodiversity,F41.2,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Biodiversity,F43,F43,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Biodiversity,F41,F41,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Biodiversity,F43,F43,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Biodiversity,F42,F42,F42,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,F43,F43,F43,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,M71,M71,M71,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C16,C16,C16,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C17,C17,C17,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C22,C22,C22,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C23,C23,C23,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C25,C25,C25,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C27,C27,C27,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C28,C28,C28,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,S95.21,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,S95.22,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,C33.12,C33,C33,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Biodiversity,F42,F42,F42,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,F43,F43,F43,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,M71,M71,M71,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C16,C16,C16,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C17,C17,C17,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C22,C22,C22,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C23,C23,C23,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C25,C25,C25,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C27,C27,C27,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,C28,C28,C28,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Biodiversity,F42,F42,F42,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,F43,F43,F43,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,M71,M71,M71,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C16,C16,C16,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C17,C17,C17,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C22,C22,C22,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C23,C23,C23,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C25,C25,C25,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C27,C27,C27,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,C28,C28,C28,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Biodiversity,F42,F42,F42,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,F43,F43,F43,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,M71,M71,M71,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C16,C16,C16,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C17,C17,C17,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C22,C22,C22,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C23,C23,C23,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C25,C25,C25,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C27,C27,C27,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,C28,C28,C28,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Biodiversity,L68A,L68A,L68A,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Biodiversity,L68B,L68B,L68B,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Biodiversity,J63.11,J63,J62_63,1,8.1,Information and communication,"Data processing, hosting and related activities"
+Biodiversity,J61,J61,J61,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Biodiversity,J62,J62,J62,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Biodiversity,J63.11,J63,J63,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Biodiversity,M71.1.2,M71.1,M71.1,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Biodiversity,M72.1,M72,M72,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Biodiversity,M71.1.2,M71.1,M71.1,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Biodiversity,M72.1,M72,M72,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Biodiversity,M71,M71,M71,1,9.3,"Professional, scientific and technical activities",Professional services related to energy performance of buildings
+Biodiversity,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Biodiversity,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Biodiversity,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Biodiversity,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Biodiversity,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Biodiversity,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Biodiversity,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Biodiversity,F42.91,F42,F,0,6.16,Transport,Infrastructure for water transport
+Biodiversity,F71.1,F71,F,0,6.16,Transport,Infrastructure for water transport
+Biodiversity,F71.20,F71,F,0,6.16,Transport,Infrastructure for water transport
+Biodiversity,F41.20,F41,F,0,6.17,Transport,Airport infrastructure
+Biodiversity,F42.99,F42,F,0,6.17,Transport,Airport infrastructure
+Biodiversity,J62,J62,J62_63,1,8.2,Information and communication,"Computer programming, consultancy and related activities"
+Biodiversity,J60,J60,J59_60,1,8.3,Information and communication,Programming and broadcasting activities
+Biodiversity,M71.12,M71,M71,0.5,9.1,"Professional, scientific and technical activities",Engineering activities and related technical consultancy dedicated to adaptation to climate change
+Biodiversity,K65.12,K65,K65,0.5,10.1,Financial and insurance activities,Non-life insurance: underwriting of climate-related perils
+Biodiversity,K65.20,K65,K65,0.5,10.2,Financial and insurance activities,Reinsurance
+Biodiversity,P85,P85,P,0,11.1,Education,Education
+Biodiversity,Q87,Q87,Q87_88,0,12.1,Human health and social work activities,Residential care activities
+Biodiversity,R90,R90,R90-92,1,13.1,"Arts, entertainment and recreation","Creative, arts and entertainment activities"
+Biodiversity,R91,R91,R90-92,1,13.2,"Arts, entertainment and recreation","Libraries, archives, museums and cultural activities"
+Biodiversity,J59,J59,J59_60,1,13.3,"Arts, entertainment and recreation","Motion picture, video and television programme production, sound recording and music publishing activities"
+Circular economy,A2,A2,A02,1,1.1,Forestry,Afforestation
+Circular economy,A2,A2,A02,1,1.2,Forestry,"Rehabilitation and restoration of forests, including reforestation and natural forest regeneration after an extreme event"
+Circular economy,A2,A2,A02,1,1.3,Forestry,Forest management
+Circular economy,A2,A2,A02,1,1.4,Forestry,Conservation forestry
+Circular economy,C25,C25,C25,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Circular economy,C27,C27,C27,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Circular economy,C28,C28,C28,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Circular economy,C25,C25,C25,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Circular economy,C27,C27,C27,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Circular economy,C28,C28,C28,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Circular economy,C29.1,C29,C29,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Circular economy,C30.1,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Circular economy,C30.2,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Circular economy,C30.9,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Circular economy,C33.15,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Circular economy,C33.17,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Circular economy,C27.2,C27,C27,0.5,3.4,Manufacturing,Manufacture of batteries
+Circular economy,E38.32,E38,E38,1,3.4,Manufacturing,Manufacture of batteries
+Circular economy,C16.23,C16,C16,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C23.11,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C23.20,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C23.31,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C23.32,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C23.43,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C23.61,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C25.11,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C25.12,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C25.21,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C25.29,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C25.93,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C27.31,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C27.32,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C27.33,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C27.40,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C27.51,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C28.11,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C28.12,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C28.13,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C28.14,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Circular economy,C22,C22,C22,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Circular economy,C25,C25,C25,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Circular economy,C26,C26,C26,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Circular economy,C27,C27,C27,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Circular economy,C28,C28,C28,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Circular economy,C23.51,C23,C23,0.5,3.7,Manufacturing,Manufacture of cement
+Circular economy,C24.42,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Circular economy,C24.53,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Circular economy,C24.10,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.20,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.31,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.32,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.33,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.34,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.51,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C24.52,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Circular economy,C20.11,C20,C20,0.5,3.10,Manufacturing,Manufacture of hydrogen
+Circular economy,C20.13,C20,C20,0.5,3.11,Manufacturing,Manufacture of carbon black
+Circular economy,C20.13,C20,C20,0.5,3.12,Manufacturing,Manufacture of soda ash
+Circular economy,C20.13,C20,C20,0.5,3.13,Manufacturing,Manufacture of chlorine
+Circular economy,C20.14,C20,C20,0.5,3.14,Manufacturing,Manufacture of organic basic chemicals
+Circular economy,C20.15,C20,C20,0.5,3.15,Manufacturing,Manufacture of anhydrous ammonia
+Circular economy,C20.15,C20,C20,0.5,3.16,Manufacturing,Manufacture of nitric acid
+Circular economy,C20.16,C20,C20,0.5,3.17,Manufacturing,Manufacture of plastics in primary form
+Circular economy,D35.11,D35,D,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Circular economy,F42.22,F42,F,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Circular economy,D35.11,D35,D,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Circular economy,F42.22,F42,F,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Circular economy,D35.11,D35,D,0,4.3,Energy,Electricity generation from wind power
+Circular economy,F42.22,F42,F,0,4.3,Energy,Electricity generation from wind power
+Circular economy,D35.11,D35,D,0,4.4,Energy,Electricity generation from ocean energy technologies
+Circular economy,F42.22,F42,F,0,4.4,Energy,Electricity generation from ocean energy technologies
+Circular economy,D35.11,D35,D,0,4.5,Energy,Electricity generation from hydropower
+Circular economy,F42.22,F42,F,0,4.5,Energy,Electricity generation from hydropower
+Circular economy,D35.11,D35,D,0,4.6,Energy,Electricity generation from geothermal energy
+Circular economy,F42.22,F42,F,0,4.6,Energy,Electricity generation from geothermal energy
+Circular economy,D35.11,D35,D,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Circular economy,F42.22,F42,F,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Circular economy,D35.11,D35,D,0,4.8,Energy,Electricity generation from bioenergy
+Circular economy,D35.12,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Circular economy,D35.13,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Circular economy,D35.21,D35,D,0,4.13,Energy,Manufacture of biogas and biofuels for use in transport and of bioliquids
+Circular economy,D35.22,D35,D35,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Circular economy,F42.21,F42,F42,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Circular economy,H49.50,H49,H49,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Circular economy,D35.30,D35,D,0,4.15,Energy,District heating/cooling distribution
+Circular economy,D35.30,D35,D,0,4.16,Energy,Installation and operation of electric heat pumps
+Circular economy,F43.22,F43,F,0,4.16,Energy,Installation and operation of electric heat pumps
+Circular economy,D35.11,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Circular economy,D35.30,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Circular economy,D35.11,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Circular economy,D35.30,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Circular economy,D35.11,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Circular economy,D35.30,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Circular economy,D35.11,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Circular economy,D35.30,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Circular economy,D35.30,D35,D,0,4.21,Energy,Production of heat/cool from solar thermal heating
+Circular economy,D35.30,D35,D,0,4.22,Energy,Production of heat/cool from geothermal energy
+Circular economy,D35.30,D35,D,0,4.23,Energy,Production of heat/cool from renewable non-fossil gaseous and liquid fuels
+Circular economy,D35.30,D35,D,0,4.24,Energy,Production of heat/cool from bioenergy
+Circular economy,D35.30,D35,D,0,4.25,Energy,Production of heat/cool using waste heat
+Circular economy,E36.00,E36,E36,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Circular economy,F42.99,F42,F42,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Circular economy,E36.00,E36,E36,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Circular economy,F42.99,F42,F42,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Circular economy,E37.00,E37,E37-39,1,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Circular economy,F42.99,F42,F,0.5,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Circular economy,E37.00,E37,E37-39,1,5.4,"Water supply, sewerage, waste management and remediation",Renewal of waste water collection and treatment
+Circular economy,E38.11,E38,E37-39,1,5.5,"Water supply, sewerage, waste management and remediation",Collection and transport of non-hazardous waste in source segregated fractions
+Circular economy,E37.00,E37,E37-39,1,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Circular economy,F42.99,F42,F,0.5,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Circular economy,E38.21,E38,E37-39,1,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Circular economy,F42.99,F42,F,0.5,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Circular economy,E38.21,E38,E37-39,1,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Circular economy,F42.99,F42,F,0.5,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Circular economy,E38.32,E38,E37-39,1,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Circular economy,F42.99,F42,F,0.5,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Circular economy,E38.21,E38,E37-39,1,5.10,"Water supply, sewerage, waste management and remediation",Landfill gas capture and utilisation
+Circular economy,F42.21,F42,F42,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Circular economy,H49.50,H49,H49,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Circular economy,E39.00,E39,E37-39,1,5.12,"Water supply, sewerage, waste management and remediation",Underground permanent geological storage of CO2
+Circular economy,H49.10,H49,H49,0.5,6.1,Transport,Passenger interurban rail transport
+Circular economy,N77.39,N77,N77,0.5,6.1,Transport,Passenger interurban rail transport
+Circular economy,H49.20,H49,H49,0.5,6.2,Transport,Freight rail transport
+Circular economy,N77.39,N77,N77,0.5,6.2,Transport,Freight rail transport
+Circular economy,H49.31,H49,H49,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Circular economy,H49.3.9,H49.3,H49.3,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Circular economy,N77.39,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Circular economy,N77.11,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Circular economy,N77.11,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Circular economy,N77.21,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Circular economy,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Circular economy,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Circular economy,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Circular economy,H49.4.1,H49.4,H49.4,0.5,6.6,Transport,Freight transport services by road
+Circular economy,H53.10,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Circular economy,H53.20,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Circular economy,N77.12,N77,N77,0.5,6.6,Transport,Freight transport services by road
+Circular economy,H50.30,H50,H50,0.5,6.7,Transport,Inland passenger water transport
+Circular economy,H50.4,H50,H50,0.5,6.8,Transport,Inland freight water transport
+Circular economy,H50.4,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Circular economy,H50.30,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Circular economy,C33.15,C33,C33,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Circular economy,H50.2,H50,H50,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Circular economy,H52.22,H52,H52,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Circular economy,N77.34,N77,N77,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Circular economy,H50.10,H50,H50,0.5,6.11,Transport,Sea and coastal passenger water transport
+Circular economy,N77.21,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Circular economy,N77.34,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Circular economy,H50.10,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Circular economy,H50.2,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Circular economy,H52.22,H52,H52,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Circular economy,C33.15,C33,C33,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Circular economy,N77.21,N77,N77,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Circular economy,F42.11,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Circular economy,F42.12,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Circular economy,F43.21,F43,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Circular economy,F71.1,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Circular economy,F71.20,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Circular economy,F42.12,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Circular economy,F42.13,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Circular economy,M71.12,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Circular economy,M71.20,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Circular economy,F43.21,F43,F43,0.5,6.14,Transport,Infrastructure for rail transport
+Circular economy,H52.21,H52,H52,0.5,6.14,Transport,Infrastructure for rail transport
+Circular economy,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Circular economy,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Circular economy,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Circular economy,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Circular economy,F42.91,F42,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Circular economy,F71.1,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Circular economy,F71.20,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Circular economy,F41.20,F41,F,0,6.17,Transport,Low carbon airport infrastructure
+Circular economy,F42.99,F42,F,0,6.17,Transport,Low carbon airport infrastructure
+Circular economy,F41.1,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Circular economy,F41.2,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Circular economy,F43,F43,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Circular economy,F41,F41,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Circular economy,F43,F43,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Circular economy,F42,F42,F42,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,F43,F43,F43,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,M71,M71,M71,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C16,C16,C16,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C17,C17,C17,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C22,C22,C22,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C23,C23,C23,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C25,C25,C25,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C27,C27,C27,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C28,C28,C28,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,S95.21,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,S95.22,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,C33.12,C33,C33,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Circular economy,F42,F42,F42,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,F43,F43,F43,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,M71,M71,M71,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C16,C16,C16,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C17,C17,C17,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C22,C22,C22,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C23,C23,C23,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C25,C25,C25,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C27,C27,C27,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,C28,C28,C28,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Circular economy,F42,F42,F42,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,F43,F43,F43,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,M71,M71,M71,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C16,C16,C16,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C17,C17,C17,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C22,C22,C22,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C23,C23,C23,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C25,C25,C25,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C27,C27,C27,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,C28,C28,C28,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Circular economy,F42,F42,F42,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,F43,F43,F43,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,M71,M71,M71,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C16,C16,C16,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C17,C17,C17,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C22,C22,C22,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C23,C23,C23,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C25,C25,C25,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C27,C27,C27,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,C28,C28,C28,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Circular economy,L68A,L68A,L68A,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Circular economy,L68B,L68B,L68B,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Circular economy,J63.11,J63,J62_63,1,8.1,Information and communication,"Data processing, hosting and related activities"
+Circular economy,J61,J61,J61,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Circular economy,J62,J62,J62,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Circular economy,J63.11,J63,J63,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Circular economy,M71.1.2,M71.1,M71.1,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Circular economy,M72.1,M72,M72,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Circular economy,M71.1.2,M71.1,M71.1,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Circular economy,M72.1,M72,M72,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Circular economy,M71,M71,M71,1,9.3,"Professional, scientific and technical activities",Professional services related to energy performance of buildings
+Circular economy,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Circular economy,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Circular economy,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Circular economy,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Circular economy,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Circular economy,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Circular economy,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Circular economy,F42.91,F42,F,0,6.16,Transport,Infrastructure for water transport
+Circular economy,F71.1,F71,F,0,6.16,Transport,Infrastructure for water transport
+Circular economy,F71.20,F71,F,0,6.16,Transport,Infrastructure for water transport
+Circular economy,F41.20,F41,F,0,6.17,Transport,Airport infrastructure
+Circular economy,F42.99,F42,F,0,6.17,Transport,Airport infrastructure
+Circular economy,J62,J62,J62_63,1,8.2,Information and communication,"Computer programming, consultancy and related activities"
+Circular economy,J60,J60,J59_60,1,8.3,Information and communication,Programming and broadcasting activities
+Circular economy,M71.12,M71,M71,0.5,9.1,"Professional, scientific and technical activities",Engineering activities and related technical consultancy dedicated to adaptation to climate change
+Circular economy,K65.12,K65,K65,0.5,10.1,Financial and insurance activities,Non-life insurance: underwriting of climate-related perils
+Circular economy,K65.20,K65,K65,0.5,10.2,Financial and insurance activities,Reinsurance
+Circular economy,P85,P85,P,0,11.1,Education,Education
+Circular economy,Q87,Q87,Q87_88,0,12.1,Human health and social work activities,Residential care activities
+Circular economy,R90,R90,R90-92,1,13.1,"Arts, entertainment and recreation","Creative, arts and entertainment activities"
+Circular economy,R91,R91,R90-92,1,13.2,"Arts, entertainment and recreation","Libraries, archives, museums and cultural activities"
+Circular economy,J59,J59,J59_60,1,13.3,"Arts, entertainment and recreation","Motion picture, video and television programme production, sound recording and music publishing activities"
+Water,A2,A2,A02,1,1.1,Forestry,Afforestation
+Water,A2,A2,A02,1,1.2,Forestry,"Rehabilitation and restoration of forests, including reforestation and natural forest regeneration after an extreme event"
+Water,A2,A2,A02,1,1.3,Forestry,Forest management
+Water,A2,A2,A02,1,1.4,Forestry,Conservation forestry
+Water,C25,C25,C25,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Water,C27,C27,C27,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Water,C28,C28,C28,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Water,C25,C25,C25,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Water,C27,C27,C27,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Water,C28,C28,C28,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Water,C29.1,C29,C29,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Water,C30.1,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Water,C30.2,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Water,C30.9,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Water,C33.15,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Water,C33.17,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Water,C27.2,C27,C27,0.5,3.4,Manufacturing,Manufacture of batteries
+Water,E38.32,E38,E38,1,3.4,Manufacturing,Manufacture of batteries
+Water,C16.23,C16,C16,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C23.11,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C23.20,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C23.31,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C23.32,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C23.43,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C23.61,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C25.11,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C25.12,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C25.21,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C25.29,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C25.93,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C27.31,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C27.32,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C27.33,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C27.40,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C27.51,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C28.11,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C28.12,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C28.13,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C28.14,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Water,C22,C22,C22,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Water,C25,C25,C25,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Water,C26,C26,C26,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Water,C27,C27,C27,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Water,C28,C28,C28,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Water,C23.51,C23,C23,0.5,3.7,Manufacturing,Manufacture of cement
+Water,C24.42,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Water,C24.53,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Water,C24.10,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.20,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.31,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.32,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.33,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.34,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.51,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C24.52,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Water,C20.11,C20,C20,0.5,3.10,Manufacturing,Manufacture of hydrogen
+Water,C20.13,C20,C20,0.5,3.11,Manufacturing,Manufacture of carbon black
+Water,C20.13,C20,C20,0.5,3.12,Manufacturing,Manufacture of soda ash
+Water,C20.13,C20,C20,0.5,3.13,Manufacturing,Manufacture of chlorine
+Water,C20.14,C20,C20,0.5,3.14,Manufacturing,Manufacture of organic basic chemicals
+Water,C20.15,C20,C20,0.5,3.15,Manufacturing,Manufacture of anhydrous ammonia
+Water,C20.15,C20,C20,0.5,3.16,Manufacturing,Manufacture of nitric acid
+Water,C20.16,C20,C20,0.5,3.17,Manufacturing,Manufacture of plastics in primary form
+Water,D35.11,D35,D,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Water,F42.22,F42,F,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Water,D35.11,D35,D,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Water,F42.22,F42,F,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Water,D35.11,D35,D,0,4.3,Energy,Electricity generation from wind power
+Water,F42.22,F42,F,0,4.3,Energy,Electricity generation from wind power
+Water,D35.11,D35,D,0,4.4,Energy,Electricity generation from ocean energy technologies
+Water,F42.22,F42,F,0,4.4,Energy,Electricity generation from ocean energy technologies
+Water,D35.11,D35,D,0,4.5,Energy,Electricity generation from hydropower
+Water,F42.22,F42,F,0,4.5,Energy,Electricity generation from hydropower
+Water,D35.11,D35,D,0,4.6,Energy,Electricity generation from geothermal energy
+Water,F42.22,F42,F,0,4.6,Energy,Electricity generation from geothermal energy
+Water,D35.11,D35,D,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Water,F42.22,F42,F,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Water,D35.11,D35,D,0,4.8,Energy,Electricity generation from bioenergy
+Water,D35.12,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Water,D35.13,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Water,D35.21,D35,D,0,4.13,Energy,Manufacture of biogas and biofuels for use in transport and of bioliquids
+Water,D35.22,D35,D35,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Water,F42.21,F42,F42,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Water,H49.50,H49,H49,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Water,D35.30,D35,D,0,4.15,Energy,District heating/cooling distribution
+Water,D35.30,D35,D,0,4.16,Energy,Installation and operation of electric heat pumps
+Water,F43.22,F43,F,0,4.16,Energy,Installation and operation of electric heat pumps
+Water,D35.11,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Water,D35.30,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Water,D35.11,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Water,D35.30,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Water,D35.11,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Water,D35.30,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Water,D35.11,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Water,D35.30,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Water,D35.30,D35,D,0,4.21,Energy,Production of heat/cool from solar thermal heating
+Water,D35.30,D35,D,0,4.22,Energy,Production of heat/cool from geothermal energy
+Water,D35.30,D35,D,0,4.23,Energy,Production of heat/cool from renewable non-fossil gaseous and liquid fuels
+Water,D35.30,D35,D,0,4.24,Energy,Production of heat/cool from bioenergy
+Water,D35.30,D35,D,0,4.25,Energy,Production of heat/cool using waste heat
+Water,E36.00,E36,E36,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Water,F42.99,F42,F42,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Water,E36.00,E36,E36,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Water,F42.99,F42,F42,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Water,E37.00,E37,E37-39,1,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Water,F42.99,F42,F,0.5,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Water,E37.00,E37,E37-39,1,5.4,"Water supply, sewerage, waste management and remediation",Renewal of waste water collection and treatment
+Water,E38.11,E38,E37-39,1,5.5,"Water supply, sewerage, waste management and remediation",Collection and transport of non-hazardous waste in source segregated fractions
+Water,E37.00,E37,E37-39,1,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Water,F42.99,F42,F,0.5,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Water,E38.21,E38,E37-39,1,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Water,F42.99,F42,F,0.5,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Water,E38.21,E38,E37-39,1,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Water,F42.99,F42,F,0.5,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Water,E38.32,E38,E37-39,1,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Water,F42.99,F42,F,0.5,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Water,E38.21,E38,E37-39,1,5.10,"Water supply, sewerage, waste management and remediation",Landfill gas capture and utilisation
+Water,F42.21,F42,F42,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Water,H49.50,H49,H49,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Water,E39.00,E39,E37-39,1,5.12,"Water supply, sewerage, waste management and remediation",Underground permanent geological storage of CO2
+Water,H49.10,H49,H49,0.5,6.1,Transport,Passenger interurban rail transport
+Water,N77.39,N77,N77,0.5,6.1,Transport,Passenger interurban rail transport
+Water,H49.20,H49,H49,0.5,6.2,Transport,Freight rail transport
+Water,N77.39,N77,N77,0.5,6.2,Transport,Freight rail transport
+Water,H49.31,H49,H49,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Water,H49.3.9,H49.3,H49.3,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Water,N77.39,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Water,N77.11,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Water,N77.11,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Water,N77.21,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Water,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Water,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Water,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Water,H49.4.1,H49.4,H49.4,0.5,6.6,Transport,Freight transport services by road
+Water,H53.10,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Water,H53.20,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Water,N77.12,N77,N77,0.5,6.6,Transport,Freight transport services by road
+Water,H50.30,H50,H50,0.5,6.7,Transport,Inland passenger water transport
+Water,H50.4,H50,H50,0.5,6.8,Transport,Inland freight water transport
+Water,H50.4,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Water,H50.30,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Water,C33.15,C33,C33,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Water,H50.2,H50,H50,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Water,H52.22,H52,H52,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Water,N77.34,N77,N77,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Water,H50.10,H50,H50,0.5,6.11,Transport,Sea and coastal passenger water transport
+Water,N77.21,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Water,N77.34,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Water,H50.10,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Water,H50.2,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Water,H52.22,H52,H52,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Water,C33.15,C33,C33,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Water,N77.21,N77,N77,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Water,F42.11,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Water,F42.12,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Water,F43.21,F43,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Water,F71.1,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Water,F71.20,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Water,F42.12,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Water,F42.13,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Water,M71.12,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Water,M71.20,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Water,F43.21,F43,F43,0.5,6.14,Transport,Infrastructure for rail transport
+Water,H52.21,H52,H52,0.5,6.14,Transport,Infrastructure for rail transport
+Water,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Water,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Water,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Water,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Water,F42.91,F42,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Water,F71.1,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Water,F71.20,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Water,F41.20,F41,F,0,6.17,Transport,Low carbon airport infrastructure
+Water,F42.99,F42,F,0,6.17,Transport,Low carbon airport infrastructure
+Water,F41.1,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Water,F41.2,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Water,F43,F43,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Water,F41,F41,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Water,F43,F43,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Water,F42,F42,F42,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,F43,F43,F43,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,M71,M71,M71,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C16,C16,C16,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C17,C17,C17,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C22,C22,C22,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C23,C23,C23,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C25,C25,C25,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C27,C27,C27,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C28,C28,C28,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,S95.21,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,S95.22,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,C33.12,C33,C33,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Water,F42,F42,F42,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,F43,F43,F43,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,M71,M71,M71,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C16,C16,C16,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C17,C17,C17,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C22,C22,C22,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C23,C23,C23,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C25,C25,C25,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C27,C27,C27,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,C28,C28,C28,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Water,F42,F42,F42,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,F43,F43,F43,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,M71,M71,M71,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C16,C16,C16,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C17,C17,C17,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C22,C22,C22,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C23,C23,C23,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C25,C25,C25,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C27,C27,C27,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,C28,C28,C28,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Water,F42,F42,F42,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,F43,F43,F43,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,M71,M71,M71,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C16,C16,C16,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C17,C17,C17,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C22,C22,C22,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C23,C23,C23,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C25,C25,C25,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C27,C27,C27,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,C28,C28,C28,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Water,L68A,L68A,L68A,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Water,L68B,L68B,L68B,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Water,J63.11,J63,J62_63,1,8.1,Information and communication,"Data processing, hosting and related activities"
+Water,J61,J61,J61,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Water,J62,J62,J62,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Water,J63.11,J63,J63,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Water,M71.1.2,M71.1,M71.1,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Water,M72.1,M72,M72,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Water,M71.1.2,M71.1,M71.1,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Water,M72.1,M72,M72,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Water,M71,M71,M71,1,9.3,"Professional, scientific and technical activities",Professional services related to energy performance of buildings
+Water,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Water,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Water,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Water,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Water,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Water,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Water,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Water,F42.91,F42,F,0,6.16,Transport,Infrastructure for water transport
+Water,F71.1,F71,F,0,6.16,Transport,Infrastructure for water transport
+Water,F71.20,F71,F,0,6.16,Transport,Infrastructure for water transport
+Water,F41.20,F41,F,0,6.17,Transport,Airport infrastructure
+Water,F42.99,F42,F,0,6.17,Transport,Airport infrastructure
+Water,J62,J62,J62_63,1,8.2,Information and communication,"Computer programming, consultancy and related activities"
+Water,J60,J60,J59_60,1,8.3,Information and communication,Programming and broadcasting activities
+Water,M71.12,M71,M71,0.5,9.1,"Professional, scientific and technical activities",Engineering activities and related technical consultancy dedicated to adaptation to climate change
+Water,K65.12,K65,K65,0.5,10.1,Financial and insurance activities,Non-life insurance: underwriting of climate-related perils
+Water,K65.20,K65,K65,0.5,10.2,Financial and insurance activities,Reinsurance
+Water,P85,P85,P,0,11.1,Education,Education
+Water,Q87,Q87,Q87_88,0,12.1,Human health and social work activities,Residential care activities
+Water,R90,R90,R90-92,1,13.1,"Arts, entertainment and recreation","Creative, arts and entertainment activities"
+Water,R91,R91,R90-92,1,13.2,"Arts, entertainment and recreation","Libraries, archives, museums and cultural activities"
+Water,J59,J59,J59_60,1,13.3,"Arts, entertainment and recreation","Motion picture, video and television programme production, sound recording and music publishing activities"
+Pollution prevention,A2,A2,A02,1,1.1,Forestry,Afforestation
+Pollution prevention,A2,A2,A02,1,1.2,Forestry,"Rehabilitation and restoration of forests, including reforestation and natural forest regeneration after an extreme event"
+Pollution prevention,A2,A2,A02,1,1.3,Forestry,Forest management
+Pollution prevention,A2,A2,A02,1,1.4,Forestry,Conservation forestry
+Pollution prevention,C25,C25,C25,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Pollution prevention,C27,C27,C27,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Pollution prevention,C28,C28,C28,1,3.1,Manufacturing,Manufacture of renewable energy technologies
+Pollution prevention,C25,C25,C25,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Pollution prevention,C27,C27,C27,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Pollution prevention,C28,C28,C28,1,3.2,Manufacturing,Manufacture of equipment for the production and use of hydrogen
+Pollution prevention,C29.1,C29,C29,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Pollution prevention,C30.1,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Pollution prevention,C30.2,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Pollution prevention,C30.9,C30,C30,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Pollution prevention,C33.15,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Pollution prevention,C33.17,C33,C33,0.5,3.3,Manufacturing,Manufacture of low carbon technologies for transport
+Pollution prevention,C27.2,C27,C27,0.5,3.4,Manufacturing,Manufacture of batteries
+Pollution prevention,E38.32,E38,E38,1,3.4,Manufacturing,Manufacture of batteries
+Pollution prevention,C16.23,C16,C16,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C23.11,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C23.20,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C23.31,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C23.32,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C23.43,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C23.61,C23,C23,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C25.11,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C25.12,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C25.21,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C25.29,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C25.93,C25,C25,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C27.31,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C27.32,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C27.33,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C27.40,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C27.51,C27,C27,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C28.11,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C28.12,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C28.13,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C28.14,C28,C28,0.5,3.5,Manufacturing,Manufacture of energy efficiency equipment for buildings
+Pollution prevention,C22,C22,C22,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Pollution prevention,C25,C25,C25,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Pollution prevention,C26,C26,C26,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Pollution prevention,C27,C27,C27,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Pollution prevention,C28,C28,C28,1,3.6,Manufacturing,Manufacture of other low carbon technologies
+Pollution prevention,C23.51,C23,C23,0.5,3.7,Manufacturing,Manufacture of cement
+Pollution prevention,C24.42,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Pollution prevention,C24.53,C24,C24,0.5,3.8,Manufacturing,Manufacture of aluminium
+Pollution prevention,C24.10,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.20,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.31,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.32,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.33,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.34,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.51,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C24.52,C24,C24,0.5,3.9,Manufacturing,Manufacture of iron and steel
+Pollution prevention,C20.11,C20,C20,0.5,3.10,Manufacturing,Manufacture of hydrogen
+Pollution prevention,C20.13,C20,C20,0.5,3.11,Manufacturing,Manufacture of carbon black
+Pollution prevention,C20.13,C20,C20,0.5,3.12,Manufacturing,Manufacture of soda ash
+Pollution prevention,C20.13,C20,C20,0.5,3.13,Manufacturing,Manufacture of chlorine
+Pollution prevention,C20.14,C20,C20,0.5,3.14,Manufacturing,Manufacture of organic basic chemicals
+Pollution prevention,C20.15,C20,C20,0.5,3.15,Manufacturing,Manufacture of anhydrous ammonia
+Pollution prevention,C20.15,C20,C20,0.5,3.16,Manufacturing,Manufacture of nitric acid
+Pollution prevention,C20.16,C20,C20,0.5,3.17,Manufacturing,Manufacture of plastics in primary form
+Pollution prevention,D35.11,D35,D,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Pollution prevention,F42.22,F42,F,0,4.1,Energy,Electricity generation using solar photovoltaic technology
+Pollution prevention,D35.11,D35,D,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Pollution prevention,F42.22,F42,F,0,4.2,Energy,Electricity generation using concentrated solar power (CSP) technology
+Pollution prevention,D35.11,D35,D,0,4.3,Energy,Electricity generation from wind power
+Pollution prevention,F42.22,F42,F,0,4.3,Energy,Electricity generation from wind power
+Pollution prevention,D35.11,D35,D,0,4.4,Energy,Electricity generation from ocean energy technologies
+Pollution prevention,F42.22,F42,F,0,4.4,Energy,Electricity generation from ocean energy technologies
+Pollution prevention,D35.11,D35,D,0,4.5,Energy,Electricity generation from hydropower
+Pollution prevention,F42.22,F42,F,0,4.5,Energy,Electricity generation from hydropower
+Pollution prevention,D35.11,D35,D,0,4.6,Energy,Electricity generation from geothermal energy
+Pollution prevention,F42.22,F42,F,0,4.6,Energy,Electricity generation from geothermal energy
+Pollution prevention,D35.11,D35,D,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Pollution prevention,F42.22,F42,F,0,4.7,Energy,Electricity generation from renewable non-fossil gaseous and liquid fuels
+Pollution prevention,D35.11,D35,D,0,4.8,Energy,Electricity generation from bioenergy
+Pollution prevention,D35.12,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Pollution prevention,D35.13,D35,D,0,4.9,Energy,Transmission and distribution of electricity
+Pollution prevention,D35.21,D35,D,0,4.13,Energy,Manufacture of biogas and biofuels for use in transport and of bioliquids
+Pollution prevention,D35.22,D35,D35,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Pollution prevention,F42.21,F42,F42,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Pollution prevention,H49.50,H49,H49,0.5,4.14,Energy,Transmission and distribution networks for renewable and low-carbon gases
+Pollution prevention,D35.30,D35,D,0,4.15,Energy,District heating/cooling distribution
+Pollution prevention,D35.30,D35,D,0,4.16,Energy,Installation and operation of electric heat pumps
+Pollution prevention,F43.22,F43,F,0,4.16,Energy,Installation and operation of electric heat pumps
+Pollution prevention,D35.11,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Pollution prevention,D35.30,D35,D,0,4.17,Energy,Cogeneration of heat/cool and power from solar energy
+Pollution prevention,D35.11,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Pollution prevention,D35.30,D35,D,0,4.18,Energy,Cogeneration of heat/cool and power from geothermal energy
+Pollution prevention,D35.11,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Pollution prevention,D35.30,D35,D,0,4.19,Energy,Cogeneration of heat/cool and power from renewable non-fossil gaseous and liquid fuels
+Pollution prevention,D35.11,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Pollution prevention,D35.30,D35,D,0,4.20,Energy,Cogeneration of heat/cool and power from bioenergy
+Pollution prevention,D35.30,D35,D,0,4.21,Energy,Production of heat/cool from solar thermal heating
+Pollution prevention,D35.30,D35,D,0,4.22,Energy,Production of heat/cool from geothermal energy
+Pollution prevention,D35.30,D35,D,0,4.23,Energy,Production of heat/cool from renewable non-fossil gaseous and liquid fuels
+Pollution prevention,D35.30,D35,D,0,4.24,Energy,Production of heat/cool from bioenergy
+Pollution prevention,D35.30,D35,D,0,4.25,Energy,Production of heat/cool using waste heat
+Pollution prevention,E36.00,E36,E36,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Pollution prevention,F42.99,F42,F42,0.5,5.1,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of water collection, treatment and supply systems"
+Pollution prevention,E36.00,E36,E36,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Pollution prevention,F42.99,F42,F42,0.5,5.2,"Water supply, sewerage, waste management and remediation","Renewal of water collection, treatment and supply systems"
+Pollution prevention,E37.00,E37,E37-39,1,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Pollution prevention,F42.99,F42,F,0.5,5.3,"Water supply, sewerage, waste management and remediation","Construction, extension and operation of waste water collection and treatment"
+Pollution prevention,E37.00,E37,E37-39,1,5.4,"Water supply, sewerage, waste management and remediation",Renewal of waste water collection and treatment
+Pollution prevention,E38.11,E38,E37-39,1,5.5,"Water supply, sewerage, waste management and remediation",Collection and transport of non-hazardous waste in source segregated fractions
+Pollution prevention,E37.00,E37,E37-39,1,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Pollution prevention,F42.99,F42,F,0.5,5.6,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of sewage sludge
+Pollution prevention,E38.21,E38,E37-39,1,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Pollution prevention,F42.99,F42,F,0.5,5.7,"Water supply, sewerage, waste management and remediation",Anaerobic digestion of bio-waste
+Pollution prevention,E38.21,E38,E37-39,1,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Pollution prevention,F42.99,F42,F,0.5,5.8,"Water supply, sewerage, waste management and remediation",Composting of bio-waste
+Pollution prevention,E38.32,E38,E37-39,1,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Pollution prevention,F42.99,F42,F,0.5,5.9,"Water supply, sewerage, waste management and remediation",Material recovery from non-hazardous waste
+Pollution prevention,E38.21,E38,E37-39,1,5.10,"Water supply, sewerage, waste management and remediation",Landfill gas capture and utilisation
+Pollution prevention,F42.21,F42,F42,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Pollution prevention,H49.50,H49,H49,0.5,5.11,"Water supply, sewerage, waste management and remediation",Transport of CO2
+Pollution prevention,E39.00,E39,E37-39,1,5.12,"Water supply, sewerage, waste management and remediation",Underground permanent geological storage of CO2
+Pollution prevention,H49.10,H49,H49,0.5,6.1,Transport,Passenger interurban rail transport
+Pollution prevention,N77.39,N77,N77,0.5,6.1,Transport,Passenger interurban rail transport
+Pollution prevention,H49.20,H49,H49,0.5,6.2,Transport,Freight rail transport
+Pollution prevention,N77.39,N77,N77,0.5,6.2,Transport,Freight rail transport
+Pollution prevention,H49.31,H49,H49,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Pollution prevention,H49.3.9,H49.3,H49.3,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Pollution prevention,N77.39,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Pollution prevention,N77.11,N77,N77,0.5,6.3,Transport,"Urban and suburban transport, road passenger transport"
+Pollution prevention,N77.11,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Pollution prevention,N77.21,N77,N77,0.5,6.4,Transport,"Operation of personal mobility devices, cycle logistics"
+Pollution prevention,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Pollution prevention,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Pollution prevention,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and light commercial vehicles"
+Pollution prevention,H49.4.1,H49.4,H49.4,0.5,6.6,Transport,Freight transport services by road
+Pollution prevention,H53.10,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Pollution prevention,H53.20,H53,H53,0.5,6.6,Transport,Freight transport services by road
+Pollution prevention,N77.12,N77,N77,0.5,6.6,Transport,Freight transport services by road
+Pollution prevention,H50.30,H50,H50,0.5,6.7,Transport,Inland passenger water transport
+Pollution prevention,H50.4,H50,H50,0.5,6.8,Transport,Inland freight water transport
+Pollution prevention,H50.4,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Pollution prevention,H50.30,H50,H50,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Pollution prevention,C33.15,C33,C33,0.5,6.9,Transport,Retrofitting of inland water passenger and freight transport
+Pollution prevention,H50.2,H50,H50,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Pollution prevention,H52.22,H52,H52,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Pollution prevention,N77.34,N77,N77,0.5,6.10,Transport,"Sea and coastal freight water transport, vessels for port operations and auxiliary activities"
+Pollution prevention,H50.10,H50,H50,0.5,6.11,Transport,Sea and coastal passenger water transport
+Pollution prevention,N77.21,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Pollution prevention,N77.34,N77,N77,0.5,6.11,Transport,Sea and coastal passenger water transport
+Pollution prevention,H50.10,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Pollution prevention,H50.2,H50,H50,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Pollution prevention,H52.22,H52,H52,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Pollution prevention,C33.15,C33,C33,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Pollution prevention,N77.21,N77,N77,0.5,6.12,Transport,Retrofitting of sea and coastal freight and passenger water transport
+Pollution prevention,F42.11,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Pollution prevention,F42.12,F42,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Pollution prevention,F43.21,F43,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Pollution prevention,F71.1,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Pollution prevention,F71.20,F71,F,0,6.13,Transport,"Infrastructure for personal mobility, cycle logistics"
+Pollution prevention,F42.12,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Pollution prevention,F42.13,F42,F42,0.5,6.14,Transport,Infrastructure for rail transport
+Pollution prevention,M71.12,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Pollution prevention,M71.20,M71,M71,0.5,6.14,Transport,Infrastructure for rail transport
+Pollution prevention,F43.21,F43,F43,0.5,6.14,Transport,Infrastructure for rail transport
+Pollution prevention,H52.21,H52,H52,0.5,6.14,Transport,Infrastructure for rail transport
+Pollution prevention,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Pollution prevention,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Pollution prevention,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Pollution prevention,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling low-carbon road transport and public transport
+Pollution prevention,F42.91,F42,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Pollution prevention,F71.1,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Pollution prevention,F71.20,F71,F,0,6.16,Transport,Infrastructure enabling low carbon water transport
+Pollution prevention,F41.20,F41,F,0,6.17,Transport,Low carbon airport infrastructure
+Pollution prevention,F42.99,F42,F,0,6.17,Transport,Low carbon airport infrastructure
+Pollution prevention,F41.1,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Pollution prevention,F41.2,F41,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Pollution prevention,F43,F43,F,0,7.1,Construction and real estate activities,Construction of new buildings
+Pollution prevention,F41,F41,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Pollution prevention,F43,F43,F,0,7.2,Construction and real estate activities,Renovation of existing buildings
+Pollution prevention,F42,F42,F42,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,F43,F43,F43,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,M71,M71,M71,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C16,C16,C16,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C17,C17,C17,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C22,C22,C22,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C23,C23,C23,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C25,C25,C25,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C27,C27,C27,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C28,C28,C28,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,S95.21,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,S95.22,S95,S95,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,C33.12,C33,C33,1,7.3,Construction and real estate activities,"Installation, maintenance and repair of energy efficiency equipment"
+Pollution prevention,F42,F42,F42,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,F43,F43,F43,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,M71,M71,M71,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C16,C16,C16,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C17,C17,C17,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C22,C22,C22,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C23,C23,C23,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C25,C25,C25,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C27,C27,C27,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,C28,C28,C28,1,7.4,Construction and real estate activities,"Installation, maintenance and repair of charging stations for electric vehicles in buildings (and parking spaces attached to buildings)"
+Pollution prevention,F42,F42,F42,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,F43,F43,F43,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,M71,M71,M71,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C16,C16,C16,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C17,C17,C17,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C22,C22,C22,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C23,C23,C23,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C25,C25,C25,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C27,C27,C27,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,C28,C28,C28,1,7.5,Construction and real estate activities,"Installation, maintenance and repair of instruments and devices for measuring, regulation and controlling energy performance of buildings"
+Pollution prevention,F42,F42,F42,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,F43,F43,F43,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,M71,M71,M71,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C16,C16,C16,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C17,C17,C17,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C22,C22,C22,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C23,C23,C23,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C25,C25,C25,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C27,C27,C27,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,C28,C28,C28,1,7.6,Construction and real estate activities,"Installation, maintenance and repair of renewable energy technologies"
+Pollution prevention,L68A,L68A,L68A,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Pollution prevention,L68B,L68B,L68B,1,7.7,Construction and real estate activities,Acquisition and ownership of buildings
+Pollution prevention,J63.11,J63,J62_63,1,8.1,Information and communication,"Data processing, hosting and related activities"
+Pollution prevention,J61,J61,J61,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Pollution prevention,J62,J62,J62,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Pollution prevention,J63.11,J63,J63,1,8.2,Information and communication,Data-driven solutions for GHG emissions reductions
+Pollution prevention,M71.1.2,M71.1,M71.1,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Pollution prevention,M72.1,M72,M72,0.5,9.1,"Professional, scientific and technical activities","Close to market research, development and innovation"
+Pollution prevention,M71.1.2,M71.1,M71.1,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Pollution prevention,M72.1,M72,M72,0.5,9.2,"Professional, scientific and technical activities","Research, development and innovation for direct air capture of CO2"
+Pollution prevention,M71,M71,M71,1,9.3,"Professional, scientific and technical activities",Professional services related to energy performance of buildings
+Pollution prevention,H49.32,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Pollution prevention,H49.39,H49,H49,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Pollution prevention,N77.11,N77,N77,0.5,6.5,Transport,"Transport by motorbikes, passenger cars and commercial vehicles"
+Pollution prevention,F42.11,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Pollution prevention,F42.13,F42,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Pollution prevention,F71.1,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Pollution prevention,F71.20,F71,F,0,6.15,Transport,Infrastructure enabling road transport and public transport
+Pollution prevention,F42.91,F42,F,0,6.16,Transport,Infrastructure for water transport
+Pollution prevention,F71.1,F71,F,0,6.16,Transport,Infrastructure for water transport
+Pollution prevention,F71.20,F71,F,0,6.16,Transport,Infrastructure for water transport
+Pollution prevention,F41.20,F41,F,0,6.17,Transport,Airport infrastructure
+Pollution prevention,F42.99,F42,F,0,6.17,Transport,Airport infrastructure
+Pollution prevention,J62,J62,J62_63,1,8.2,Information and communication,"Computer programming, consultancy and related activities"
+Pollution prevention,J60,J60,J59_60,1,8.3,Information and communication,Programming and broadcasting activities
+Pollution prevention,M71.12,M71,M71,0.5,9.1,"Professional, scientific and technical activities",Engineering activities and related technical consultancy dedicated to adaptation to climate change
+Pollution prevention,K65.12,K65,K65,0.5,10.1,Financial and insurance activities,Non-life insurance: underwriting of climate-related perils
+Pollution prevention,K65.20,K65,K65,0.5,10.2,Financial and insurance activities,Reinsurance
+Pollution prevention,P85,P85,P,0,11.1,Education,Education
+Pollution prevention,Q87,Q87,Q87_88,0,12.1,Human health and social work activities,Residential care activities
+Pollution prevention,R90,R90,R90-92,1,13.1,"Arts, entertainment and recreation","Creative, arts and entertainment activities"
+Pollution prevention,R91,R91,R90-92,1,13.2,"Arts, entertainment and recreation","Libraries, archives, museums and cultural activities"
+Pollution prevention,J59,J59,J59_60,1,13.3,"Arts, entertainment and recreation","Motion picture, video and television programme production, sound recording and music publishing activities"

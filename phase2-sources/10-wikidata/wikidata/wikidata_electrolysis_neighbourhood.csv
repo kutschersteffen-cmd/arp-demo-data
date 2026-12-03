@@ -1,0 +1,799 @@
+s,sLabel,prop,o,oLabel
+http://www.wikidata.org/entity/Q556,hydrogen,P31,http://www.wikidata.org/entity/Q11344,chemical element
+http://www.wikidata.org/entity/Q556,hydrogen,P31,http://www.wikidata.org/entity/Q2313842,atmophile element
+http://www.wikidata.org/entity/Q556,hydrogen,P279,http://www.wikidata.org/entity/Q208106,s-block
+http://www.wikidata.org/entity/Q556,hydrogen,P279,http://www.wikidata.org/entity/Q216830,reducing agent
+http://www.wikidata.org/entity/Q556,hydrogen,P279,http://www.wikidata.org/entity/Q19753344,diatomic nonmetal
+http://www.wikidata.org/entity/Q556,hydrogen,P361,http://www.wikidata.org/entity/Q283,water
+http://www.wikidata.org/entity/Q556,hydrogen,P361,http://www.wikidata.org/entity/Q19600,nonmetal
+http://www.wikidata.org/entity/Q556,hydrogen,P361,http://www.wikidata.org/entity/Q191936,period 1
+http://www.wikidata.org/entity/Q556,hydrogen,P361,http://www.wikidata.org/entity/Q10801007,group 1
+http://www.wikidata.org/entity/Q716,titanium,P31,http://www.wikidata.org/entity/Q11344,chemical element
+http://www.wikidata.org/entity/Q716,titanium,P31,http://www.wikidata.org/entity/Q1130479,lithophile element
+http://www.wikidata.org/entity/Q716,titanium,P31,http://www.wikidata.org/entity/Q2512777,simple substance
+http://www.wikidata.org/entity/Q716,titanium,P279,http://www.wikidata.org/entity/Q214503,d-block
+http://www.wikidata.org/entity/Q716,titanium,P279,http://www.wikidata.org/entity/Q428766,light metal
+http://www.wikidata.org/entity/Q716,titanium,P361,http://www.wikidata.org/entity/Q19588,transition metal
+http://www.wikidata.org/entity/Q716,titanium,P361,http://www.wikidata.org/entity/Q189302,group 4
+http://www.wikidata.org/entity/Q716,titanium,P361,http://www.wikidata.org/entity/Q239825,period 4
+http://www.wikidata.org/entity/Q744,nickel,P31,http://www.wikidata.org/entity/Q11344,chemical element
+http://www.wikidata.org/entity/Q744,nickel,P279,http://www.wikidata.org/entity/Q11426,metal
+http://www.wikidata.org/entity/Q744,nickel,P279,http://www.wikidata.org/entity/Q186752,allergen
+http://www.wikidata.org/entity/Q744,nickel,P279,http://www.wikidata.org/entity/Q214503,d-block
+http://www.wikidata.org/entity/Q744,nickel,P279,http://www.wikidata.org/entity/Q9259184,ferromagnetic material
+http://www.wikidata.org/entity/Q744,nickel,P279,http://www.wikidata.org/entity/Q21073024,flammable solid
+http://www.wikidata.org/entity/Q744,nickel,P361,http://www.wikidata.org/entity/Q19588,transition metal
+http://www.wikidata.org/entity/Q744,nickel,P361,http://www.wikidata.org/entity/Q205253,group 10
+http://www.wikidata.org/entity/Q744,nickel,P361,http://www.wikidata.org/entity/Q239825,period 4
+http://www.wikidata.org/entity/Q877,iridium,P31,http://www.wikidata.org/entity/Q11344,chemical element
+http://www.wikidata.org/entity/Q877,iridium,P279,http://www.wikidata.org/entity/Q105789,heavy metal
+http://www.wikidata.org/entity/Q877,iridium,P279,http://www.wikidata.org/entity/Q214503,d-block
+http://www.wikidata.org/entity/Q877,iridium,P279,http://www.wikidata.org/entity/Q223995,platinum group
+http://www.wikidata.org/entity/Q877,iridium,P361,http://www.wikidata.org/entity/Q19588,transition metal
+http://www.wikidata.org/entity/Q877,iridium,P361,http://www.wikidata.org/entity/Q208107,group 9
+http://www.wikidata.org/entity/Q877,iridium,P361,http://www.wikidata.org/entity/Q239813,period 6
+http://www.wikidata.org/entity/Q880,platinum,P31,http://www.wikidata.org/entity/Q11344,chemical element
+http://www.wikidata.org/entity/Q880,platinum,P279,http://www.wikidata.org/entity/Q105789,heavy metal
+http://www.wikidata.org/entity/Q880,platinum,P279,http://www.wikidata.org/entity/Q214503,d-block
+http://www.wikidata.org/entity/Q880,platinum,P279,http://www.wikidata.org/entity/Q223995,platinum group
+http://www.wikidata.org/entity/Q880,platinum,P279,http://www.wikidata.org/entity/Q271449,precious metal
+http://www.wikidata.org/entity/Q880,platinum,P361,http://www.wikidata.org/entity/Q19588,transition metal
+http://www.wikidata.org/entity/Q880,platinum,P361,http://www.wikidata.org/entity/Q205253,group 10
+http://www.wikidata.org/entity/Q880,platinum,P361,http://www.wikidata.org/entity/Q239813,period 6
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P31,http://www.wikidata.org/entity/Q1929999,hydrogen production process
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P279,http://www.wikidata.org/entity/Q64403,electrolysis
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P279,http://www.wikidata.org/entity/Q203522,endothermic reaction
+http://www.wikidata.org/entity/Q1929999,hydrogen production process,P31,http://www.wikidata.org/entity/Q1408288,manufacturing process
+http://www.wikidata.org/entity/Q1929999,hydrogen production process,P279,http://www.wikidata.org/entity/Q1408286,production process
+http://www.wikidata.org/entity/Q1929999,hydrogen production process,P279,http://www.wikidata.org/entity/Q2281940,chemical process
+http://www.wikidata.org/entity/Q2222509,solid oxide electrolyser cell,P279,http://www.wikidata.org/entity/Q899633,solid oxide fuel cell
+http://www.wikidata.org/entity/Q2608426,electrolytic cell,P279,http://www.wikidata.org/entity/Q80097,electrochemical cell
+http://www.wikidata.org/entity/Q16002538,Alkaline water electrolysis,P279,http://www.wikidata.org/entity/Q64403,electrolysis
+http://www.wikidata.org/entity/Q99513382,green hydrogen,P31,http://www.wikidata.org/entity/Q1929999,hydrogen production process
+http://www.wikidata.org/entity/Q99513382,green hydrogen,P31,http://www.wikidata.org/entity/Q2281940,chemical process
+http://www.wikidata.org/entity/Q99513382,green hydrogen,P279,http://www.wikidata.org/entity/Q12705,renewable energy
+http://www.wikidata.org/entity/Q99513382,green hydrogen,P279,http://www.wikidata.org/entity/Q568469,energy carrier
+http://www.wikidata.org/entity/Q99513382,green hydrogen,P279,http://www.wikidata.org/entity/Q11549077,hydrogen fuel
+http://www.wikidata.org/entity/Q556,hydrogen,P366,http://www.wikidata.org/entity/Q1854358,hydrogen technologies
+http://www.wikidata.org/entity/Q556,hydrogen,P366,http://www.wikidata.org/entity/Q11549077,hydrogen fuel
+http://www.wikidata.org/entity/Q556,hydrogen,P5437,1275,1275
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q190729,ilmenite
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q320603,rutile
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q377280,titanite
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q409787,perovskite
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q410609,brookite
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q413357,anatase
+http://www.wikidata.org/entity/Q716,titanium,P186,http://www.wikidata.org/entity/Q12713259,akaogiite
+http://www.wikidata.org/entity/Q716,titanium,P5437,4462,4462
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q410101,pentlandite
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q411068,millerite
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q419197,nickeline
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q421944,pyrrhotite
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q1494409,garnierite
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q19861151,paratacamite-(Ni)
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q106623134,phosphocyclite-(Ni)
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q108145984,tetrahedrite-(Ni)
+http://www.wikidata.org/entity/Q744,nickel,P186,http://www.wikidata.org/entity/Q108146107,tennantite-(Ni)
+http://www.wikidata.org/entity/Q744,nickel,P5437,2056,2056
+http://www.wikidata.org/entity/Q880,platinum,P186,http://www.wikidata.org/entity/Q425150,sperrylite
+http://www.wikidata.org/entity/Q880,platinum,P186,http://www.wikidata.org/entity/Q1059093,cooperite
+http://www.wikidata.org/entity/Q880,platinum,P5437,2424,2424
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P186,http://www.wikidata.org/entity/Q283,water
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P186,http://www.wikidata.org/entity/Q11379,energy
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P1056,http://www.wikidata.org/entity/Q3027893,dihydrogen
+http://www.wikidata.org/entity/Q903456,electrolysis of water,P1056,http://www.wikidata.org/entity/Q5203615,dioxygen
+http://www.wikidata.org/entity/Q1929999,hydrogen production process,P1056,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q1929999,hydrogen production process,P5437,2716,2716
+http://www.wikidata.org/entity/Q2222509,solid oxide electrolyser cell,P366,http://www.wikidata.org/entity/Q903456,electrolysis of water
+http://www.wikidata.org/entity/Q2222509,solid oxide electrolyser cell,P2283,http://www.wikidata.org/entity/Q45621,ceramic
+http://www.wikidata.org/entity/Q2222509,solid oxide electrolyser cell,P2283,http://www.wikidata.org/entity/Q162908,electrolyte
+http://www.wikidata.org/entity/Q2608426,electrolytic cell,P366,http://www.wikidata.org/entity/Q64403,electrolysis
+http://www.wikidata.org/entity/Q3045,atmosphere of Jupiter,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q11282,H II region,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q115507,atmosphere of the Moon,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q221699,solar prominence,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q245809,atmosphere of Mercury,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q944232,Smith's Cloud,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q1708494,atmosphere of Uranus,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q2869537,atmosphere of Neptune,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q3853007,mawbyite,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q12079584,asphalteneresin substances,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q90210571,CID 14852075,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q105833764,Powerpaste,P186,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q6484,Airbus A350,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q528918,Grumman X-29,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q959030,Lockheed A-12,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q1100798,monument to Yuri Gagarin,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2299609,Monument to the Conquerors of Space,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2454458,Lockheed D-21,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2469034,Arch of Freedom of the Ukrainian People,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q9362087,Jerusalem Triptych,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q9646270,Hasselblad XPan,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q12161378,Q12161378,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q25220262,Ti-6Al-4V,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q25220830,Ti-10V-2Fe-3Al,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q25221329,Ti-6Al-7Nb,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q26337388,The Abduction of Europa,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q55669404,Q55669404,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q56349409,Razionale (James Rivière),P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q67936452,Xiaomi Mi MIX Alpha,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q71961974,Prometheus,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q96078345,Monument to the 600th anniversary of Kaluga,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q97189015,Q97189015,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q108321119,Flexible Array Concentrator Technology,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q112866651,Optical Titanio Diago (James Rivière),P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q113546258,Coin of Disarmament,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q113836185,Q113836185,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q114595900,"Church of Our Lady of the Assumption, Lagunilla",P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q115857015,Cyclops,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q115868934,multipurpose room,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q119799500,Titan,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q122442399,iPhone 15 Pro,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q123346902,Manurewa,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q125095089,Turbine Bracelet,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q127786588,Titanium sponge,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q130267746,Q130267746,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q131860835,Samsung Galaxy S25 Ultra,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q137793862,Samsung Galaxy S26 Ultra,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q140276247,COLDFIRE,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q141393879,iPhone Duo,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q141591293,FFX Facet FiXation,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q141681489,Le Volume,P186,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q172077,Dome of the Rock,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q184638,10 rappen coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q231721,20 rappen coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q232763,Zweifrankenstück,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q261912,Australian one dollar coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q286168,Q286168,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q898215,invar,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q898377,nickel–cadmium battery,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q903965,iron-nickel alloy,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q941062,Susan B. Anthony dollar,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1003364,Q1003364,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1186710,dollar coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1224977,Fünfrappenstück,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1307346,one franc coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1439830,one pound coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1481930,Fünffrankenstück,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1482278,Half franc,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1659530,5 centimes Marianne,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1786168,5 kronor coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1981571,2 euro coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q2118768,To the Struggle Against World Terrorism,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q2972861,nickel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3022110,Q3022110,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3024951,two francs Universal Declaration of Human Rights,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3024952,two francs Georges Guynemer,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3024954,Q3024954,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3024955,2 francs Louis Pasteur,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3032552,Q3032552,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3032573,Robert Schuman Ten-Frank Coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3389525,British twenty-five pence coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3934942,1913 Liberty Head nickel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4155622,Hong Kong twenty-cent coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4207055,Australian ten-cent coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4209103,Australian two-dollar coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4209297,Australian five-cent coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4209363,New Zealand twenty-cent coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4381238,Australian fifty-cent coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4503926,Indian Head cent,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q4573125,Krone,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q5456252,five pound coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q5629159,HD-Rosetta,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q6499696,Laureate,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q6598592,Two New Israeli Sheqel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7016059,New Zealand fifty-cent coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7120070,POW bracelet,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7185305,Philippine five centavo coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7185359,Philippine one centavo coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7185362,Philippine one peso coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7533011,sixpence,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7699388,ten bani,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7798037,threepence,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q7859441,two pounds,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q11956242,Norwegian 20 Krone Coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q16466835,lead frame,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q17082793,three-cent nickel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q21711434,nickel plating,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q24860187,Q24860187,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q24863460,Commemorative Coins for the 60th Anniversary of the Enforcement of the Local Autonomy Act,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q25508165,nickel messing,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q26159631,chrome nickel steel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q26337388,The Abduction of Europa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q27518775,Q27518775,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q27518776,Q27518776,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q27518777,Q27518777,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q27518778,Q27518778,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q28180378,50 paise,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q28747673,1₽,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q30911096,20 groszy 1923,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q30911097,Q30911097,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q30911099,Q30911099,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q30911119,Q30911119,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q48844620,Q48844620,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q48844621,Q48844621,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q48844640,Q48844640,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q48844642,Q48844642,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q55221073,Kodak F3 DCS-CnAM 43706,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q55293496,Silver Play Button,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q56321246,Portrait of the Artist,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q61766062,Balança (Peça de),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q64853980,Blue gold,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65130721,Q65130721,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65167479,Q65167479,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65167483,Q65167483,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65167485,Q65167485,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65167492,Q65167492,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65167499,Q65167499,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q65259296,Q65259296,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q85976980,50 won coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q88259828,Kodak DCS-CnAM 43706,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q89703859,400 Réis,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q89803042,100 Réis,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q89803057,200 Réis,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q89809036,Disco para Cunhagem,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q89812484,Jarro,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q91919067,MT 8 lamp (Bauhaus Lamp),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q92010089,"“Buildings of Disaster” series, from the project “Souvenirs for the End of the Century”",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q94991251,Cross for Perpetuation of the Patriotic War of 1812 memory,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q96054600,5 kroner coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q97352162,Nickel coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q98253354,Q98253354,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q105459822,nickel nanoparticle,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q106210297,Relógio de Bolso,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110862469,1 Lira coin (1986 - 1986),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110867681,copper-nickel clad nickel center in nickel brass ring,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110867743,nickel brass clad nickel centre in copper-nickel ring,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110870125,nickel plated steel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110873780,1 Cruzeiro (150th Anniversary of Independence) coin (1972),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110894815,1 Cruzeiro coin (1967 - 1970),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110899391,Bronze plated nickel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110899513,Nickel plated copper-nickel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110899547,"½ Franc (signature ""O. Roty"") coin (1964 - 2001)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110900113,Nickel clad steel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q110981410,Nickel-steel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111462202,2 Francs coin (1977 - 2001),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111473615,20 Cents (Afrikaans Legend - SUID-AFRIKA) coin (1965 - 1969),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111475578,20 Cents (SUID-AFRIKA - SOUTH AFRICA) coin (1970 - 1990),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111475747,50 Cents (SOUTH AFRICA - SUID-AFRIKA) coin (1970 - 1990),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111679212,25 Cents - Juliana coin (1950 - 1980),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111679491,20 Francs (without IEOM) coin (1967 - 1970),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111679526,25 Cents - Elizabeth II (2nd portrait) coin (1968 - 1978),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111692248,20 Centesimi - Vittorio Emanuele III coin (1908 - 1935),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111708876,10 Cents - Juliana coin (1950 - 1980),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111880837,One rupee Jawaharlal Nehru coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111880840,50 Paise Jawaharlal Nehru coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881047,Half rupee coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881049,Half rupee coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881052,Half rupee coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881054,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881057,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881059,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881061,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881068,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881071,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881074,Fifty Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881076,Quarter rupee coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881079,Quarter rupee coin (four anna),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881081,Quarter rupee coin (four anna),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881083,Quarter rupee coin (four anna),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881085,Twenty Five naya paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881088,Twenty Five naya paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881095,Twenty Five naya paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881097,Twenty Five naya paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881100,Twenty Five naya paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881124,Ten Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881127,Ten Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881129,Ten Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881132,Ten Naya Paisa,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881157,Five Naya Paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881181,Fifty Paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881184,Fifty Paisa coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111881347,Coin of George V King,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q111882726,Nickel coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q112167403,Ysleta,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q112341110,50 Paise (Jawaharlal Nehru - English legend) coin (1964),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q113836185,Q113836185,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q114210450,1 Lira - Vittorio Emanuele III coin (1922 - 1935),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q114210987,1 Lira (no stars on shield) coin (1974),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q114211112,6 Phingin - Reul coin (1928 - 1935),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q114241888,50 Qirshā / Piastres coin (1968 - 1980),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q114244715,10 Cents (Jacobus J. Fouché) coin (1976),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q114252471,50 Francs (without IEOM) coin (1967),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q124450146,Wire Figure Homo Holding on his Hand a Figure Seen from Behind,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559252,jordan 10 piastres  (2000),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559253,jordan 5 piastres  (2000),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559271,jordan 1 4 dinar  (2004),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559272,jordan 1 2 dinar  (2000),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559359,jordan 1 2 dinar  (1997),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559360,jordan 1 2 dinar  (2006),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559361,jordan 1 2 dinar  (2008),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559362,jordan 1 2 dinar  (2009),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559363,jordan 1 2 dinar  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559364,jordan 1 2 dinar  (2020),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559381,jordan 1 4 dinar  (1996),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559382,jordan 1 4 dinar  (1997),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559383,jordan 1 4 dinar  (2006),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559384,jordan 1 4 dinar  (2008),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559385,jordan 1 4 dinar  (2009),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559386,jordan 1 4 dinar  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559388,jordan 1 4 dinar  (2019),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130559389,jordan 1 4 dinar  (2021),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681844,jordan 5 piastres  (1992),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681845,jordan 5 piastres  (1993),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681846,jordan 5 piastres  (1996),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681847,jordan 5 piastres  (1998),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681848,jordan 5 piastres  (2006),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681849,jordan 5 piastres  (2008),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681850,jordan 5 piastres  (2009),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681851,jordan 5 piastres  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681852,jordan 5 piastres  (2015),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681853,jordan 5 piastres  (2020),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130681930,jordan 10 piastres  (2006),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682222,jordan 10 piastres (1992),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682223,jordan 10 piastres (1993),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682224,jordan 10 piastres (1996),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682225,jordan 10 piastres (2004),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682226,jordan 10 piastres (2008),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682227,jordan 10 piastres (2009),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682228,jordan 10 piastres (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q130682229,jordan 10 piastres (2016),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131109561,jordan 1 dinar  (1985),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422376,morocco ½ dirham  (2023),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422377,morocco ½ dirham  (2022),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422378,morocco ½ dirham  (2021),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422379,morocco ½ dirham  (2020),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422380,morocco ½ dirham  (2019),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422381,morocco ½ dirham  (2018),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422382,morocco ½ dirham  (2017),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422383,morocco ½ dirham  (2016),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422384,morocco ½ dirham  (2015),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422385,morocco ½ dirham  (2014),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422386,morocco ½ dirham  (2013),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422387,morocco ½ dirham  (2011),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422389,morocco ½ dirham  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422510,morocco 1 dirham  (1965),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422511,morocco 1 dirham  (1968),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422512,morocco 1 dirham  (1969),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422517,morocco 1 dirham  (2011),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422518,morocco 1 dirham  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422519,morocco 1 dirham  (2013),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422522,morocco 1 dirham  (2014),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422524,morocco 1 dirham  (2015),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422525,morocco 1 dirham  (2016),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422526,morocco 1 dirham  (2017),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422528,morocco 1 dirham  (2018),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422530,morocco 1 dirham  (2019),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422531,morocco 1 dirham  (2020),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422533,morocco 1 dirham  (2021),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422534,morocco 1 dirham  (2022),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422535,morocco 1 dirham  (2023),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422624,morocco 5 dirham  (2002),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422625,morocco 5 dirham  (2011),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422626,morocco 5 dirham  (2013),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422627,morocco 5 dirham  (2014),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422628,morocco 5 dirham  (2015),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422630,morocco 5 dirham  (2016),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422631,morocco 5 dirham  (2017),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422632,morocco 5 dirham  (2018),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422633,morocco 5 dirham  (2019),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422635,morocco 5 dirham  (2020),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422636,morocco 5 dirham  (2021),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422637,morocco 5 dirham  (2022),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422638,morocco 5 dirham  (2023),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422664,morocco 10 dirham  (1995),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422665,morocco 10 dirham  (2002),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422666,morocco 10 dirham  (2011),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422667,morocco 10 dirham  (2013),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422668,morocco 10 dirham  (2014),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422669,morocco 10 dirham  (2015),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422670,morocco 10 dirham  (2016),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422671,morocco 10 dirham  (2017),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422672,morocco 10 dirham  (2018),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422673,morocco 10 dirham  (2019),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422674,morocco 10 dirham  (2020),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422675,morocco 10 dirham  (2021),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422676,morocco 10 dirham  (2022),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422677,morocco 10 dirham  (2023),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422707,morocco 25 dirham  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422708,morocco 100 dirham  (2012),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422780,morocco 5 santimat  (1974),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422781,morocco 5 santimat  (1987),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422799,morocco 10 santimat  (1974),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422800,morocco 10 santimat  (1987),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422848,morocco 20 santimat  (1974),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131422849,morocco 20 santimat  (1987),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131546252,Nickelmynt,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131927714,10 Egyptian piastres commemorative coin (1970),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131927787,"5 Egyptian piastres commemorative coin, National Bank of Egypt (1973)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131932073,"10 Egyptian piastres commemorative coin, FAO (1975)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131932591,"10 Egyptian piastres commemorative coin, Suez Canal (1976)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131933318,"5 Egyptian piastres commemorative coin, Corrective Revolution (1977-79)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131935468,"10 Egyptian piastres commemorative coin, Foire Du Caire (1972)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q131935567,"5 Egyptian piastres commemorative coin, Foire Du Caire (1973)",P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q132002737,1 Saudi Riyal (2016),P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q132186930,1953 New Zealand Crown,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q133386106,Apen aan tafel,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q133719736,1 Riyal coin,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135103460,Q135103460,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135103503,Q135103503,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135103761,Q135103761,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135103783,Q135103783,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679415,200 Ruble - Tokyo [ID137004],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679442,500 Franc - Beijing [ID677832],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679465,5 Pfennig - Rome [ID334463],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679479,1 Franc - Moscow [ID560175],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679488,100 Pfennig - Vienna [ID739836],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679502,200 Krone - Tokyo [ID696395],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679503,2 Krone - Moscow [ID933192],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679509,20 Franc - Paris [ID507462],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679512,500 Krone - Bern [ID957993],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679520,100 Mark - Madrid [ID963888],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679637,50 Franc - Berlin [ID108233],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679677,500 Yuan - Berlin [ID728457],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679707,20 Ruble - Tokyo [ID900141],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679711,2 Franc - Madrid [ID945401],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679734,10 Krone - Madrid [ID788347],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679747,20 Franc - Tokyo [ID612435],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679748,10 Krone - Beijing [ID825275],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679754,100 Pfennig - Tokyo [ID801379],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679772,200 Yuan - Berlin [ID781666],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679785,200 Yuan - Tokyo [ID936659],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679814,100 Yuan - Vienna [ID225747],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679854,500 Krone - Vienna [ID433729],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679879,2 Mark - Vienna [ID876561],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679934,20 Ruble - Vienna [ID860336],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679956,2 Ruble - London [ID102072],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679964,10 Yen - Rome [ID872417],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679969,10 Mark - Bern [ID864087],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679976,500 Dollar - Berlin [ID554171],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679993,100 Ruble - Rome [ID543576],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135679997,50 Krone - Vienna [ID320822],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680013,2 Krone - Madrid [ID822292],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680019,500 Mark - Tokyo [ID700862],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680043,5 Yen - Tokyo [ID527010],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680053,20 Pound - Vienna [ID955424],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680075,1 Cent - Moscow [ID493393],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680087,5 Mark - London [ID735097],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680103,2 Dollar - Vienna [ID241513],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680110,1 Cent - Moscow [ID967255],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680120,200 Pfennig - Bern [ID684929],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680137,500 Dollar - Paris [ID758515],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680142,20 Pfennig - Tokyo [ID502099],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680172,50 Yen - Bern [ID153931],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680180,100 Yuan - Madrid [ID906100],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680191,5 Yen - Paris [ID668191],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680200,100 Pound - Paris [ID626589],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680270,200 Cent - Bern [ID968484],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680297,500 Dollar - Moscow [ID175129],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680317,1 Yuan - Moscow [ID865556],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q135680319,100 Pound - London [ID437051],P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q137886432,coin of five HUF,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q139941149,ALKN,P186,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q1929537,International Prototype Metre,P186,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q3738063,International Prototype of the Kilogram,P186,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q112167403,Ysleta,P186,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q425150,sperrylite,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q568915,Peter the Great,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q656100,Alexander III Commemorative,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q667314,Inoculation loop,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q903025,platinum black,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q950132,platinum coin,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1134383,diesel particulate filter,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1679069,Stoclet Frieze,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1750653,George IV State Diadem,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1766019,Wollaston wire,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1929537,International Prototype Metre,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1982912,platinum nanoparticle,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2016631,Nobel Ice,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2017037,Clover Leaf,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2081939,Caucasus,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2269095,Alexander III Equestrian,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2293796,Standart Yacht,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2353545,Crown of Queen Elizabeth,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2470265,Memory of Azov,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2485033,Imperial Coronation,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2637064,Bouquet of Lilies Clock,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q2741519,Tsarevich,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q3738063,International Prototype of the Kilogram,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q4006211,Mosaic,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q4006212,Napoleonic,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q4109457,Spring Flowers,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q4191977,Winter,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q4918311,Bismarck Sapphire Necklace,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q5030475,Canadian Platinum Maple Leaf,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q5148459,Colonnade,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q6014053,Rocaille,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q6400207,For the Love of God,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q7144914,Patiala Necklace,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q20851363,platinum electrode,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q25111306,iron–platinum nanoparticle,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q29270456,Q29270456,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q29270457,Q29270457,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q29270458,Q29270458,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q51491901,Q51491901,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q55659928,Q55659928,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q63256986,Q63256986,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q90311541,Damiana Quirino dos Santos,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q104173656,"Aquamarine, platinum, and diamond brooch/pendant",P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106206357,Anel,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106206361,Anel,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106206812,Broche,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106206813,Broche,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106210332,Relógio de Pulso,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106210333,Relógio de Pulso,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106210334,Relógio de Pulso,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106362617,Q106362617,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q106372770,Q106372770,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q109454054,Queen Alexandra's Kokoshnik Tiara,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q109521455,Chain Bracelet in the Case,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q109900583,Flower pendant brooch,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q112597649,Q112597649,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q112597654,Q112597654,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q112598141,Q112598141,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q112675875,Q112675875,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q122973038,Arab Plaque of the Centennial,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q125093930,Self-Portrait without Skin,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q125140442,Pendant,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q125289100,Snuffbox,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q126991763,platinum ring,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q127613972,Gendik Diraja,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q127614171,Kalung Diraja,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q133789309,Rolex Land‑Dweller,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q136807791,Henson Razor,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q138782496,Nancy Astor Tiara,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q138782632,Halo Tiara,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q139555685,CHRYSPEE Jewels,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140191084,Lucano,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140325475,Q140325475,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140610198,Q140610198,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140610354,Q140610354,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140615582,Q140615582,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140615590,Q140615590,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140615603,Q140615603,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140615614,Q140615614,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140616265,Q140616265,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140616471,Q140616471,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140620297,Q140620297,P186,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q140987030,Green ammonia,P186,http://www.wikidata.org/entity/Q99513382,green hydrogen
+http://www.wikidata.org/entity/Q54389,tritium,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q102296,deuterium,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q843748,hydrogen-5,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q864917,biohydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q923255,Slush hydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q1064956,hydrogen-4,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q2123653,hydrogen-6,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q2651850,hydrogen-7,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q9003482,solid hydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q11778166,mesonium,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q12830437,protium,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q63020322,grey hydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q63510078,blue hydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q106752303,hydrogen ion,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q109312583,native hydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q135925831,atmospheric hydrogen,P279,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q2269284,titanium-50,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2467450,titanium-48,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2482282,titanium-49,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2484855,titanium-47,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q2694202,titanium-46,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q12646394,titanium-44,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845162,titanium-38,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845163,titanium-39,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845164,titanium-40,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845165,titanium-41,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845166,titanium-42,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845167,titanium-43,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845169,titanium-45,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845170,titanium-51,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845171,titanium-52,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845172,titanium-53,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845173,titanium-54,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845174,titanium-55,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845176,titanium-56,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845177,titanium-57,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845178,titanium-58,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845180,titanium-59,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845181,titanium-60,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845182,titanium-61,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845184,titanium-62,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18845185,titanium-63,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18879114,titanium-43m1,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q18879168,titanium-43m2,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q25220834,Ti-6Al-2Sn-4Zr-2Mo,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q47456765,titanium-64,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q139373195,Ti-5Al-2.5Sn,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q139373426,Ti-6Al-2Sn-4Zr-6Mo,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q139373448,Ti-6Al-6V-2Sn,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q139373465,Ti-6Al-2Sn-2Zr-2Mo-2Cr,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q139373520,Commercially pure titanium,P279,http://www.wikidata.org/entity/Q716,titanium
+http://www.wikidata.org/entity/Q284149,nickel-62,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q2103496,nickel-60,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q2144274,nickel-59,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q2424204,nickel-58,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q2468639,nickel-61,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3339818,nickel-48,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3339820,nickel-56,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q3339822,nickel-63,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q5459468,nickel-64,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845085,nickel-49,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845086,nickel-50,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845087,nickel-51,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845088,nickel-52,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845089,nickel-53,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845090,nickel-54,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845091,nickel-55,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845092,nickel-57,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845093,nickel-65,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845094,nickel-66,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845095,nickel-67,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845096,nickel-68,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845098,nickel-69,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845099,nickel-70,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845100,nickel-71,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845101,nickel-72,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845102,nickel-73,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845103,nickel-74,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845104,nickel-75,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845105,nickel-76,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845106,nickel-77,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18845107,nickel-78,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880151,nickel-63m,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880156,nickel-65m,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880158,nickel-67m,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880161,nickel-68m1,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880165,nickel-68m2,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880168,nickel-69m1,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880172,nickel-69m2,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18880175,nickel-70m,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q47456797,nickel-79,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q47456801,nickel-80,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q97648592,nickel laterite ore,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q108839897,nickel-54m,P279,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q18882988,iridium-164,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882989,iridium-164m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882990,iridium-165,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882991,iridium-165m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882992,iridium-166,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882993,iridium-166m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882994,iridium-167,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882995,iridium-167m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882996,iridium-168,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882997,iridium-168m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882998,iridium-169,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18882999,iridium-169m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883000,iridium-170,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883001,iridium-170m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883002,iridium-171,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883003,iridium-171m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883004,iridium-172,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883005,iridium-172m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883006,iridium-173,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883007,iridium-173m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883008,iridium-174,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883009,iridium-174m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883010,iridium-175,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883011,iridium-176,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883012,iridium-177,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883013,iridium-178,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883014,iridium-179,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883015,iridium-180,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883016,iridium-181,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883017,iridium-182,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883018,iridium-183,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883019,iridium-184,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883020,iridium-184m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883021,iridium-184m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883022,iridium-185,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883024,iridium-186,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883025,iridium-186m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883026,iridium-187,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883027,iridium-187m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883028,iridium-187m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883029,iridium-188,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883030,iridium-188m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883031,iridium-189,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883032,iridium-189m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883033,iridium-189m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883034,iridium-190,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883036,iridium-190m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883037,iridium-190m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883038,iridium-190m3,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883039,iridium-191,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883040,iridium-191m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883041,iridium-191m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883042,iridium-192,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883043,iridium-192m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883044,iridium-192m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883045,iridium-193,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883047,iridium-193m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883048,iridium-194,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883049,iridium-194m1,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883050,iridium-194m2,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883051,iridium-195,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883052,iridium-195m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883053,iridium-196,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883055,iridium-196m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883056,iridium-197,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883057,iridium-197m,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883058,iridium-198,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883059,iridium-199,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q47457336,iridium-200,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q47457339,iridium-201,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q47457353,iridium-202,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q47457355,iridium-203,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q47457359,iridium-204,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q47457361,iridium-205,P279,http://www.wikidata.org/entity/Q877,iridium
+http://www.wikidata.org/entity/Q18883060,platinum-166,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883061,platinum-167,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883062,platinum-168,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883063,platinum-169,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883064,platinum-170,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883065,platinum-171,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883066,platinum-172,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883067,platinum-173,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883068,platinum-174,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883069,platinum-175,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883070,platinum-176,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883071,platinum-177,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883072,platinum-177m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883073,platinum-178,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883074,platinum-179,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883075,platinum-180,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883076,platinum-181,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883077,platinum-182,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883079,platinum-183,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883080,platinum-183m1,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883081,platinum-183m2,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883082,platinum-184,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883083,platinum-184m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883084,platinum-185,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883085,platinum-185m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883086,platinum-186,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883087,platinum-187,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883088,platinum-188,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883089,platinum-189,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883090,platinum-189m1,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883091,platinum-189m2,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883092,platinum-190,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883093,platinum-191,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883094,platinum-191m1,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883095,platinum-191m2,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883096,platinum-192,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883097,platinum-193,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883098,platinum-193m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883099,platinum-194,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883100,platinum-195,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883101,platinum-195m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883102,platinum-196,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883103,platinum-197,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883104,platinum-197m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883105,platinum-198,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883106,platinum-199,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883107,platinum-199m,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883108,platinum-200,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883109,platinum-201,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q18883110,platinum-202,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q47457358,platinum-203,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q47457360,platinum-204,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q47457364,platinum-205,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q47457365,platinum-206,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q47457368,platinum-207,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q47457370,platinum-208,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q97357703,Chelated platinum,P279,http://www.wikidata.org/entity/Q880,platinum
+http://www.wikidata.org/entity/Q1408813,high-temperature electrolysis,P279,http://www.wikidata.org/entity/Q903456,electrolysis of water
+http://www.wikidata.org/entity/Q64847590,water electrolysis demonstration,P279,http://www.wikidata.org/entity/Q903456,electrolysis of water
+http://www.wikidata.org/entity/Q110158369,Alkaline Pressure Electrolysis,P279,http://www.wikidata.org/entity/Q903456,electrolysis of water
+http://www.wikidata.org/entity/Q116799159,Anion exchange membrane electrolysis,P279,http://www.wikidata.org/entity/Q903456,electrolysis of water
+http://www.wikidata.org/entity/Q5444387,Fermentative hydrogen production,P279,http://www.wikidata.org/entity/Q1929999,hydrogen production process
+http://www.wikidata.org/entity/Q7783130,thermochemical water-splitting cycle,P279,http://www.wikidata.org/entity/Q1929999,hydrogen production process
+http://www.wikidata.org/entity/Q2222509,solid oxide electrolyser cell,P366,http://www.wikidata.org/entity/Q903456,electrolysis of water
+http://www.wikidata.org/entity/Q5490156,Next Generation Nuclear Plant,P366,http://www.wikidata.org/entity/Q1929999,hydrogen production process
+http://www.wikidata.org/entity/Q125207242,alkaline electrolyzer,P366,http://www.wikidata.org/entity/Q16002538,Alkaline water electrolysis
+http://www.wikidata.org/entity/Q1440593,hydrogen maser,P2283,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q4438896,corona discharge regulator,P2283,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q101541737,matter/antimatter reactor,P2283,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q142153833,balloon jumping,P2283,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q142193251,Wasserstoffkühlung,P2283,http://www.wikidata.org/entity/Q556,hydrogen
+http://www.wikidata.org/entity/Q1167787,Tungar tube,P2283,http://www.wikidata.org/entity/Q744,nickel
+http://www.wikidata.org/entity/Q136140469,power-to-hydrogen-to-power,P2283,http://www.wikidata.org/entity/Q99513382,green hydrogen
