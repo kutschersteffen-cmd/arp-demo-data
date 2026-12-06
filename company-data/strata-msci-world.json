@@ -59039,5 +59039,337 @@
    },
    "breakdowns": []
   }
- ]
+ ],
+ "l2_supply_chain": {
+  "edges": [
+   {
+    "source_company_id": "SEC:CEG",
+    "source_ticker": "CEG",
+    "target_company_id": "SEC:MSFT",
+    "target_ticker": "MSFT",
+    "relation": "PPA_CUSTOMER",
+    "evidence_snippet": "m 2. properties for additional information on our nuclear facilities. in september 2024, we executed a 20-year ppa with microsoft that will support the restart of three mile island unit 1, renamed as the crane clean ener"
+   },
+   {
+    "source_company_id": "SEC:SHEL",
+    "source_ticker": "SHEL",
+    "target_company_id": "SEC:GOOGL",
+    "target_ticker": "GOOGL",
+    "relation": "PPA_CUSTOMER",
+    "evidence_snippet": "ase 2 of the northern lights development. ￮ in may 2025, we signed a new corporate power purchase agreement (cppa) with google, which extends the lifespan of the noordzeewind offshore wind farm in the netherlands. ￮ in j"
+   },
+   {
+    "source_company_id": "SEC:CEG",
+    "source_ticker": "CEG",
+    "target_company_id": "SEC:META",
+    "target_ticker": "META",
+    "relation": "PPA_CUSTOMER",
+    "evidence_snippet": "dated financial statements for more information. clinton clean energy center in june 2025, we signed a 20-year ppa with meta platforms, inc. (meta) for the output of the clinton clean energy center to support meta’s clea"
+   },
+   {
+    "source_company_id": "SEC:AMD",
+    "source_ticker": "AMD",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "and test facilities third-party wafer foundry facilities we utilize taiwan semiconductor manufacturing company limited (tsmc) for the production of wafers for our hpc, fpga and adaptive soc products and globalfoundries i"
+   },
+   {
+    "source_company_id": "SEC:AVGO",
+    "source_ticker": "AVGO",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "acturing operations is outsourced to external foundries, including taiwan semiconductor manufacturing company limited (“tsmc”). we use third-party cms for a significant majority of our assembly and test operations, inclu"
+   },
+   {
+    "source_company_id": "SEC:ON",
+    "source_ticker": "ON",
+    "target_company_id": null,
+    "target_ticker": "SAMSUNG",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "r needs. competitors for certain of isg's products and solutions include: sony semiconductor manufacturing corporation, samsung electronics co., ltd., and omnivision technologies inc. sales, marketing and distribution we"
+   },
+   {
+    "source_company_id": "SEC:ASML",
+    "source_ticker": "ASML",
+    "target_company_id": "SEC:AMAT",
+    "target_ticker": "AMAT",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "thority for the financial markets (autoriteit financiële markten) agm annual general meeting ai artificial intelligence applied materials inc. semiconductor equipment company arcnl advanced research center for nanolithog"
+   },
+   {
+    "source_company_id": "SEC:NVDA",
+    "source_ticker": "NVDA",
+    "target_company_id": null,
+    "target_ticker": "SAMSUNG",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "u.s. and latin america. we utilize foundries, such as taiwan semiconductor manufacturing company limited, or tsmc, and samsung electronics co., ltd., or samsung, to produce our semiconductor wafers. we purchase memory fr"
+   },
+   {
+    "source_company_id": "SEC:SONY",
+    "source_ticker": "SONY",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "d to the fourth mid-range plan. additionally, in may 2026, sss and taiwan semiconductor manufacturing company limited (“tsmc”) entered into a non-binding memorandum of understanding to pursue a strategic partnership for "
+   },
+   {
+    "source_company_id": "SEC:AMAT",
+    "source_ticker": "AMAT",
+    "target_company_id": "SEC:KLAC",
+    "target_ticker": "KLAC",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "c. (varian) from 2004 until its acquisition by us in november 2011. prior to varian, mr. dickerson served 18 years with kla-tencor corporation (kla-tencor), a supplier of process control and yield management solutions fo"
+   },
+   {
+    "source_company_id": "SEC:AMD",
+    "source_ticker": "AMD",
+    "target_company_id": null,
+    "target_ticker": "SAMSUNG",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "s at the 12 nm and 14 nm technology nodes. additionally, we utilize tsmc, united microelectronics corporation (umc) and samsung electronics co., ltd. for the production of our ics in the form of programmable logic device"
+   },
+   {
+    "source_company_id": "SEC:NVDA",
+    "source_ticker": "NVDA",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "g into the u.s. and latin america. we utilize foundries, such as taiwan semiconductor manufacturing company limited, or tsmc, and samsung electronics co., ltd., or samsung, to produce our semiconductor wafers. we purchas"
+   },
+   {
+    "source_company_id": "SEC:SONY",
+    "source_ticker": "SONY",
+    "target_company_id": null,
+    "target_ticker": "SAMSUNG",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "sony group corporation. in april 2004, s-lcd corporation (“s-lcd”), a joint venture between sony group corporation and samsung electronics co., ltd. of korea for the manufacture of amorphous thin film transistor lcd pane"
+   },
+   {
+    "source_company_id": "SEC:KLAC",
+    "source_ticker": "KLAC",
+    "target_company_id": "SEC:ON",
+    "target_ticker": "ON",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "technology advancement in the semiconductor industry has been to shrink the lithography that prints the circuit design on semiconductor chips. to the extent that driver slows, semiconductor manufacturers may delay invest"
+   },
+   {
+    "source_company_id": "SEC:LRCX",
+    "source_ticker": "LRCX",
+    "target_company_id": "SEC:ON",
+    "target_ticker": "ON",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "technology advancement in the semiconductor industry has been to shrink the lithography that prints the circuit design on semiconductor chips. that driver could be approaching its technological limit, leading semiconduct"
+   },
+   {
+    "source_company_id": "SEC:TSLA",
+    "source_ticker": "TSLA",
+    "target_company_id": null,
+    "target_ticker": "SAMSUNG",
+    "relation": "SUPPLIER_FOUNDRY",
+    "evidence_snippet": "in 2025, we further expanded cortex, our training cluster at gigafactory texas, and announced a new collaboration with samsung to manufacture advanced semiconductors for ai inference and training in the u.s. we are curre"
+   },
+   {
+    "source_company_id": "SEC:PLUG",
+    "source_ticker": "PLUG",
+    "target_company_id": "SEC:AMZN",
+    "target_ticker": "AMZN",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ed at our hydrogen production plants. ​ provision for common stock warrants ​ on august 24, 2022, the company issued to amazon.com nv investment holdings llc, a wholly owned subsidiary of amazon (“amazon”), a warrant (th"
+   },
+   {
+    "source_company_id": "SEC:PLUG",
+    "source_ticker": "PLUG",
+    "target_company_id": null,
+    "target_ticker": "WMT",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ices and hydrogen fuel deliveries being delivered over a longer period of time. ​ for the year ended december 31, 2025, walmart, inc. (“walmart”), accounted for 24.2% of our total consolidated revenues, which included a "
+   },
+   {
+    "source_company_id": "SEC:AMD",
+    "source_ticker": "AMD",
+    "target_company_id": "SEC:MSFT",
+    "target_ticker": "MSFT",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ences with local ai. in 2025, we launched amd ryzen ai 300 series processors featuring a next generation npu supporting microsoft copilot+ pcs, our latest “zen 5” architecture and our amd rdna™ 3.5 graphics architecture."
+   },
+   {
+    "source_company_id": "SEC:META",
+    "source_ticker": "META",
+    "target_company_id": "SEC:GOOGL",
+    "target_ticker": "GOOGL",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "act to our european business and revenue. in addition, mobile operating system and browser providers, such as apple and google, have implemented product changes and/or announced plans to limit the ability of websites and"
+   },
+   {
+    "source_company_id": "SEC:NVDA",
+    "source_ticker": "NVDA",
+    "target_company_id": "SEC:MSFT",
+    "target_ticker": "MSFT",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "nternal solutions or platforms, such as alibaba group, alphabet inc., amazon, inc., or amazon, baidu, inc., huawei, and microsoft corporation, or microsoft; • suppliers of arm-based cpus and companies that incorporate ha"
+   },
+   {
+    "source_company_id": "SEC:KLAC",
+    "source_ticker": "KLAC",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "than 10% of total revenues, primarily in the semiconductor process control segment: year ended june 30, 2026 2025 2024 taiwan semiconductor manufacturing company limited taiwan semiconductor manufacturing company limited"
+   },
+   {
+    "source_company_id": "SEC:AMD",
+    "source_ticker": "AMD",
+    "target_company_id": null,
+    "target_ticker": "INTC",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ncial resources to market and price their products in a way to dissuade customers from purchasing from us. for example, intel corporation (intel) uses its microprocessor market position to price its products aggressively"
+   },
+   {
+    "source_company_id": "SEC:AMD",
+    "source_ticker": "AMD",
+    "target_company_id": "SEC:SONY",
+    "target_ticker": "SONY",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "our customers to define solutions precisely matching their system requirements. amd semi-custom soc products power the sony playstation ® 5, the microsoft ® xbox series s™ and x™ game consoles, as well as the recently re"
+   },
+   {
+    "source_company_id": "SEC:ASML",
+    "source_ticker": "ASML",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ow being gradually introduced to the installed base of our customers . in november 2025, we were honored to receive the tsmc supplier ‘excellence in green manufacturing’ award, for this and other product energy- efficien"
+   },
+   {
+    "source_company_id": "SEC:ASML",
+    "source_ticker": "ASML",
+    "target_company_id": "SEC:ON",
+    "target_ticker": "ON",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "isory board’s committees, as well as during dedicated educational sessions. during 2025, educational sessions were held on semiconductor industry trends, as well as on selected suppliers and customers . furthermore, exte"
+   },
+   {
+    "source_company_id": "SEC:NVDA",
+    "source_ticker": "NVDA",
+    "target_company_id": "SEC:AMZN",
+    "target_ticker": "AMZN",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "d or ai computing functionality as part of their internal solutions or platforms, such as alibaba group, alphabet inc., amazon, inc., or amazon, baidu, inc., huawei, and microsoft corporation, or microsoft; • suppliers o"
+   },
+   {
+    "source_company_id": "SEC:FSLR",
+    "source_ticker": "FSLR",
+    "target_company_id": "SEC:NEE",
+    "target_ticker": "NEE",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "jority of our solar modules to customers with projects in the united states. during 2025, silicon ranch corporation and nextera energy each accounted for 10% or more of our modules business net sales. for more informatio"
+   },
+   {
+    "source_company_id": "SEC:SHEL",
+    "source_ticker": "SHEL",
+    "target_company_id": null,
+    "target_ticker": "SIE.DE",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "bmw astrazeneca cisco systems boeing chevron mercedes-benz novartis ibm ge aerospace exxonmobil volkswagen pfizer intel siemens totalenergies stellantis roche peer group selection methodology shell is a truly global comp"
+   },
+   {
+    "source_company_id": "SEC:TSM",
+    "source_ticker": "TSM",
+    "target_company_id": "SEC:ON",
+    "target_ticker": "ON",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "untries and entities, any expansion of the extraterritorial jurisdiction of such measures, or a complete or partial ban on semiconductor products sales to certain entities could impact not only our ability to continue su"
+   },
+   {
+    "source_company_id": "SEC:CEG",
+    "source_ticker": "CEG",
+    "target_company_id": "SEC:GOOGL",
+    "target_ticker": "GOOGL",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "espread adoption of ai technologies and large-scale infrastructure investments by major hyperscalers such as microsoft, google, meta, and amazon. this growth is creating unprecedented demand for reliable, around-the-cloc"
+   },
+   {
+    "source_company_id": "SEC:CEG",
+    "source_ticker": "CEG",
+    "target_company_id": "SEC:AMZN",
+    "target_ticker": "AMZN",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "f ai technologies and large-scale infrastructure investments by major hyperscalers such as microsoft, google, meta, and amazon. this growth is creating unprecedented demand for reliable, around-the-clock electricity in t"
+   },
+   {
+    "source_company_id": "SEC:LRCX",
+    "source_ticker": "LRCX",
+    "target_company_id": "SEC:TSM",
+    "target_ticker": "TSM",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "une 29, 2025, and june 30, 2024 included micron technology, inc., samsung electronics company, ltd., sk hynix inc., and taiwan semiconductor manufacturing company. a material reduction in orders from our customers could "
+   },
+   {
+    "source_company_id": "SEC:LRCX",
+    "source_ticker": "LRCX",
+    "target_company_id": null,
+    "target_ticker": "INTC",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "roller at xilinx, inc., and from 2004 to 2007, he was chief financial officer at 24/7 customer. mr. bettinger worked at intel corporation from 1993 to 2004, where he held several senior-level finance positions, including"
+   },
+   {
+    "source_company_id": "SEC:LRCX",
+    "source_ticker": "LRCX",
+    "target_company_id": null,
+    "target_ticker": "SAMSUNG",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "tomers during the fiscal years ending june 28, 2026, june 29, 2025, and june 30, 2024 included micron technology, inc., samsung electronics company, ltd., sk hynix inc., and taiwan semiconductor manufacturing company. a "
+   },
+   {
+    "source_company_id": "SEC:LRCX",
+    "source_ticker": "LRCX",
+    "target_company_id": null,
+    "target_ticker": "SKH",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ng june 28, 2026, june 29, 2025, and june 30, 2024 included micron technology, inc., samsung electronics company, ltd., sk hynix inc., and taiwan semiconductor manufacturing company. a material reduction in orders from o"
+   },
+   {
+    "source_company_id": "SEC:LRCX",
+    "source_ticker": "LRCX",
+    "target_company_id": "SEC:MU",
+    "target_ticker": "MU",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "our most significant customers during the fiscal years ending june 28, 2026, june 29, 2025, and june 30, 2024 included micron technology, inc., samsung electronics company, ltd., sk hynix inc., and taiwan semiconductor m"
+   },
+   {
+    "source_company_id": "SEC:NVDA",
+    "source_ticker": "NVDA",
+    "target_company_id": "SEC:GOOGL",
+    "target_ticker": "GOOGL",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "rate accelerated or ai computing functionality as part of their internal solutions or platforms, such as alibaba group, alphabet inc., amazon, inc., or amazon, baidu, inc., huawei, and microsoft corporation, or microsoft"
+   },
+   {
+    "source_company_id": "SEC:VRT",
+    "source_ticker": "VRT",
+    "target_company_id": "SEC:MSFT",
+    "target_ticker": "MSFT",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "ith drivers such as adoption of cloud-based data services and ai workloads. examples of companies in this space include microsoft, amazon web services, and google cloud. • colocation: these facilities range in size and o"
+   },
+   {
+    "source_company_id": "SEC:VRT",
+    "source_ticker": "VRT",
+    "target_company_id": "SEC:GOOGL",
+    "target_ticker": "GOOGL",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "d-based data services and ai workloads. examples of companies in this space include microsoft, amazon web services, and google cloud. • colocation: these facilities range in size and offer clients a location where they c"
+   },
+   {
+    "source_company_id": "SEC:VRT",
+    "source_ticker": "VRT",
+    "target_company_id": "SEC:AMZN",
+    "target_ticker": "AMZN",
+    "relation": "CUSTOMER_LINK",
+    "evidence_snippet": "such as adoption of cloud-based data services and ai workloads. examples of companies in this space include microsoft, amazon web services, and google cloud. • colocation: these facilities range in size and offer clients"
+   }
+  ]
+ }
 }
