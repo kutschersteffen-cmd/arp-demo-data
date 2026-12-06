@@ -12,12 +12,11 @@ Agentic-Research-Pipeline-v2. Load it into a database that has the demo pack:
 
 Prints `1200 companies (...)`. A second run changes nothing. The values are provider data (licence `internal_only`).
 
-Enrich the companies (SIC, ISIC Rev 5, GLEIF parents) and store the supply edges that a stored filing confirms:
+Store the supply edges that a stored filing confirms:
 
-    arp db companies enrich --strata arp-demo-data/company-data/strata-msci-world.json \
-        --isic5 arp-demo-data/phase2-sources/03-isic5-cpc3/isic_rev5_structure.csv
+    arp db companies enrich --strata arp-demo-data/company-data/strata-msci-world.json
 
 Prints `<sic> sic, <isic5> isic5, <parents> parents, <edges> edges (<dropped> dropped)`. An edge is stored only when its
-snippet is found in the parsed text of a filing of the supplying company (`arp discover run`, then parsing), so
+snippet is found in the parsed text of a filing of the edge's source company (for `SUPPLIER_FOUNDRY` that is the customer) (`arp discover run`, then parsing), so
 a database without those filings drops all 41. `--sec-submissions <folder>` (SEC `CIK##########.json` files) adds SIC codes
-and `--gleif-rr <csv>` (`child_lei,parent_lei,relationship_type`) adds parents; neither input is in this repo.
+and `--gleif-rr <csv>` (`child_lei,parent_lei,relationship_type`) adds parents; neither input is in this repo. Do not run `--isic5` yet: matching NACE to ISIC by the same digits is wrong for about 15% of classes until the Eurostat correspondence replaces it.
