@@ -1,0 +1,17 @@
+skip other_pack TECH_PEM_ELECTROLYSER TECH_GRID_SWITCHGEAR_UPS REQUIRES_INPUT: the switchgear node belongs to the electrification pack, not imported in this pilot
+skip other_pack TECH_AWE_ELECTROLYSER TECH_GRID_SWITCHGEAR_UPS REQUIRES_INPUT: the switchgear node belongs to the electrification pack, not imported in this pilot
+skip no_quote TECH_SOEC_ELECTROLYSER MAT_SCANDIUM REQUIRES_INPUT: JRC132889 lists scandium only as a potential material for SO electrolysers, not a required input
+skip no_quote TECH_H2_MEMBRANES_CATALYSTS MAT_PFSA_MEMBRANE REQUIRES_INPUT: IRENA says PEM cells use a PFSA membrane; no quote says PFSA is an input to the membrane technology node
+skip no_quote TECH_H2_COMPRESSORS_BOP TECH_GREEN_H2_PRODUCTION FEEDS_INTO: no free source quoted says hydrogen production uses these compressors; the node is not imported
+skip no_home TECH_GREEN_H2_PRODUCTION MAT_ULTRAPURE_WATER REQUIRES_INPUT: INPUT_TO does not connect a material to an activity
+skip no_home TECH_GREEN_H2_PRODUCTION NACE_06.20 SUBSTITUTES: edges to NACE classes have no home in the theme graph
+skip no_home TECH_PEM_ELECTROLYSER RISK_IRIDIUM_PGM_CEILING EXPOSED_TO: the theme graph has no risk node kind
+skip no_home TECH_H2_MEMBRANES_CATALYSTS RISK_EU_REACH_PFAS EXPOSED_TO: the theme graph has no risk node kind
+skip no_home TECH_AWE_ELECTROLYSER RISK_CHINA_OVERCAPACITY_TARIFFS EXPOSED_TO: the theme graph has no risk node kind
+skip no_home TECH_GREEN_H2_PRODUCTION RISK_US_IRA_45V_45X EXPOSED_TO: the theme graph has no risk node kind
+nodes 11
+edges 9
+skipped 11: no_home 6, no_quote 3, other_pack 2
+bom lines 7 in 2 boms
+quotes verified 19
+dropped 20 weights, 6 EU Taxonomy codes, 12 reference players, 5 risks, 2 STRATA BoMs

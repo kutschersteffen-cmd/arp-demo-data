@@ -1,0 +1,129 @@
+{
+ "format": "arp-bom/1",
+ "boms": [
+  {
+   "product": "PEM water electrolyser",
+   "label": "PEM water electrolyser system",
+   "lines": [
+    {
+     "kind": "capex",
+     "component": null,
+     "low": 1500,
+     "central": 2000,
+     "high": 2500,
+     "unit": "USD2022/kW",
+     "year": 2022,
+     "note": "installed capital cost, 2022 dollars",
+     "source": {
+      "title": "US DOE Hydrogen Program Record 24005 (2024-05-20), Clean Hydrogen Production Cost Scenarios with PEM Electrolyzer Technology",
+      "url": "https://www.hydrogen.energy.gov/docs/hydrogenprogramlibraries/pdfs/24005-clean-hydrogen-production-cost-pem-electrolyzer.pdf",
+      "page": 3,
+      "quote": "an installed electrolyzer capital cost of $2,000/kW, while the ranges reflect a cost spread relative to installed capital costs of $1,500/kW (low) and $2,500/kW (high)"
+     }
+    },
+    {
+     "kind": "capex",
+     "component": null,
+     "low": 700,
+     "central": null,
+     "high": 1400,
+     "unit": "USD/kW",
+     "year": 2020,
+     "note": "PEM column of IRENA's table, entire system, minimum 10 MW",
+     "source": {
+      "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+      "page": 65,
+      "quote": "Capital Costs (system) 700-1400 USD/kW minimum 10 MW"
+     }
+    },
+    {
+     "kind": "material",
+     "component": "Iridium",
+     "low": 1,
+     "central": null,
+     "high": 2.5,
+     "unit": "kg/MW",
+     "year": 2020,
+     "note": "source gives g/kW, which equals kg/MW",
+     "source": {
+      "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+      "page": 68,
+      "quote": "Iridium use is currently about 1-2.5 g/kW."
+     }
+    },
+    {
+     "kind": "material",
+     "component": "Platinum",
+     "low": null,
+     "central": 1,
+     "high": null,
+     "unit": "kg/MW",
+     "year": 2020,
+     "note": "source gives g/kW, which equals kg/MW",
+     "source": {
+      "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+      "page": 68,
+      "quote": "Platinum use is currently about 1 g/kW (FCH JU, 2019)."
+     }
+    },
+    {
+     "kind": "cost_share",
+     "component": "stack",
+     "low": 40,
+     "central": null,
+     "high": 50,
+     "unit": "% of system cost",
+     "year": 2020,
+     "note": "the source states it for alkaline and PEM",
+     "source": {
+      "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+      "page": 51,
+      "quote": "the main contributor to system costs is still the stack, which represents 40%-50% of the total, for both alkaline and PEM electrolysers."
+     }
+    },
+    {
+     "kind": "cost_share",
+     "component": "balance of plant",
+     "low": 50,
+     "central": null,
+     "high": 60,
+     "unit": "% of system cost",
+     "year": 2020,
+     "note": "balance of plant and peripherals",
+     "source": {
+      "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+      "page": 51,
+      "quote": "The scope is all the balance of plant components and peripherals responsible for operating the electrolyser, but excluding any component responsible for further gas compression and storage. The major components for the balance of plant cost models typically include rectifier, water purification unit, hydrogen gas processing (compression and storage) and cooling components. These items can constitute 50%-60% of the total cost."
+     }
+    }
+   ]
+  },
+  {
+   "product": "Alkaline water electrolyser",
+   "label": "Alkaline water electrolyser system",
+   "lines": [
+    {
+     "kind": "cost_share",
+     "component": "stack",
+     "low": 40,
+     "central": null,
+     "high": 50,
+     "unit": "% of system cost",
+     "year": 2020,
+     "note": "the source states it for alkaline and PEM",
+     "source": {
+      "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+      "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+      "page": 51,
+      "quote": "the main contributor to system costs is still the stack, which represents 40%-50% of the total, for both alkaline and PEM electrolysers."
+     }
+    }
+   ]
+  }
+ ]
+}
