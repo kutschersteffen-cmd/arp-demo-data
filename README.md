@@ -4,6 +4,13 @@ The prepared demo database of ARPv2 (Agentic-Research-Pipeline-v2) as one packag
 plain `git clone` brings it (no Git LFS, no release download). Built on 2026-11-29 from v2 PR #181 (commit 363833b); what it holds and how
 it was built: `demo-data/prep/README.md` in the v2 repo.
 
+Since 2026-12-06 the package also holds the **stored document index** of the ten showcase companies (RWE, E.ON, Engie,
+BASF, thyssenkrupp, Heidelberg Materials, NextEra, Duke Energy, Dow, Nucor): 19 documents cut into 53,132 chunks
+(`document_sections`, `document_chunks`) with one MiniLM vector each (`chunk_embeddings`, model key `minilm`), all in
+Postgres. A live extraction on one of these reports therefore skips parsing and indexing and goes straight to
+retrieval and the model. The vectors are MiniLM only (384 dimensions, computed locally); no gateway embeddings are
+stored. Check it after the import: `python -m arp documents index --company RWE` must print `1 unchanged`.
+
 The package also carries the lean Pyodide tarball `pyodide-0.29.3-arp.tar.bz2`, so the Python sandbox works without a
 second download.
 
