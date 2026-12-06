@@ -1,0 +1,543 @@
+{
+ "format": "arp-theme-graph/1",
+ "nodes": [
+  {
+   "node_id": "MAT_GREEN_H2",
+   "kind": "InputMaterial",
+   "name": "Green hydrogen",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "HS",
+     "code": "2804.10"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 8,
+     "quote": "hydrogen needs to be low carbon from the outset and ultimately green (produced by electrolysis of water using renewable electricity)"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "MAT_IRIDIUM",
+   "kind": "InputMaterial",
+   "name": "Iridium",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "HS",
+     "code": "7110.41"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 68,
+     "quote": "Iridium use is currently about 1-2.5 g/kW."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "MAT_NICKEL",
+   "kind": "InputMaterial",
+   "name": "Nickel",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "HS",
+     "code": "7502"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 33,
+     "quote": "robust ZrO2 based diaphragms and nickel (Ni) coated stainless-steel for the electrodes"
+    },
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "Nickel, manganese, chromium and iron are common materials for all electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "MAT_PLATINUM",
+   "kind": "InputMaterial",
+   "name": "Platinum",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "HS",
+     "code": "7110.11"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 68,
+     "quote": "Platinum use is currently about 1 g/kW (FCH JU, 2019)."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "MAT_TITANIUM",
+   "kind": "InputMaterial",
+   "name": "Titanium",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "HS",
+     "code": "8108"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "MAT_YTTRIUM",
+   "kind": "InputMaterial",
+   "name": "Yttrium",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "HS",
+     "code": "2846.90"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "TECH_AWE_ELECTROLYSER",
+   "kind": "ProductTechnology",
+   "name": "Alkaline water electrolyser",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "NACE",
+     "code": "28.99"
+    },
+    {
+     "scheme": "HS",
+     "code": "8543.30"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 33,
+     "quote": "robust ZrO2 based diaphragms and nickel (Ni) coated stainless-steel for the electrodes"
+    },
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "Nickel, manganese, chromium and iron are common materials for all electrolysers."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 31,
+     "quote": "Alkaline and polymer electrolyte membrane (PEM) are already commercial, while anion exchange membrane (AEM) and solid oxide, now at lab scale, promise a major step forward"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "TECH_GREEN_H2_PRODUCTION",
+   "kind": "BusinessActivity",
+   "name": "Green hydrogen production",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "NACE",
+     "code": "20.11"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 31,
+     "quote": "Alkaline and polymer electrolyte membrane (PEM) are already commercial, while anion exchange membrane (AEM) and solid oxide, now at lab scale, promise a major step forward"
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 8,
+     "quote": "hydrogen needs to be low carbon from the outset and ultimately green (produced by electrolysis of water using renewable electricity)"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "TECH_H2_MEMBRANES_CATALYSTS",
+   "kind": "ProductTechnology",
+   "name": "Electrolyser membranes and catalyst-coated membranes",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "NACE",
+     "code": "20.16"
+    },
+    {
+     "scheme": "HS",
+     "code": "3920.99"
+    },
+    {
+     "scheme": "HS",
+     "code": "3815.12"
+    }
+   ],
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 51,
+     "quote": "This is the core of the electrolyser where the main electrochemical process takes place. This includes the catalyst coated membrane where the catalyst layers are coated directly as electrodes onto the membrane for the PEM type"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "TECH_PEM_ELECTROLYSER",
+   "kind": "ProductTechnology",
+   "name": "PEM water electrolyser",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "NACE",
+     "code": "28.99"
+    },
+    {
+     "scheme": "HS",
+     "code": "8543.30"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 68,
+     "quote": "Iridium use is currently about 1-2.5 g/kW."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 68,
+     "quote": "Platinum use is currently about 1 g/kW (FCH JU, 2019)."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 51,
+     "quote": "This is the core of the electrolyser where the main electrochemical process takes place. This includes the catalyst coated membrane where the catalyst layers are coated directly as electrodes onto the membrane for the PEM type"
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 31,
+     "quote": "Alkaline and polymer electrolyte membrane (PEM) are already commercial, while anion exchange membrane (AEM) and solid oxide, now at lab scale, promise a major step forward"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "node_id": "TECH_SOEC_ELECTROLYSER",
+   "kind": "ProductTechnology",
+   "name": "Solid oxide electrolyser",
+   "definition": "",
+   "industry_codes": [
+    {
+     "scheme": "NACE",
+     "code": "28.99"
+    },
+    {
+     "scheme": "HS",
+     "code": "8543.30"
+    }
+   ],
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  }
+ ],
+ "edges": [
+  {
+   "relation": "INPUT_TO",
+   "from_node_id": "MAT_IRIDIUM",
+   "to_node_id": "TECH_PEM_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 68,
+     "quote": "Iridium use is currently about 1-2.5 g/kW."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "INPUT_TO",
+   "from_node_id": "MAT_PLATINUM",
+   "to_node_id": "TECH_PEM_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    },
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 68,
+     "quote": "Platinum use is currently about 1 g/kW (FCH JU, 2019)."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "INPUT_TO",
+   "from_node_id": "MAT_TITANIUM",
+   "to_node_id": "TECH_PEM_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "COMPONENT_OF",
+   "from_node_id": "TECH_H2_MEMBRANES_CATALYSTS",
+   "to_node_id": "TECH_PEM_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 51,
+     "quote": "This is the core of the electrolyser where the main electrochemical process takes place. This includes the catalyst coated membrane where the catalyst layers are coated directly as electrodes onto the membrane for the PEM type"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "INPUT_TO",
+   "from_node_id": "MAT_NICKEL",
+   "to_node_id": "TECH_AWE_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 33,
+     "quote": "robust ZrO2 based diaphragms and nickel (Ni) coated stainless-steel for the electrodes"
+    },
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "Nickel, manganese, chromium and iron are common materials for all electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "INPUT_TO",
+   "from_node_id": "MAT_YTTRIUM",
+   "to_node_id": "TECH_SOEC_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "JRC (2023), Supply chain analysis and material demand forecast in strategic technologies and sectors in the EU – A foresight study, EUR 31437 EN",
+     "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC132889/JRC132889_01.pdf",
+     "page": 38,
+     "quote": "there are key materials for a particular technology, such as platinum group metals (mainly iridium and platinum), titanium for PEM electrolysers, as well as yttrium and other REEs for SO electrolysers."
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "USES_TECHNOLOGY",
+   "from_node_id": "TECH_GREEN_H2_PRODUCTION",
+   "to_node_id": "TECH_PEM_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 31,
+     "quote": "Alkaline and polymer electrolyte membrane (PEM) are already commercial, while anion exchange membrane (AEM) and solid oxide, now at lab scale, promise a major step forward"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "USES_TECHNOLOGY",
+   "from_node_id": "TECH_GREEN_H2_PRODUCTION",
+   "to_node_id": "TECH_AWE_ELECTROLYSER",
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 31,
+     "quote": "Alkaline and polymer electrolyte membrane (PEM) are already commercial, while anion exchange membrane (AEM) and solid oxide, now at lab scale, promise a major step forward"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  },
+  {
+   "relation": "PRODUCES",
+   "from_node_id": "TECH_GREEN_H2_PRODUCTION",
+   "to_node_id": "MAT_GREEN_H2",
+   "sources": [
+    {
+     "title": "IRENA (2020), Green hydrogen cost reduction: Scaling up electrolysers to meet the 1.5°C climate goal",
+     "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf",
+     "page": 8,
+     "quote": "hydrogen needs to be low carbon from the outset and ultimately green (produced by electrolysis of water using renewable electricity)"
+    }
+   ],
+   "proposer": {
+    "kind": "user",
+    "id": "strata-pilot"
+   },
+   "methodology_version": "strata-pilot-1"
+  }
+ ],
+ "entries": []
+}
