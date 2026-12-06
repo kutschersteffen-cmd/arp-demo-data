@@ -59091,14 +59091,6 @@
     "evidence_snippet": "u.s. and latin america. we utilize foundries, such as taiwan semiconductor manufacturing company limited, or tsmc, and samsung electronics co., ltd., or samsung, to produce our semiconductor wafers. we purchase memory fr"
    },
    {
-    "source_company_id": "SEC:SONY",
-    "source_ticker": "SONY",
-    "target_company_id": "SEC:TSM",
-    "target_ticker": "TSM",
-    "relation": "SUPPLIER_FOUNDRY",
-    "evidence_snippet": "d to the fourth mid-range plan. additionally, in may 2026, sss and taiwan semiconductor manufacturing company limited (“tsmc”) entered into a non-binding memorandum of understanding to pursue a strategic partnership for "
-   },
-   {
     "source_company_id": "SEC:AMD",
     "source_ticker": "AMD",
     "target_company_id": null,
@@ -59139,22 +59131,6 @@
     "evidence_snippet": "ices and hydrogen fuel deliveries being delivered over a longer period of time. ​ for the year ended december 31, 2025, walmart, inc. (“walmart”), accounted for 24.2% of our total consolidated revenues, which included a "
    },
    {
-    "source_company_id": "SEC:AMD",
-    "source_ticker": "AMD",
-    "target_company_id": "SEC:MSFT",
-    "target_ticker": "MSFT",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "ences with local ai. in 2025, we launched amd ryzen ai 300 series processors featuring a next generation npu supporting microsoft copilot+ pcs, our latest “zen 5” architecture and our amd rdna™ 3.5 graphics architecture."
-   },
-   {
-    "source_company_id": "SEC:NVDA",
-    "source_ticker": "NVDA",
-    "target_company_id": "SEC:MSFT",
-    "target_ticker": "MSFT",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "nternal solutions or platforms, such as alibaba group, alphabet inc., amazon, inc., or amazon, baidu, inc., huawei, and microsoft corporation, or microsoft; • suppliers of arm-based cpus and companies that incorporate ha"
-   },
-   {
     "source_company_id": "SEC:KLAC",
     "source_ticker": "KLAC",
     "target_company_id": "SEC:TSM",
@@ -59179,36 +59155,12 @@
     "evidence_snippet": "ow being gradually introduced to the installed base of our customers . in november 2025, we were honored to receive the tsmc supplier ‘excellence in green manufacturing’ award, for this and other product energy- efficien"
    },
    {
-    "source_company_id": "SEC:NVDA",
-    "source_ticker": "NVDA",
-    "target_company_id": "SEC:AMZN",
-    "target_ticker": "AMZN",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "d or ai computing functionality as part of their internal solutions or platforms, such as alibaba group, alphabet inc., amazon, inc., or amazon, baidu, inc., huawei, and microsoft corporation, or microsoft; • suppliers o"
-   },
-   {
     "source_company_id": "SEC:FSLR",
     "source_ticker": "FSLR",
     "target_company_id": "SEC:NEE",
     "target_ticker": "NEE",
     "relation": "CUSTOMER_LINK",
     "evidence_snippet": "jority of our solar modules to customers with projects in the united states. during 2025, silicon ranch corporation and nextera energy each accounted for 10% or more of our modules business net sales. for more informatio"
-   },
-   {
-    "source_company_id": "SEC:CEG",
-    "source_ticker": "CEG",
-    "target_company_id": "SEC:GOOGL",
-    "target_ticker": "GOOGL",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "espread adoption of ai technologies and large-scale infrastructure investments by major hyperscalers such as microsoft, google, meta, and amazon. this growth is creating unprecedented demand for reliable, around-the-cloc"
-   },
-   {
-    "source_company_id": "SEC:CEG",
-    "source_ticker": "CEG",
-    "target_company_id": "SEC:AMZN",
-    "target_ticker": "AMZN",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "f ai technologies and large-scale infrastructure investments by major hyperscalers such as microsoft, google, meta, and amazon. this growth is creating unprecedented demand for reliable, around-the-clock electricity in t"
    },
    {
     "source_company_id": "SEC:LRCX",
@@ -59241,38 +59193,6 @@
     "target_ticker": "MU",
     "relation": "CUSTOMER_LINK",
     "evidence_snippet": "our most significant customers during the fiscal years ending june 28, 2026, june 29, 2025, and june 30, 2024 included micron technology, inc., samsung electronics company, ltd., sk hynix inc., and taiwan semiconductor m"
-   },
-   {
-    "source_company_id": "SEC:NVDA",
-    "source_ticker": "NVDA",
-    "target_company_id": "SEC:GOOGL",
-    "target_ticker": "GOOGL",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "rate accelerated or ai computing functionality as part of their internal solutions or platforms, such as alibaba group, alphabet inc., amazon, inc., or amazon, baidu, inc., huawei, and microsoft corporation, or microsoft"
-   },
-   {
-    "source_company_id": "SEC:VRT",
-    "source_ticker": "VRT",
-    "target_company_id": "SEC:MSFT",
-    "target_ticker": "MSFT",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "ith drivers such as adoption of cloud-based data services and ai workloads. examples of companies in this space include microsoft, amazon web services, and google cloud. • colocation: these facilities range in size and o"
-   },
-   {
-    "source_company_id": "SEC:VRT",
-    "source_ticker": "VRT",
-    "target_company_id": "SEC:GOOGL",
-    "target_ticker": "GOOGL",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "d-based data services and ai workloads. examples of companies in this space include microsoft, amazon web services, and google cloud. • colocation: these facilities range in size and offer clients a location where they c"
-   },
-   {
-    "source_company_id": "SEC:VRT",
-    "source_ticker": "VRT",
-    "target_company_id": "SEC:AMZN",
-    "target_ticker": "AMZN",
-    "relation": "CUSTOMER_LINK",
-    "evidence_snippet": "such as adoption of cloud-based data services and ai workloads. examples of companies in this space include microsoft, amazon web services, and google cloud. • colocation: these facilities range in size and offer clients"
    }
   ]
  }
