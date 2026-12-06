@@ -9,6 +9,13 @@ figures are not included. `report.txt` lists the 11 STRATA edges that were left 
 - `theme-graph.json`: 11 nodes and 9 edges, `arp-theme-graph/1`.
 - `bom.json`: 2 bills of materials with 7 lines, `arp-bom/1`.
 
+Regenerate (needs the STRATA pack, the curation file and the page texts from the spec's `assets/strata-pilot/` folder; see
+`python backend/scripts/strata_theme_export.py --help`):
+
+```
+python backend/scripts/strata_theme_export.py --pack <pack.json> --curation <electrolyser-curation.json> --crosswalk backend/arp/research/standards_mapping/reference/eurostat_nace2_nace21.csv --texts <texts-dir> --out-dir strata-pilot/electrolysers
+```
+
 Load into a draft taxonomy version (everything arrives as `proposed`, review through the theme graph API):
 
 ```
@@ -16,3 +23,5 @@ arp theme-graph import <taxonomy_id> <version> strata-pilot/electrolysers/theme-
 arp bom import <taxonomy_id> <version> strata-pilot/electrolysers/bom.json
 arp bom show <taxonomy_id> <version> "PEM water electrolyser"
 ```
+
+`arp bom` exists only once slice 2 of the pilot (the BoM store, Alembic 0015) is on main; until then import just the theme graph.
