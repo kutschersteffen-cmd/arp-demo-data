@@ -2,7 +2,8 @@
 
 The prepared demo database of ARPv2 (Agentic-Research-Pipeline-v2) as one package, split into parts under 95 MB so a
 plain `git clone` brings it (no Git LFS, no release download). Built on 2026-11-29 from v2 PR #181 (commit 363833b); what it holds and how
-it was built: `demo-data/prep/README.md` in the v2 repo.
+it was built: `demo-data/prep/README.md` in the v2 repo. Theme Radar added on 2026-12-07: one emerging-themes scan
+(run `emerging_themes_fb3c63718dc3`, 519 signal items, 13 themes on the radar), made on 2026-12-01 from v2 PR #204.
 
 The package also carries the lean Pyodide tarball `pyodide-0.29.3-arp.tar.bz2`, so the Python sandbox works without a
 second download.
@@ -17,7 +18,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (253 MB, 3 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (261 MB, 3 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
