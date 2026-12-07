@@ -16,6 +16,8 @@ Since 2026-12-07 it also holds three **Theme Radar scans** (weeks 2026-W46 to 20
 `topic_lineage` and `topic_candidates` documents. R&D Lab then shows 37 themes on the radar and the momentum chart.
 They were taken from the pack on branch `claude/project-thread-uqr9a6` and added to this one; nothing else changed.
 
+Since 2026-12-07 the 37 radar themes carry readable names ("Digital-asset and stablecoin regulation" instead of the clustering's top terms "digital, asset, digital asset"). Only the `representative_label` text of the clusters in the `topic_periods` documents changed (42 replacements); counts, scores and ids are untouched.
+
 The package also carries the lean Pyodide tarball `pyodide-0.29.3-arp.tar.bz2`, so the Python sandbox works without a
 second download.
 
@@ -29,7 +31,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (360 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (358 MB, 4 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
