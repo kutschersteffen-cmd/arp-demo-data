@@ -24,3 +24,12 @@ Sources and licences:
 Note: shares are export shares, not production shares. Processing hubs and re-exports show up (example:
 HS 2846.10 cerium compounds, 2024: Japan 38.3 %, France 24.4 %, China 13.5 % of export value), so mining
 and refining questions use material_production, and trade questions use the BACI tables.
+
+## company_segments.csv (segments, products, countries per company)
+
+Made with the v2 XBRL pipeline, no LLM: `arp xbrl fetch --universe <MSCI World SEC filers> --market sec`, then
+`lab/world-graph/export_segments.py` in arp-lab. 719 MSCI World companies with an SEC CIK (481 US, 238 non-US filing
+20-F or 40-F): 614 fetched, 518 with revenue rows, 411 with business segments, 328 with product lines, 344 with
+revenue by country or region. 4,497 rows: revenue of the latest fiscal year per company and axis, share within the
+axis, and whether the parts add up to the reported total. company_id is the ISIN. Source: SEC EDGAR (public domain).
+EU companies without an SEC filing come from ESEF later (filings.xbrl.org is not reachable from the cloud).
