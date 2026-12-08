@@ -1,0 +1,230 @@
+iso3,name,baci_code
+ABW,Aruba,533
+AFG,Afghanistan,4
+AGO,Angola,24
+AIA,Anguilla,660
+ALB,Albania,8
+AND,Andorra,20
+ARE,United Arab Emirates,784
+ARG,Argentina,32
+ARM,Armenia,51
+ASM,American Samoa,16
+ATF,Fr. South Antarctic Terr.,260
+ATG,Antigua and Barbuda,28
+AUS,Australia,36
+AUT,Austria,40
+AZE,Azerbaijan,31
+BDI,Burundi,108
+BEL,Belgium,56
+BEN,Benin,204
+BES,Bonaire,535
+BFA,Burkina Faso,854
+BGD,Bangladesh,50
+BGR,Bulgaria,100
+BHR,Bahrain,48
+BHS,Bahamas,44
+BIH,Bosnia Herzegovina,70
+BLM,Saint BarthÃ©lemy,652
+BLR,Belarus,112
+BLZ,Belize,84
+BMU,Bermuda,60
+BOL,Bolivia (Plurinational State of),68
+BRA,Brazil,76
+BRB,Barbados,52
+BRN,Brunei Darussalam,96
+BTN,Bhutan,64
+BWA,Botswana,72
+CAF,Central African Rep.,140
+CAN,Canada,124
+CCK,Cocos Isds,166
+CHE,Switzerland,757
+CHL,Chile,152
+CHN,China,156
+CIV,CÃ´te d'Ivoire,384
+CMR,Cameroon,120
+COD,Dem. Rep. of the Congo,180
+COG,Congo,178
+COK,Cook Isds,184
+COL,Colombia,170
+COM,Comoros,174
+CPV,Cabo Verde,132
+CRI,Costa Rica,188
+CUB,Cuba,192
+CUW,CuraÃ§ao,531
+CXR,Christmas Isds,162
+CYM,Cayman Isds,136
+CYP,Cyprus,196
+CZE,Czechia,203
+DEU,Germany,276
+DJI,Djibouti,262
+DMA,Dominica,212
+DNK,Denmark,208
+DOM,Dominican Rep.,214
+DZA,Algeria,12
+ECU,Ecuador,218
+EGY,Egypt,818
+ERI,Eritrea,232
+ESP,Spain,724
+EST,Estonia,233
+ETH,Ethiopia,231
+FIN,Finland,246
+FJI,Fiji,242
+FLK,Falkland Isds (Malvinas),238
+FRA,France,251
+FSM,FS Micronesia,583
+GAB,Gabon,266
+GBR,United Kingdom,826
+GEO,Georgia,268
+GHA,Ghana,288
+GIB,Gibraltar,292
+GIN,Guinea,324
+GMB,Gambia,270
+GNB,Guinea-Bissau,624
+GNQ,Equatorial Guinea,226
+GRC,Greece,300
+GRD,Grenada,308
+GRL,Greenland,304
+GTM,Guatemala,320
+GUM,Guam,316
+GUY,Guyana,328
+HKG,"China, Hong Kong SAR",344
+HND,Honduras,340
+HRV,Croatia,191
+HTI,Haiti,332
+HUN,Hungary,348
+IDN,Indonesia,360
+IND,India,699
+IOT,Br. Indian Ocean Terr.,86
+IRL,Ireland,372
+IRN,Iran,364
+IRQ,Iraq,368
+ISL,Iceland,352
+ISR,Israel,376
+ITA,Italy,380
+JAM,Jamaica,388
+JOR,Jordan,400
+JPN,Japan,392
+KAZ,Kazakhstan,398
+KEN,Kenya,404
+KGZ,Kyrgyzstan,417
+KHM,Cambodia,116
+KIR,Kiribati,296
+KNA,Saint Kitts and Nevis,659
+KOR,Rep. of Korea,410
+KWT,Kuwait,414
+LAO,Lao People's Dem. Rep.,418
+LBN,Lebanon,422
+LBR,Liberia,430
+LBY,Libya,434
+LCA,Saint Lucia,662
+LKA,Sri Lanka,144
+LSO,Lesotho,426
+LTU,Lithuania,440
+LUX,Luxembourg,442
+LVA,Latvia,428
+MAC,"China, Macao SAR",446
+MAR,Morocco,504
+MDA,Rep. of Moldova,498
+MDG,Madagascar,450
+MDV,Maldives,462
+MEX,Mexico,484
+MHL,Marshall Isds,584
+MKD,North Macedonia,807
+MLI,Mali,466
+MLT,Malta,470
+MMR,Myanmar,104
+MNE,Montenegro,499
+MNG,Mongolia,496
+MNP,N. Mariana Isds,580
+MOZ,Mozambique,508
+MRT,Mauritania,478
+MSR,Montserrat,500
+MUS,Mauritius,480
+MWI,Malawi,454
+MYS,Malaysia,458
+MYT,Mayotte (Overseas France),175
+NAM,Namibia,516
+NCL,New Caledonia,540
+NER,Niger,562
+NFK,Norfolk Isds,574
+NGA,Nigeria,566
+NIC,Nicaragua,558
+NIU,Niue,570
+NLD,Netherlands,528
+NOR,Norway,579
+NPL,Nepal,524
+NRU,Nauru,520
+NZL,New Zealand,554
+OMN,Oman,512
+PAK,Pakistan,586
+PAN,Panama,591
+PCN,Pitcairn,612
+PER,Peru,604
+PHL,Philippines,608
+PLW,Palau,585
+PNG,Papua New Guinea,598
+POL,Poland,616
+PRK,Dem. People's Rep. of Korea,408
+PRT,Portugal,620
+PRY,Paraguay,600
+PSE,State of Palestine,275
+PUS,US Misc. Pacific Isds,849
+PYF,French Polynesia,258
+QAT,Qatar,634
+R20,"Europe EFTA, nes",697
+ROU,Romania,642
+RUS,Russian Federation,643
+RWA,Rwanda,646
+SAU,Saudi Arabia,682
+SDN,Sudan,729
+SEN,Senegal,686
+SGP,Singapore,702
+SHN,Saint Helena,654
+SLB,Solomon Isds,90
+SLE,Sierra Leone,694
+SLV,El Salvador,222
+SMR,San Marino,674
+SOM,Somalia,706
+SPM,Saint Pierre and Miquelon,666
+SRB,Serbia,688
+SSD,South Sudan,728
+STP,Sao Tome and Principe,678
+SUR,Suriname,740
+SVK,Slovakia,703
+SVN,Slovenia,705
+SWE,Sweden,752
+SWZ,Eswatini,748
+SXM,Saint Maarten,534
+SYC,Seychelles,690
+SYR,Syria,760
+TCA,Turks and Caicos Isds,796
+TCD,Chad,148
+TGO,Togo,768
+THA,Thailand,764
+TJK,Tajikistan,762
+TKL,Tokelau,772
+TKM,Turkmenistan,795
+TLS,Timor-Leste,626
+TON,Tonga,776
+TTO,Trinidad and Tobago,780
+TUN,Tunisia,788
+TUR,TÃ¼rkiye,792
+TUV,Tuvalu,798
+TWN,Taiwan,490
+TZA,United Rep. of Tanzania,834
+UGA,Uganda,800
+UKR,Ukraine,804
+URY,Uruguay,858
+USA,USA,842
+UZB,Uzbekistan,860
+VCT,Saint Vincent and the Grenadines,670
+VEN,Venezuela,862
+VGB,Br. Virgin Isds,92
+VNM,Viet Nam,704
+VUT,Vanuatu,548
+WLF,Wallis and Futuna Isds,876
+WSM,Samoa,882
+YEM,Yemen,887
+ZAF,South Africa,710
+ZMB,Zambia,894
+ZWE,Zimbabwe,716
