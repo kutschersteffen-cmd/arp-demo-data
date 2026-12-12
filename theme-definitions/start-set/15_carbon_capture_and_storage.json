@@ -1,0 +1,306 @@
+{
+  "theme_id": "theme_start_15",
+  "name": "Carbon Capture and Storage",
+  "description": "Companies that capture CO2 at industrial plants or from the air, transport it, and store it permanently underground.",
+  "activities": [
+    {
+      "activity_id": "act_carbon_capture_and_stora_1",
+      "name": "Industrial carbon capture",
+      "in_scope_description": "Building and supplying plants that capture CO2 from industrial and power installations, such as cement, steel, chemicals or waste-to-energy plants, for transport and storage.",
+      "out_of_scope_description": "Capture used for enhanced oil recovery, emission offsets without capture, and natural carbon sinks.",
+      "seed_keywords": [
+        "carbon capture",
+        "CO2 capture",
+        "carbon capture plant",
+        "post-combustion capture",
+        "point-source capture",
+        "carbon capture and storage"
+      ],
+      "contextual_keywords": [
+        "cement",
+        "Mt",
+        "plant",
+        "CCS"
+      ],
+      "exclusion_keywords": [
+        "enhanced oil recovery"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)",
+        "Chemicals nec"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "It consists of the capture of CO2 from industrial installations, its transport to a storage site and its injection into a suitable underground geological formation for the purposes of permanent storage.",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Recital 38",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "It consists of the capture of CO2 from industrial installations, its transport to a storage site and its injection into a suitable underground geological formation for the purposes of permanent storage.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Recital 38"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.29",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "E39.00",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_carbon_capture_and_stora_2",
+      "name": "CO2 transport",
+      "in_scope_description": "Building and operating pipelines, ships and terminals that move captured CO2 from emitters to storage sites.",
+      "out_of_scope_description": "Transport of natural gas or oil, and CO2 for food and drinks.",
+      "seed_keywords": [
+        "CO2 pipeline",
+        "CO2 pipelines",
+        "CO2 shipping",
+        "CO2 transport",
+        "CO2 carrier"
+      ],
+      "contextual_keywords": [
+        "storage",
+        "captured",
+        "terminal"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Transport via pipelines",
+        "Sea and coastal water transport"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Construction and operation of CO2 pipelines and retrofit of gas networks where the main purpose is the integration of captured CO2",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 5.11, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction and operation of CO2 pipelines and retrofit of gas networks where the main purpose is the integration of captured CO2",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 5.11, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "F42.21",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "H49.50",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_carbon_capture_and_stora_3",
+      "name": "Geological CO2 storage",
+      "in_scope_description": "Developing and operating sites that inject captured CO2 into depleted fields or saline aquifers for permanent storage, including storage licences and injection wells.",
+      "out_of_scope_description": "Storage of CO2 for enhanced oil recovery, and temporary storage tanks.",
+      "seed_keywords": [
+        "CO2 storage",
+        "geological CO2 storage",
+        "geological storage",
+        "saline aquifer",
+        "CO2 storage site",
+        "carbon dioxide storage"
+      ],
+      "contextual_keywords": [
+        "injection",
+        "licence",
+        "Mt",
+        "captured"
+      ],
+      "exclusion_keywords": [
+        "enhanced oil recovery"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Extraction of natural gas and services related to natural gas extraction, excluding surveying"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Permanent storage of captured CO2 in appropriate underground geological formations.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 5.12, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Permanent storage of captured CO2 in appropriate underground geological formations.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 5.12, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "E39.00",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_carbon_capture_and_stora_4",
+      "name": "Direct air capture",
+      "in_scope_description": "Building and operating machines that take CO2 directly out of ambient air for permanent storage, and selling the resulting carbon removal credits.",
+      "out_of_scope_description": "Point-source capture (covered above), and tree planting or other nature-based removals.",
+      "seed_keywords": [
+        "direct air capture",
+        "direct air carbon capture",
+        "carbon removal plant"
+      ],
+      "contextual_keywords": [
+        "CO2",
+        "tonnes",
+        "storage",
+        "credits"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Research, development and innovation for direct air capture of CO2",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 9.2, title",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Research, development and innovation for direct air capture of CO2",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 9.2, title"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.29",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Capture equipment and projects, CO2 pipelines and shipping, permanent geological storage, and direct air capture. Use of CO2 in enhanced oil recovery is out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

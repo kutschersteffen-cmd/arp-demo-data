@@ -1,0 +1,241 @@
+{
+  "theme_id": "theme_start_04",
+  "name": "Lithium-ion batteries",
+  "description": "Companies that make lithium-ion battery cells, packs and the active materials inside them for electric vehicles and energy storage.",
+  "activities": [
+    {
+      "activity_id": "act_lithium_ion_batteries_1",
+      "name": "Battery cell manufacturing",
+      "in_scope_description": "Manufacture of rechargeable lithium-ion battery cells (for example LFP or NMC chemistries) in cell factories, including gigafactory construction and capacity expansions for vehicles and storage.",
+      "out_of_scope_description": "Primary non-rechargeable batteries, lead-acid batteries, and resale of cells made by others.",
+      "seed_keywords": [
+        "lithium-ion battery",
+        "lithium-ion batteries",
+        "battery cell",
+        "battery cells",
+        "gigafactory",
+        "gigafactories",
+        "LFP battery",
+        "NMC battery"
+      ],
+      "contextual_keywords": [
+        "GWh",
+        "electric vehicle",
+        "EV",
+        "factory",
+        "cell"
+      ],
+      "exclusion_keywords": [
+        "lead-acid"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture of rechargeable batteries, battery packs and accumulators for transport, stationary and off-grid energy storage and other industrial applications.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.4, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture of rechargeable batteries, battery packs and accumulators for transport, stationary and off-grid energy storage and other industrial applications.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.4, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.20",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_lithium_ion_batteries_2",
+      "name": "Battery cell materials",
+      "in_scope_description": "Manufacture of the active and passive materials inside lithium-ion cells: cathode active material and its precursors, anode material, electrolyte and separator, sold to cell makers.",
+      "out_of_scope_description": "Mining and refining of the raw lithium, nickel, cobalt and graphite (see Critical minerals processing), and general chemicals.",
+      "seed_keywords": [
+        "cathode active material",
+        "cathode materials",
+        "anode material",
+        "anode materials",
+        "battery separator",
+        "precursor cathode active material",
+        "battery electrolyte"
+      ],
+      "contextual_keywords": [
+        "lithium-ion",
+        "battery",
+        "GWh",
+        "cell"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Chemicals nec"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture of respective components (battery active materials, battery cells, casings and electronic components).",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.4, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture of respective components (battery active materials, battery cells, casings and electronic components).",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.4, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C20.13",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C20.59",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_lithium_ion_batteries_3",
+      "name": "Battery packs and battery management systems",
+      "in_scope_description": "Assembly of lithium-ion cells into modules and battery packs with battery management systems for electric vehicles, machines and storage systems, sold or used in own vehicles.",
+      "out_of_scope_description": "Cell manufacturing itself, and complete stationary storage systems (see Grid-scale battery storage).",
+      "seed_keywords": [
+        "battery pack",
+        "battery packs",
+        "EV battery",
+        "EV batteries",
+        "battery management system",
+        "battery module"
+      ],
+      "contextual_keywords": [
+        "lithium-ion",
+        "electric vehicle",
+        "kWh"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)",
+        "Manufacture of motor vehicles, trailers and semi-trailers (34)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1542",
+        "doc_type": "other",
+        "quote": "‘battery pack’ means any set of battery cells or modules that are connected together or encapsulated within an outer casing, to form a complete unit which is not meant to be split up or opened by the end-user",
+        "location": "Regulation (EU) 2023/1542 (Batteries Regulation), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘battery pack’ means any set of battery cells or modules that are connected together or encapsulated within an outer casing, to form a complete unit which is not meant to be split up or opened by the end-user",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542",
+          "location": "Regulation (EU) 2023/1542 (Batteries Regulation), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.20",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C29.31",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Cell and pack manufacturing and cell materials (cathode, anode, electrolyte, separator). Mining and refining of lithium, nickel and cobalt sit in Critical minerals processing; recycling in Battery Recycling.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

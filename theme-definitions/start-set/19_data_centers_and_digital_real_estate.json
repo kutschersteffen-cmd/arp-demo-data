@@ -1,0 +1,244 @@
+{
+  "theme_id": "theme_start_19",
+  "name": "Data Centers and Digital Real Estate",
+  "description": "Companies that build, own and run data centres, and supply the power and cooling equipment inside them.",
+  "activities": [
+    {
+      "activity_id": "act_data_centers_and_digital_1",
+      "name": "Data centre development and operation",
+      "in_scope_description": "Developing, owning and operating hyperscale, colocation and edge data centres that house servers and network equipment for customers, including real estate investment trusts.",
+      "out_of_scope_description": "Cloud software services with no own facilities, and office real estate.",
+      "seed_keywords": [
+        "data center",
+        "data centers",
+        "data centre",
+        "data centres",
+        "hyperscale",
+        "colocation",
+        "hyperscaler",
+        "hyperscalers"
+      ],
+      "contextual_keywords": [
+        "MW",
+        "campus",
+        "power",
+        "AI"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Computer and related activities (72)",
+        "Real estate activities (70)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Storage, manipulation, management, movement, control, display, switching, interchange, transmission or processing of data through data centres",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 8.1, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Storage, manipulation, management, movement, control, display, switching, interchange, transmission or processing of data through data centres",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 8.1, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "J63.11",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "L68.20",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_data_centers_and_digital_2",
+      "name": "Data centre power and cooling",
+      "in_scope_description": "Manufacture and installation of the electrical and cooling infrastructure made for data centres, such as liquid and immersion cooling, power distribution, switchgear and backup power.",
+      "out_of_scope_description": "Building HVAC with no data centre use, and power generation plants.",
+      "seed_keywords": [
+        "liquid cooling",
+        "immersion cooling",
+        "data center cooling",
+        "data centre cooling",
+        "direct-to-chip cooling",
+        "data center power"
+      ],
+      "contextual_keywords": [
+        "data center",
+        "data centre",
+        "rack",
+        "MW"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)",
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32022L2555",
+        "doc_type": "other",
+        "quote": "together with all the facilities and infrastructures for power distribution and environmental control",
+        "location": "Directive (EU) 2022/2555 (NIS2), Article 6, definition of data centre service",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "together with all the facilities and infrastructures for power distribution and environmental control",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+          "location": "Directive (EU) 2022/2555 (NIS2), Article 6, definition of data centre service"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.25",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.12",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_data_centers_and_digital_3",
+      "name": "Digital infrastructure real estate",
+      "in_scope_description": "Owning and leasing the physical structures of digital networks, such as data centre campuses, cell towers and fibre networks, to operators and cloud providers.",
+      "out_of_scope_description": "Telecom service operators without infrastructure leasing, and general commercial real estate.",
+      "seed_keywords": [
+        "cell towers",
+        "data center REIT",
+        "data centre REIT",
+        "fibre network",
+        "fiber network",
+        "tower portfolio"
+      ],
+      "contextual_keywords": [
+        "lease",
+        "tenants",
+        "REIT"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Real estate activities (70)",
+        "Post and telecommunications (64)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32022L2555",
+        "doc_type": "other",
+        "quote": "structures, or groups of structures, dedicated to the centralised accommodation, interconnection and operation of IT and network equipment",
+        "location": "Directive (EU) 2022/2555 (NIS2), Article 6, definition of data centre service",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "structures, or groups of structures, dedicated to the centralised accommodation, interconnection and operation of IT and network equipment",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+          "location": "Directive (EU) 2022/2555 (NIS2), Article 6, definition of data centre service"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "L68.20",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "J61.10",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Hyperscale and colocation data centres, their power and cooling infrastructure, and data-centre real estate. Cloud software and AI chips are separate themes.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

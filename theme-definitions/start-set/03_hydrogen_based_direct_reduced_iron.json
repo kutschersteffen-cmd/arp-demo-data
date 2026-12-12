@@ -1,0 +1,228 @@
+{
+  "theme_id": "theme_start_03",
+  "name": "Hydrogen-based direct reduced iron",
+  "description": "Companies that reduce iron ore with hydrogen instead of coke, supply the DR-grade pellets, or melt the resulting iron into steel.",
+  "activities": [
+    {
+      "activity_id": "act_hydrogen_based_direct_re_1",
+      "name": "Hydrogen direct reduction of iron ore",
+      "in_scope_description": "Building and operating direct reduction plants that turn iron ore into direct reduced iron or hot briquetted iron with hydrogen as the reducing agent, including natural gas plants built to switch to hydrogen.",
+      "out_of_scope_description": "Blast furnace and basic oxygen furnace steelmaking, coal-based direct reduction, and steel trading.",
+      "seed_keywords": [
+        "hydrogen-based direct reduction",
+        "hydrogen direct reduction",
+        "hydrogen-based DRI",
+        "H2-DRI",
+        "direct reduced iron",
+        "green steel",
+        "fossil-free steel",
+        "hydrogen-based steel"
+      ],
+      "contextual_keywords": [
+        "hydrogen",
+        "iron ore",
+        "steel",
+        "plant",
+        "Mt"
+      ],
+      "exclusion_keywords": [
+        "coal-based DRI"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of basic iron and steel and of ferro-alloys and first products thereof"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1773",
+        "doc_type": "other",
+        "quote": "different technologies may use different qualities of ores, which may require pelletisation or sintering, and different reducing agents (natural gas, diverse fossil fuels or biomass, hydrogen)",
+        "location": "Commission Implementing Regulation (EU) 2023/1773 (CBAM reporting), Annex, Section 3.14.1, DRI special provisions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1773",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "different technologies may use different qualities of ores, which may require pelletisation or sintering, and different reducing agents (natural gas, diverse fossil fuels or biomass, hydrogen)",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1773",
+          "location": "Commission Implementing Regulation (EU) 2023/1773 (CBAM reporting), Annex, Section 3.14.1, DRI special provisions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C24.10",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_hydrogen_based_direct_re_2",
+      "name": "DR-grade iron ore pellets",
+      "in_scope_description": "Mining and pelletising of high-grade iron ore into direct-reduction-grade pellets that direct reduction plants need, including upgrades of existing pellet plants to DR quality.",
+      "out_of_scope_description": "Blast-furnace-grade iron ore and sinter fines, and iron ore trading without own production.",
+      "seed_keywords": [
+        "DR-grade pellets",
+        "direct reduction pellets",
+        "DR pellets",
+        "DR-grade iron ore"
+      ],
+      "contextual_keywords": [
+        "DRI",
+        "hydrogen",
+        "pellet plant",
+        "iron ore"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Mining of iron ores"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1773",
+        "doc_type": "other",
+        "quote": "Ferrous products obtained by direct reduction of iron ore and other spongy ferrous products",
+        "location": "Commission Implementing Regulation (EU) 2023/1773 (CBAM reporting), Annex, Table of CN codes, 7203",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1773",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "critical_input",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Ferrous products obtained by direct reduction of iron ore and other spongy ferrous products",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1773",
+          "location": "Commission Implementing Regulation (EU) 2023/1773 (CBAM reporting), Annex, Table of CN codes, 7203"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "B07.10",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_hydrogen_based_direct_re_3",
+      "name": "DRI-fed electric arc furnace steelmaking",
+      "in_scope_description": "Melting direct reduced iron or hot briquetted iron, together with scrap, into steel in electric arc furnaces, the step that turns hydrogen-reduced iron into finished low-emission steel products.",
+      "out_of_scope_description": "Electric arc furnaces that run only on scrap with no DRI or HBI input, and downstream steel processing.",
+      "seed_keywords": [
+        "hot briquetted iron",
+        "HBI",
+        "DRI-EAF",
+        "DRI-based EAF"
+      ],
+      "contextual_keywords": [
+        "DRI",
+        "hydrogen",
+        "steel",
+        "green steel",
+        "electric arc furnace"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of basic iron and steel and of ferro-alloys and first products thereof",
+        "Re-processing of secondary steel into new steel"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "steel in electric arc furnaces (EAFs) producing EAF carbon steel or EAF high alloy steel",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.9, substantial contribution criterion (b)",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "steel in electric arc furnaces (EAFs) producing EAF carbon steel or EAF high alloy steel",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.9, substantial contribution criterion (b)"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C24.10",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Direct reduction plants that use or are built to switch to hydrogen, DR-grade iron ore pellets, and DRI/HBI-fed electric arc furnace steel. Not blast furnaces, not scrap-only steel.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

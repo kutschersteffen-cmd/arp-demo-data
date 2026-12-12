@@ -1,0 +1,237 @@
+{
+  "theme_id": "theme_start_05",
+  "name": "Grid-scale battery storage",
+  "description": "Companies that build, integrate and operate large battery systems that store electricity for the grid.",
+  "activities": [
+    {
+      "activity_id": "act_grid_scale_battery_stora_1",
+      "name": "Battery energy storage system integration",
+      "in_scope_description": "Design, manufacture and integration of grid-scale battery energy storage systems, including containers, inverters, controls and energy management software, delivered to utilities and project developers.",
+      "out_of_scope_description": "Home batteries behind the meter, EV battery packs, and pumped hydropower storage.",
+      "seed_keywords": [
+        "battery energy storage system",
+        "battery energy storage",
+        "BESS",
+        "grid-scale battery",
+        "utility-scale battery",
+        "grid-scale storage",
+        "utility-scale storage"
+      ],
+      "contextual_keywords": [
+        "MWh",
+        "GWh",
+        "grid",
+        "utility"
+      ],
+      "exclusion_keywords": [
+        "pumped hydro",
+        "pumped storage"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "battery and energy storage technologies",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(c), list of net-zero technologies",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "battery and energy storage technologies",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(c), list of net-zero technologies"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.20",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.90",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_grid_scale_battery_stora_2",
+      "name": "Operation of grid storage assets",
+      "in_scope_description": "Building and operating grid-connected battery storage plants that store electricity and sell it back, provide balancing and capacity services, or firm renewable generation.",
+      "out_of_scope_description": "Storage used only inside a factory or home, and pumped hydropower storage.",
+      "seed_keywords": [
+        "battery storage project",
+        "battery storage plant",
+        "battery storage park",
+        "standalone storage",
+        "co-located storage"
+      ],
+      "contextual_keywords": [
+        "MW",
+        "MWh",
+        "grid",
+        "ancillary services",
+        "capacity market"
+      ],
+      "exclusion_keywords": [
+        "pumped hydro",
+        "pumped storage"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Distribution and trade of electricity",
+        "Transmission of electricity"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Construction and operation of facilities that store electricity and return it at a later time in the form of electricity.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.10, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction and operation of facilities that store electricity and return it at a later time in the form of electricity.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.10, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "D35.11",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_grid_scale_battery_stora_3",
+      "name": "Long-duration energy storage",
+      "in_scope_description": "Manufacture and deployment of storage technologies built for many hours of discharge, such as vanadium redox flow batteries, iron-air batteries and other long-duration electrochemical storage for the grid.",
+      "out_of_scope_description": "Pumped hydropower storage, hydrogen storage, and short-duration lithium-ion systems (covered above).",
+      "seed_keywords": [
+        "flow battery",
+        "flow batteries",
+        "vanadium redox",
+        "long-duration energy storage",
+        "iron-air battery",
+        "long-duration storage"
+      ],
+      "contextual_keywords": [
+        "MWh",
+        "grid",
+        "hours"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "battery and energy storage technologies",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(c), list of net-zero technologies",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "battery and energy storage technologies",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(c), list of net-zero technologies"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.20",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Grid-connected battery energy storage systems (BESS) and long-duration storage such as flow batteries. Not pumped hydro, not EV batteries.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

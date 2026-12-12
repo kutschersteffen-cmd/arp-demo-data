@@ -1,0 +1,260 @@
+{
+  "theme_id": "theme_start_02",
+  "name": "Hydrogen fuel cells",
+  "description": "Companies that make hydrogen fuel cells and fuel-cell systems, the vehicles that use them, and the refuelling stations they need.",
+  "activities": [
+    {
+      "activity_id": "act_hydrogen_fuel_cells_1",
+      "name": "Fuel cell stack and system manufacturing",
+      "in_scope_description": "Design and manufacture of hydrogen fuel cell stacks and complete fuel cell systems (PEM or solid oxide) that turn hydrogen into electricity for vehicles, ships, backup and stationary power.",
+      "out_of_scope_description": "Electrolysers that produce hydrogen, microbial fuel cells in research, and batteries.",
+      "seed_keywords": [
+        "fuel cell",
+        "fuel cells",
+        "fuel-cell",
+        "PEM fuel cell",
+        "solid oxide fuel cell",
+        "fuel cell system"
+      ],
+      "contextual_keywords": [
+        "hydrogen",
+        "stack",
+        "kW",
+        "MW",
+        "power"
+      ],
+      "exclusion_keywords": [
+        "microbial fuel cell"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)",
+        "Manufacture of machinery and equipment n.e.c. (29)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "The economic activity manufactures equipment for the production of hydrogen compliant with the Technical Screening Criteria set out in Section 3.10 of this Annex and equipment for the use of hydrogen.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.2, substantial contribution criterion",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "The economic activity manufactures equipment for the production of hydrogen compliant with the Technical Screening Criteria set out in Section 3.10 of this Annex and equipment for the use of hydrogen.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.2, substantial contribution criterion"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.90",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C28",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_hydrogen_fuel_cells_2",
+      "name": "Fuel cell electric vehicles",
+      "in_scope_description": "Manufacture of fuel cell electric cars, trucks, buses, trains and vessels and of their hydrogen powertrains, where the vehicle is propelled by electricity from an on-board fuel cell.",
+      "out_of_scope_description": "Hydrogen combustion engines, battery-electric vehicles without a fuel cell, and vehicle sales or leasing only.",
+      "seed_keywords": [
+        "fuel cell electric vehicle",
+        "fuel cell truck",
+        "fuel cell vehicle",
+        "FCEV",
+        "hydrogen truck",
+        "hydrogen trucks",
+        "hydrogen bus",
+        "hydrogen buses",
+        "hydrogen train"
+      ],
+      "contextual_keywords": [
+        "fuel cell",
+        "zero-emission",
+        "order",
+        "fleet"
+      ],
+      "exclusion_keywords": [
+        "hydrogen combustion engine"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of motor vehicles, trailers and semi-trailers (34)",
+        "Manufacture of other transport equipment (35)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture, repair, maintenance, retrofitting, repurposing and upgrade of low carbon transport vehicles, rolling stock and vessels.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.3, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture, repair, maintenance, retrofitting, repurposing and upgrade of low carbon transport vehicles, rolling stock and vessels.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.3, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C29.10",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C30.20",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_hydrogen_fuel_cells_3",
+      "name": "Hydrogen refuelling stations",
+      "in_scope_description": "Building and operating hydrogen refuelling stations for road vehicles, and making the compressors, dispensers and storage that these stations need, so fuel cell vehicles can be used.",
+      "out_of_scope_description": "Natural gas and LNG filling stations, and industrial hydrogen pipelines that do not serve vehicles.",
+      "seed_keywords": [
+        "hydrogen refuelling station",
+        "hydrogen refueling station",
+        "hydrogen refuelling stations",
+        "hydrogen refueling stations",
+        "hydrogen fuelling station",
+        "hydrogen filling station"
+      ],
+      "contextual_keywords": [
+        "fuel cell",
+        "trucks",
+        "network"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Construction (45)",
+        "Retail sale of automotive fuel"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "electric charging points, electricity grid connection upgrades, hydrogen fuelling stations or electric road systems (ERS)",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 6.15, substantial contribution criterion 1(a)",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "electric charging points, electricity grid connection upgrades, hydrogen fuelling stations or electric road systems (ERS)",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 6.15, substantial contribution criterion 1(a)"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "F42.11",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.13",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F71.1",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F71.20",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Fuel cell stacks and systems for mobility and stationary power, fuel cell vehicles, hydrogen refuelling stations. Not electrolysers, not battery-electric vehicles.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

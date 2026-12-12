@@ -1,0 +1,311 @@
+{
+  "theme_id": "theme_start_07",
+  "name": "Critical minerals processing",
+  "description": "Companies that refine and process lithium, nickel, cobalt, rare earths and graphite into battery-, magnet- and chip-grade materials.",
+  "activities": [
+    {
+      "activity_id": "act_critical_minerals_proces_1",
+      "name": "Lithium refining and conversion",
+      "in_scope_description": "Converting lithium concentrate or brine into battery-grade lithium hydroxide or lithium carbonate in refineries and conversion plants, including new refinery construction.",
+      "out_of_scope_description": "Lithium mining or brine extraction without own refining, and battery cell manufacturing.",
+      "seed_keywords": [
+        "lithium refinery",
+        "lithium refining",
+        "lithium hydroxide",
+        "lithium carbonate",
+        "lithium conversion"
+      ],
+      "contextual_keywords": [
+        "battery-grade",
+        "plant",
+        "tonnes",
+        "spodumene"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Chemicals nec",
+        "Other non-ferrous metal production"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "all physical, chemical and biological processes involved in the transformation of a raw material from ores, minerals, plant products or waste into pure metals, alloys or other economically usable forms, including beneficiation, separation, smelting and refining",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of processing",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "all physical, chemical and biological processes involved in the transformation of a raw material from ores, minerals, plant products or waste into pure metals, alloys or other economically usable forms, including beneficiation, separation, smelting and refining",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of processing"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C20.13",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C24.45",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_critical_minerals_proces_2",
+      "name": "Nickel and cobalt refining",
+      "in_scope_description": "Refining nickel and cobalt intermediates such as mixed hydroxide precipitate or matte into battery-grade nickel sulphate and cobalt sulphate, including high-pressure acid leach plants.",
+      "out_of_scope_description": "Nickel pig iron for stainless steel, mining without own refining, and metal trading.",
+      "seed_keywords": [
+        "nickel sulphate",
+        "nickel sulfate",
+        "cobalt sulphate",
+        "cobalt sulfate",
+        "nickel refinery",
+        "cobalt refinery",
+        "mixed hydroxide precipitate",
+        "HPAL"
+      ],
+      "contextual_keywords": [
+        "battery",
+        "plant",
+        "tonnes"
+      ],
+      "exclusion_keywords": [
+        "nickel pig iron"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Other non-ferrous metal production",
+        "Mining of nickel ores and concentrates"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "including beneficiation, separation, smelting and refining, and excluding metal working and further transformation into intermediate and final goods",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of processing",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "including beneficiation, separation, smelting and refining, and excluding metal working and further transformation into intermediate and final goods",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of processing"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C24.45",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_critical_minerals_proces_3",
+      "name": "Rare earth separation and magnets",
+      "in_scope_description": "Separating rare earth elements into oxides and metals and making the neodymium-iron-boron permanent magnets used in electric motors and wind turbines.",
+      "out_of_scope_description": "Rare earth mining without own separation, and motors or turbines that only use magnets bought in.",
+      "seed_keywords": [
+        "rare earth separation",
+        "rare earth processing",
+        "rare earth refinery",
+        "rare earth magnets",
+        "NdFeB",
+        "rare earth oxides",
+        "permanent magnets"
+      ],
+      "contextual_keywords": [
+        "neodymium",
+        "dysprosium",
+        "plant",
+        "magnet"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Other non-ferrous metal production",
+        "Mining of other non-ferrous metal ores and concentrates"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "‘raw materials value chain’ means all activities and processes involved in the exploration, extraction, processing and recycling of raw materials",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘raw materials value chain’ means all activities and processes involved in the exploration, extraction, processing and recycling of raw materials",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C24.45",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C20.13",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_critical_minerals_proces_4",
+      "name": "Battery graphite processing",
+      "in_scope_description": "Purifying and shaping natural graphite into spherical graphite and producing synthetic graphite for battery anodes, between the graphite mine and the anode maker.",
+      "out_of_scope_description": "Graphite electrodes for steelmaking, and graphite mining without own processing.",
+      "seed_keywords": [
+        "spherical graphite",
+        "synthetic graphite",
+        "graphite anode",
+        "battery-grade graphite",
+        "purified graphite"
+      ],
+      "contextual_keywords": [
+        "anode",
+        "battery",
+        "plant"
+      ],
+      "exclusion_keywords": [
+        "graphite electrodes"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of other non-metallic mineral products n.e.c."
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "‘processing’ means all physical, chemical and biological processes involved in the transformation of a raw material from ores, minerals, plant products or waste into pure metals",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of processing",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘processing’ means all physical, chemical and biological processes involved in the transformation of a raw material from ores, minerals, plant products or waste into pure metals",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of processing"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C23.99",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Processing between the mine and the component: refining, conversion, separation, and rare earth magnets. Mining alone and finished components are out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

@@ -1,0 +1,236 @@
+{
+  "theme_id": "theme_start_16",
+  "name": "Sustainable aviation fuels",
+  "description": "Companies that produce bio-based and synthetic aviation fuels and the airlines that buy them under blending mandates.",
+  "activities": [
+    {
+      "activity_id": "act_sustainable_aviation_fue_1",
+      "name": "Bio-based SAF production",
+      "in_scope_description": "Producing aviation fuel from waste oils, fats, residues or other advanced feedstocks, for example by HEFA or alcohol-to-jet routes, including refinery conversions for it.",
+      "out_of_scope_description": "Fossil jet fuel, road biodiesel without an aviation fraction, and fuels from food and feed crops.",
+      "seed_keywords": [
+        "sustainable aviation fuel",
+        "sustainable aviation fuels",
+        "HEFA",
+        "biojet",
+        "bio-jet",
+        "alcohol-to-jet",
+        "renewable jet fuel"
+      ],
+      "contextual_keywords": [
+        "airline",
+        "refinery",
+        "tonnes",
+        "blending"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Petroleum Refinery",
+        "Chemicals nec"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R2405",
+        "doc_type": "other",
+        "quote": "‘aviation fuel’ means drop-in fuel manufactured for direct use by aircraft",
+        "location": "Regulation (EU) 2023/2405 (ReFuelEU Aviation), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2405",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘aviation fuel’ means drop-in fuel manufactured for direct use by aircraft",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2405",
+          "location": "Regulation (EU) 2023/2405 (ReFuelEU Aviation), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C19.20",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C20.14",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_sustainable_aviation_fue_2",
+      "name": "Synthetic aviation fuels (power-to-liquid)",
+      "in_scope_description": "Producing synthetic kerosene from hydrogen and captured CO2 in power-to-liquid plants, the e-SAF that blending mandates require from 2030.",
+      "out_of_scope_description": "Hydrogen production alone (see Electrolysers), and synthetic fuels for road use only.",
+      "seed_keywords": [
+        "e-SAF",
+        "e-kerosene",
+        "synthetic kerosene",
+        "power-to-liquid",
+        "synthetic aviation fuel"
+      ],
+      "contextual_keywords": [
+        "hydrogen",
+        "aviation",
+        "plant"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Chemicals nec",
+        "Petroleum Refinery"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R2405",
+        "doc_type": "other",
+        "quote": "aviation fuels that are of non-biological origin, the energy content of which is derived from non-fossil low-carbon hydrogen",
+        "location": "Regulation (EU) 2023/2405 (ReFuelEU Aviation), Article 3, definition of synthetic low-carbon aviation fuels",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2405",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "aviation fuels that are of non-biological origin, the energy content of which is derived from non-fossil low-carbon hydrogen",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2405",
+          "location": "Regulation (EU) 2023/2405 (ReFuelEU Aviation), Article 3, definition of synthetic low-carbon aviation fuels"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C20.14",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C19.20",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_sustainable_aviation_fue_3",
+      "name": "SAF offtake and blending",
+      "in_scope_description": "Airlines, fuel suppliers and airports that sign SAF purchase and offtake agreements and blend SAF into the fuel they supply, driven by blending mandates.",
+      "out_of_scope_description": "Voluntary carbon offsets for flights with no fuel purchase.",
+      "seed_keywords": [
+        "SAF offtake",
+        "SAF agreement",
+        "SAF purchase",
+        "SAF supply agreement",
+        "SAF mandate"
+      ],
+      "contextual_keywords": [
+        "airline",
+        "tonnes",
+        "blending"
+      ],
+      "exclusion_keywords": [
+        "SAF-Holland"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Air transport (62)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R2405",
+        "doc_type": "other",
+        "quote": "‘sustainable aviation fuels’ (‘SAF’) means aviation fuels that are either",
+        "location": "Regulation (EU) 2023/2405 (ReFuelEU Aviation), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2405",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘sustainable aviation fuels’ (‘SAF’) means aviation fuels that are either",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R2405",
+          "location": "Regulation (EU) 2023/2405 (ReFuelEU Aviation), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "H51.10",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "SAF from waste oils and residues (HEFA, alcohol-to-jet), synthetic e-kerosene, and SAF offtake deals. Fossil jet fuel is out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

@@ -1,0 +1,235 @@
+{
+  "theme_id": "theme_start_13",
+  "name": "Electric trucks and buses",
+  "description": "Companies that make battery-electric trucks and buses and the electric drivetrains that power them.",
+  "activities": [
+    {
+      "activity_id": "act_electric_trucks_and_buse_1",
+      "name": "Battery-electric truck manufacturing",
+      "in_scope_description": "Manufacture of battery-electric medium and heavy-duty trucks for freight and logistics, including new models, production lines and fleet orders.",
+      "out_of_scope_description": "Diesel and gas trucks, fuel cell trucks (see Hydrogen fuel cells), and electric passenger cars.",
+      "seed_keywords": [
+        "electric truck",
+        "electric trucks",
+        "e-truck",
+        "e-trucks",
+        "battery-electric truck",
+        "battery-electric trucks",
+        "zero-emission truck",
+        "electric lorry"
+      ],
+      "contextual_keywords": [
+        "order",
+        "fleet",
+        "range",
+        "tonnes"
+      ],
+      "exclusion_keywords": [
+        "fuel cell truck"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of motor vehicles, trailers and semi-trailers (34)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32019R1242",
+        "doc_type": "other",
+        "quote": "‘zero-emission heavy-duty vehicle’ means a heavy-duty vehicle without an internal combustion engine",
+        "location": "Regulation (EU) 2019/1242 (CO2 standards for new heavy-duty vehicles), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1242",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘zero-emission heavy-duty vehicle’ means a heavy-duty vehicle without an internal combustion engine",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1242",
+          "location": "Regulation (EU) 2019/1242 (CO2 standards for new heavy-duty vehicles), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C29.10",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_electric_trucks_and_buse_2",
+      "name": "Electric bus manufacturing",
+      "in_scope_description": "Manufacture of battery-electric city, intercity and school buses and coaches, including orders from public transport operators.",
+      "out_of_scope_description": "Diesel and hybrid buses, trolleybuses without a traction battery, and bus operation only.",
+      "seed_keywords": [
+        "electric bus",
+        "electric buses",
+        "e-bus",
+        "e-buses",
+        "battery-electric bus",
+        "zero-emission bus",
+        "zero-emission buses"
+      ],
+      "contextual_keywords": [
+        "order",
+        "fleet",
+        "public transport"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of motor vehicles, trailers and semi-trailers (34)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture, repair, maintenance, retrofitting, repurposing and upgrade of low carbon transport vehicles, rolling stock and vessels.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.3, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture, repair, maintenance, retrofitting, repurposing and upgrade of low carbon transport vehicles, rolling stock and vessels.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.3, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C29.10",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_electric_trucks_and_buse_3",
+      "name": "Electric drivetrains for commercial vehicles",
+      "in_scope_description": "Manufacture of electric axles, motors, inverters and complete electric drivetrains made for trucks and buses, sold to vehicle makers.",
+      "out_of_scope_description": "Drivetrains for passenger cars only, and combustion engines and transmissions.",
+      "seed_keywords": [
+        "electric axle",
+        "e-axle",
+        "e-axles",
+        "electric drivetrain",
+        "electric powertrain",
+        "electric drive system"
+      ],
+      "contextual_keywords": [
+        "truck",
+        "trucks",
+        "bus",
+        "commercial vehicle"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of motor vehicles, trailers and semi-trailers (34)",
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32019R1242",
+        "doc_type": "other",
+        "quote": "‘zero-emission heavy-duty vehicle’ means a heavy-duty vehicle without an internal combustion engine",
+        "location": "Regulation (EU) 2019/1242 (CO2 standards for new heavy-duty vehicles), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1242",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘zero-emission heavy-duty vehicle’ means a heavy-duty vehicle without an internal combustion engine",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R1242",
+          "location": "Regulation (EU) 2019/1242 (CO2 standards for new heavy-duty vehicles), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C29.32",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.11",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Zero-emission heavy-duty vehicles and their electric drivetrains. Passenger cars, fuel cell vehicles and charging are separate themes.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}
