@@ -1,0 +1,314 @@
+{
+  "theme_id": "theme_start_18",
+  "name": "Semiconductors",
+  "description": "Companies that design, manufacture, package and supply the equipment and materials for semiconductor chips.",
+  "activities": [
+    {
+      "activity_id": "act_semiconductors_1",
+      "name": "Chip design",
+      "in_scope_description": "Designing integrated circuits and selling them, often as fabless companies, together with chip design software and licensable semiconductor IP.",
+      "out_of_scope_description": "Electronic devices that only use chips, and printed circuit board assembly.",
+      "seed_keywords": [
+        "chip design",
+        "chip designer",
+        "fabless",
+        "semiconductor IP",
+        "EDA software",
+        "system-on-chip"
+      ],
+      "contextual_keywords": [
+        "chip",
+        "semiconductor",
+        "tape-out"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of radio, television and communication equipment and apparatus (32)",
+        "Computer and related activities (72)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1781",
+        "doc_type": "other",
+        "quote": "‘chip’ means an electronic device comprising various functional elements on a single piece of semiconductor material, typically taking the form of memory, logic, processor, optoelectronics and analogue devices",
+        "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘chip’ means an electronic device comprising various functional elements on a single piece of semiconductor material, typically taking the form of memory, logic, processor, optoelectronics and analogue devices",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+          "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C26.11",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "M71.12",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "J62.01",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_semiconductors_2",
+      "name": "Wafer fabrication and foundries",
+      "in_scope_description": "Manufacturing chips on wafers in front-end fabs, as integrated device makers or contract foundries, including new fab construction and capacity expansions.",
+      "out_of_scope_description": "Metal foundries and casting, and solar cell manufacturing.",
+      "seed_keywords": [
+        "semiconductor fab",
+        "chip plant",
+        "chip factory",
+        "chipmaker",
+        "chipmakers",
+        "wafer fab",
+        "semiconductor foundry",
+        "chip foundry",
+        "semiconductor manufacturing"
+      ],
+      "contextual_keywords": [
+        "nm",
+        "wafer",
+        "fab",
+        "capacity"
+      ],
+      "exclusion_keywords": [
+        "metal foundry",
+        "iron foundry"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of radio, television and communication equipment and apparatus (32)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1781",
+        "doc_type": "other",
+        "quote": "‘semiconductor manufacturing’ means any of the stages of production and processing of semiconductor wafers, including substrate materials, front-end and back-end, necessary to deliver a finished semiconductor product",
+        "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘semiconductor manufacturing’ means any of the stages of production and processing of semiconductor wafers, including substrate materials, front-end and back-end, necessary to deliver a finished semiconductor product",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+          "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C26.11",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_semiconductors_3",
+      "name": "Semiconductor equipment and materials",
+      "in_scope_description": "Manufacture of the machines and materials used to make chips, such as lithography, deposition and etch tools, silicon wafers, photoresists and specialty gases.",
+      "out_of_scope_description": "General industrial machinery and chemicals with no stated chip use.",
+      "seed_keywords": [
+        "semiconductor equipment",
+        "wafer fab equipment",
+        "lithography",
+        "EUV",
+        "photoresist",
+        "silicon wafers"
+      ],
+      "contextual_keywords": [
+        "chip",
+        "fab",
+        "semiconductor"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)",
+        "Chemicals nec"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1781",
+        "doc_type": "other",
+        "quote": "including raw and processed materials, such as gases, manufacturing equipment, design, including related software development, fabrication, assembly, testing and packaging",
+        "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definition of semiconductor supply chain",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "including raw and processed materials, such as gases, manufacturing equipment, design, including related software development, fabrication, assembly, testing and packaging",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+          "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definition of semiconductor supply chain"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.99",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C20.59",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_semiconductors_4",
+      "name": "Chip assembly, test and packaging",
+      "in_scope_description": "Back-end assembly, testing and packaging of chips, including advanced packaging and chiplet integration, by chipmakers or outsourced assembly and test companies.",
+      "out_of_scope_description": "Consumer product packaging, and printed circuit board assembly.",
+      "seed_keywords": [
+        "advanced packaging",
+        "chip packaging",
+        "chiplet",
+        "chiplets",
+        "OSAT"
+      ],
+      "contextual_keywords": [
+        "semiconductor",
+        "chip",
+        "capacity"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of radio, television and communication equipment and apparatus (32)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1781",
+        "doc_type": "other",
+        "quote": "fabrication, testing, assembly and packaging to embedding and integration in end products",
+        "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definition of semiconductor value chain",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "fabrication, testing, assembly and packaging to embedding and integration in end products",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1781",
+          "location": "Regulation (EU) 2023/1781 (Chips Act), Article 2, definition of semiconductor value chain"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C26.11",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "The chip value chain from design to packaging, plus fab equipment and materials. Devices that only use chips are out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

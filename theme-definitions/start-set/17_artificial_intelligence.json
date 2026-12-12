@@ -1,0 +1,247 @@
+{
+  "theme_id": "theme_start_17",
+  "name": "Artificial Intelligence",
+  "description": "Companies that build AI models, the software and services that put them to use, and the hardware that trains and runs them.",
+  "activities": [
+    {
+      "activity_id": "act_artificial_intelligence_1",
+      "name": "Foundation models",
+      "in_scope_description": "Developing and offering general-purpose AI models such as large language models and multimodal models, sold through APIs, licences or own products.",
+      "out_of_scope_description": "Narrow analytics without machine learning, and research groups with no product.",
+      "seed_keywords": [
+        "large language model",
+        "large language models",
+        "foundation model",
+        "foundation models",
+        "generative AI",
+        "LLM",
+        "LLMs"
+      ],
+      "contextual_keywords": [
+        "AI",
+        "model",
+        "training",
+        "inference"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Computer and related activities (72)",
+        "Research and development (73)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1689",
+        "doc_type": "other",
+        "quote": "‘general-purpose AI model’ means an AI model, including where such an AI model is trained with a large amount of data using self-supervision at scale, that displays significant generality and is capable of competently performing a wide range of distinct tasks",
+        "location": "Regulation (EU) 2024/1689 (AI Act), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘general-purpose AI model’ means an AI model, including where such an AI model is trained with a large amount of data using self-supervision at scale, that displays significant generality and is capable of competently performing a wide range of distinct tasks",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+          "location": "Regulation (EU) 2024/1689 (AI Act), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "J62.01",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "M72.19",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_artificial_intelligence_2",
+      "name": "Enterprise AI software and services",
+      "in_scope_description": "Software, platforms and services that build AI systems into business processes, such as AI agents, assistants and machine learning platforms, sold to companies and public bodies.",
+      "out_of_scope_description": "General IT services with no AI component, and consumer apps that only resell a model.",
+      "seed_keywords": [
+        "AI agent",
+        "AI agents",
+        "AI assistant",
+        "machine learning platform",
+        "AI software",
+        "artificial intelligence"
+      ],
+      "contextual_keywords": [
+        "enterprise",
+        "customers",
+        "deploy",
+        "automation"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Computer and related activities (72)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1689",
+        "doc_type": "other",
+        "quote": "‘AI system’ means a machine-based system that is designed to operate with varying levels of autonomy and that may exhibit adaptiveness after deployment",
+        "location": "Regulation (EU) 2024/1689 (AI Act), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘AI system’ means a machine-based system that is designed to operate with varying levels of autonomy and that may exhibit adaptiveness after deployment",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+          "location": "Regulation (EU) 2024/1689 (AI Act), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "J62.01",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "J63.11",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_artificial_intelligence_3",
+      "name": "AI accelerators and servers",
+      "in_scope_description": "Designing and selling the accelerators, GPUs and servers built to train and run AI models, including networking made for AI clusters.",
+      "out_of_scope_description": "General-purpose CPUs and PCs, and gaming graphics cards sold for gaming.",
+      "seed_keywords": [
+        "AI accelerator",
+        "AI accelerators",
+        "AI chip",
+        "AI chips",
+        "AI server",
+        "AI servers",
+        "GPU",
+        "GPUs"
+      ],
+      "contextual_keywords": [
+        "training",
+        "inference",
+        "data center",
+        "AI"
+      ],
+      "exclusion_keywords": [
+        "gaming"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of office machinery and computers (30)",
+        "Manufacture of radio, television and communication equipment and apparatus (32)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1689",
+        "doc_type": "other",
+        "quote": "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments",
+        "location": "Regulation (EU) 2024/1689 (AI Act), Article 3, definition of AI system",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "infers, from the input it receives, how to generate outputs such as predictions, content, recommendations, or decisions that can influence physical or virtual environments",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+          "location": "Regulation (EU) 2024/1689 (AI Act), Article 3, definition of AI system"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C26.11",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C26.20",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Foundation models and model providers, enterprise AI software and services, AI accelerators and servers. Chip manufacturing in general sits in Semiconductors; data centre real estate in Data Centers.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

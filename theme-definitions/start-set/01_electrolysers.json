@@ -1,0 +1,254 @@
+{
+  "theme_id": "theme_start_01",
+  "name": "Electrolysers",
+  "description": "Companies that make water electrolysers and their stack components, and the projects that run them to produce hydrogen from electricity.",
+  "activities": [
+    {
+      "activity_id": "act_electrolysers_1",
+      "name": "Electrolyser manufacturing",
+      "in_scope_description": "Design and manufacture of water electrolyser stacks and complete electrolysis systems (alkaline, PEM, solid oxide or AEM) sold to hydrogen producers, including factory capacity expansions for them.",
+      "out_of_scope_description": "Chlor-alkali electrolysis for chlorine production, aluminium smelting cells, fuel cells, and hydrogen made from natural gas.",
+      "seed_keywords": [
+        "electrolyser",
+        "electrolyzer",
+        "electrolysers",
+        "electrolyzers",
+        "PEM electrolysis",
+        "alkaline electrolysis",
+        "solid oxide electrolysis",
+        "electrolysis stack"
+      ],
+      "contextual_keywords": [
+        "hydrogen",
+        "stack",
+        "gigawatt",
+        "MW",
+        "factory",
+        "order"
+      ],
+      "exclusion_keywords": [
+        "chlor-alkali",
+        "aluminium electrolysis",
+        "aluminum electrolysis"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)",
+        "Manufacture of machinery and equipment n.e.c. (29)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture of equipment for the production and use of hydrogen.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.2, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture of equipment for the production and use of hydrogen.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.2, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C28",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_electrolysers_2",
+      "name": "Electrolyser stack components",
+      "in_scope_description": "Manufacture of components made specifically for electrolyser stacks, such as catalyst-coated membranes, bipolar plates, porous transport layers and iridium or platinum catalysts, sold to electrolyser makers.",
+      "out_of_scope_description": "General-purpose membranes, plates and catalysts with no stated electrolyser use, and mining of the platinum group metals themselves.",
+      "seed_keywords": [
+        "catalyst-coated membrane",
+        "bipolar plates",
+        "catalyst coated membrane",
+        "porous transport layer",
+        "iridium catalyst"
+      ],
+      "contextual_keywords": [
+        "electrolyser",
+        "electrolyzer",
+        "hydrogen",
+        "stack"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Chemicals nec",
+        "Manufacture of rubber and plastic products (25)",
+        "Precious metals production"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "‘component’ means a part of a net-zero technology final product that is manufactured and traded by a company, including processed material",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘component’ means a part of a net-zero technology final product that is manufactured and traded by a company, including processed material",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C20.59",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C22.29",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.90",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_electrolysers_3",
+      "name": "Electrolytic hydrogen production",
+      "in_scope_description": "Building and operating plants that produce hydrogen by water electrolysis powered by electricity, the main buyers of electrolysers, including power-to-X plants that turn this hydrogen into synthetic fuels.",
+      "out_of_scope_description": "Hydrogen from steam methane reforming or coal gasification, with or without carbon capture, and trading of hydrogen without own production.",
+      "seed_keywords": [
+        "green hydrogen plant",
+        "electrolytic hydrogen",
+        "green hydrogen project",
+        "renewable hydrogen plant",
+        "power-to-X",
+        "power-to-gas"
+      ],
+      "contextual_keywords": [
+        "electrolyser",
+        "electrolyzer",
+        "MW",
+        "final investment decision",
+        "offtake"
+      ],
+      "exclusion_keywords": [
+        "blue hydrogen"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Chemicals nec",
+        "Manufacture of gas; distribution of gaseous fuels through mains"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture of hydrogen and hydrogen-based synthetic fuels.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.10, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture of hydrogen and hydrogen-based synthetic fuels.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.10, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C20.11",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Equipment that splits water into hydrogen and oxygen (alkaline, PEM, solid oxide, AEM), its stack components, and electrolytic hydrogen plants. Not fuel cells, not fossil hydrogen.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

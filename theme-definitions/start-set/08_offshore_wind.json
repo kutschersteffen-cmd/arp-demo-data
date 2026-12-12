@@ -1,0 +1,251 @@
+{
+  "theme_id": "theme_start_08",
+  "name": "Offshore wind",
+  "description": "Companies that develop and run offshore wind farms, make offshore turbines and foundations, and install them at sea.",
+  "activities": [
+    {
+      "activity_id": "act_offshore_wind_1",
+      "name": "Offshore wind farm development and operation",
+      "in_scope_description": "Developing, building and operating wind farms at sea, fixed-bottom or floating, that generate electricity for the grid, including winning seabed leases and auctions.",
+      "out_of_scope_description": "Onshore wind farms, and offshore oil and gas platforms.",
+      "seed_keywords": [
+        "offshore wind",
+        "offshore wind farm",
+        "offshore wind farms",
+        "offshore windfarm",
+        "floating wind",
+        "floating offshore wind"
+      ],
+      "contextual_keywords": [
+        "GW",
+        "MW",
+        "auction",
+        "turbines",
+        "seabed"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Production of electricity by wind"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Construction or operation of electricity generation facilities that produce electricity from wind power.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.3, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction or operation of electricity generation facilities that produce electricity from wind power.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.3, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "D35.11",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.22",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_offshore_wind_2",
+      "name": "Offshore turbines and foundations",
+      "in_scope_description": "Manufacture of offshore wind turbines, nacelles, blades and generators and of the monopile, jacket or floating foundations they stand on.",
+      "out_of_scope_description": "Turbines built only for onshore sites, and general steel fabrication with no wind use.",
+      "seed_keywords": [
+        "offshore wind turbine",
+        "offshore wind turbines",
+        "monopile",
+        "monopiles",
+        "jacket foundation",
+        "floating foundation"
+      ],
+      "contextual_keywords": [
+        "offshore",
+        "MW",
+        "order",
+        "factory"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)",
+        "Manufacture of fabricated metal products, except machinery and equipment (28)",
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "‘wind energy generator’ means the part of an onshore or offshore wind turbine that converts the mechanical energy of the rotor into electrical energy",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Annex, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘wind energy generator’ means the part of an onshore or offshore wind turbine that converts the mechanical energy of the rotor into electrical energy",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Annex, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.11",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C25.11",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_offshore_wind_3",
+      "name": "Offshore installation and grid connection",
+      "in_scope_description": "Installing offshore wind turbines and foundations with specialised vessels, and making and laying the inter-array and export cables and offshore substations that bring the power ashore.",
+      "out_of_scope_description": "Offshore oil and gas services with no wind work, and telecom subsea cables.",
+      "seed_keywords": [
+        "wind turbine installation vessel",
+        "export cable",
+        "inter-array cable",
+        "offshore substation",
+        "cable-laying vessel"
+      ],
+      "contextual_keywords": [
+        "offshore wind",
+        "installation",
+        "contract"
+      ],
+      "exclusion_keywords": [
+        "telecom cable",
+        "fibre optic",
+        "fiber optic"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Sea and coastal water transport",
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Construction and operation of transmission systems that transport the electricity on the extra high-voltage and high-voltage interconnected system.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.9, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction and operation of transmission systems that transport the electricity on the extra high-voltage and high-voltage interconnected system.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.9, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "H50.20",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.32",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.22",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Fixed-bottom and floating offshore wind: farms, turbines, foundations, installation vessels and array/export cables. Onshore wind is out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

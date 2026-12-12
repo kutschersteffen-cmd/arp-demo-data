@@ -1,0 +1,256 @@
+{
+  "theme_id": "theme_start_09",
+  "name": "Utility-scale solar PV",
+  "description": "Companies that build and run large solar parks and make the modules, cells, inverters and trackers they use.",
+  "activities": [
+    {
+      "activity_id": "act_utility_scale_solar_pv_1",
+      "name": "Utility-scale solar parks",
+      "in_scope_description": "Developing, building and operating ground-mounted or other utility-scale photovoltaic power plants that sell electricity to the grid or under power purchase agreements.",
+      "out_of_scope_description": "Residential rooftop installations, solar thermal heating, and concentrated solar power.",
+      "seed_keywords": [
+        "solar park",
+        "solar parks",
+        "solar farm",
+        "solar farms",
+        "utility-scale solar",
+        "solar power plant",
+        "photovoltaic plant"
+      ],
+      "contextual_keywords": [
+        "MW",
+        "GW",
+        "PPA",
+        "auction",
+        "grid"
+      ],
+      "exclusion_keywords": [
+        "rooftop"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Production of electricity by solar photovoltaic"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Construction or operation of electricity generation facilities that produce electricity using solar photovoltaic (PV) technology.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.1, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction or operation of electricity generation facilities that produce electricity using solar photovoltaic (PV) technology.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.1, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "D35.11",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.22",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_utility_scale_solar_pv_2",
+      "name": "PV module, cell and wafer manufacturing",
+      "in_scope_description": "Manufacture of polysilicon, silicon wafers, solar cells and PV modules, including new factories and capacity expansions for them.",
+      "out_of_scope_description": "Electronic-grade silicon for chips, and module distribution without own manufacturing.",
+      "seed_keywords": [
+        "solar module",
+        "solar modules",
+        "PV module",
+        "PV modules",
+        "solar cell",
+        "solar cells",
+        "polysilicon",
+        "solar wafer"
+      ],
+      "contextual_keywords": [
+        "GW",
+        "factory",
+        "manufacturing",
+        "photovoltaic"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)",
+        "Manufacture of radio, television and communication equipment and apparatus (32)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "solar technologies, including PV, solar thermal electric and solar thermal technologies",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(a), list of net-zero technologies",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "solar technologies, including PV, solar thermal electric and solar thermal technologies",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(a), list of net-zero technologies"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C26.11",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.90",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C20.13",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_utility_scale_solar_pv_3",
+      "name": "Solar inverters and trackers",
+      "in_scope_description": "Manufacture of the inverters that turn PV direct current into grid alternating current and of the single-axis trackers that turn panels to follow the sun.",
+      "out_of_scope_description": "Inverters for motor drives with no solar use, and fixed mounting structures with no tracking.",
+      "seed_keywords": [
+        "solar inverter",
+        "solar inverters",
+        "string inverter",
+        "string inverters",
+        "solar tracker",
+        "solar trackers"
+      ],
+      "contextual_keywords": [
+        "solar",
+        "PV",
+        "GW"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Manufacture of renewable energy technologies, where renewable energy is defined in Article 2(1) of Directive (EU) 2018/2001.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.1, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Manufacture of renewable energy technologies, where renewable energy is defined in Article 2(1) of Directive (EU) 2018/2001.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.1, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.11",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.90",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "C25.11",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Ground-mounted and utility-scale PV plants and their equipment chain from polysilicon to trackers. Residential rooftop installation is out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

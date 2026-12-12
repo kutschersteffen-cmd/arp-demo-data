@@ -1,0 +1,232 @@
+{
+  "theme_id": "theme_start_11",
+  "name": "High-voltage direct current transmission",
+  "description": "Companies that build HVDC converter stations, HVDC cables and the long-distance transmission links and interconnectors that use them.",
+  "activities": [
+    {
+      "activity_id": "act_high_voltage_direct_curr_1",
+      "name": "HVDC converter stations and systems",
+      "in_scope_description": "Design, manufacture and delivery of HVDC converter stations, converter valves and transformers and complete HVDC transmission systems for links and interconnectors.",
+      "out_of_scope_description": "AC substations and transformers with no HVDC use, and low-voltage power electronics.",
+      "seed_keywords": [
+        "HVDC",
+        "high-voltage direct current",
+        "HVDC converter",
+        "converter station",
+        "converter stations",
+        "HVDC link"
+      ],
+      "contextual_keywords": [
+        "GW",
+        "interconnector",
+        "transmission",
+        "contract"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32016R1447",
+        "doc_type": "other",
+        "quote": "‘HVDC system’ means an electrical power system which transfers energy in the form of high-voltage direct current between two or more alternating current (AC) buses",
+        "location": "Commission Regulation (EU) 2016/1447 (network code on HVDC connections), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R1447",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘HVDC system’ means an electrical power system which transfers energy in the form of high-voltage direct current between two or more alternating current (AC) buses",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R1447",
+          "location": "Commission Regulation (EU) 2016/1447 (network code on HVDC connections), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.11",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.12",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_high_voltage_direct_curr_2",
+      "name": "HVDC cables",
+      "in_scope_description": "Manufacture and installation of HVDC land and submarine power cables, including new cable factories and cable-laying vessels.",
+      "out_of_scope_description": "Telecom and fibre-optic subsea cables, and AC distribution cables.",
+      "seed_keywords": [
+        "HVDC cable",
+        "HVDC cables",
+        "submarine power cable",
+        "subsea power cable",
+        "interconnector cable"
+      ],
+      "contextual_keywords": [
+        "HVDC",
+        "km",
+        "interconnector",
+        "contract"
+      ],
+      "exclusion_keywords": [
+        "telecom cable",
+        "fibre optic",
+        "fiber optic"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32016R1447",
+        "doc_type": "other",
+        "quote": "comprises at least two HVDC converter stations with DC transmission lines or cables between the HVDC converter stations",
+        "location": "Commission Regulation (EU) 2016/1447 (network code on HVDC connections), Article 2, definition of HVDC system",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R1447",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "comprises at least two HVDC converter stations with DC transmission lines or cables between the HVDC converter stations",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R1447",
+          "location": "Commission Regulation (EU) 2016/1447 (network code on HVDC connections), Article 2, definition of HVDC system"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.32",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_high_voltage_direct_curr_3",
+      "name": "HVDC corridors and interconnectors",
+      "in_scope_description": "Planning, building and operating HVDC transmission corridors and cross-border interconnectors by transmission system operators and project developers.",
+      "out_of_scope_description": "Distribution networks, and AC overhead lines with no HVDC section.",
+      "seed_keywords": [
+        "HVDC corridor",
+        "HVDC interconnector",
+        "grid interconnector",
+        "transmission corridor",
+        "electricity interconnector"
+      ],
+      "contextual_keywords": [
+        "HVDC",
+        "TSO",
+        "GW",
+        "transmission"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Transmission of electricity"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Construction and operation of transmission systems that transport the electricity on the extra high-voltage and high-voltage interconnected system.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.9, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction and operation of transmission systems that transport the electricity on the extra high-voltage and high-voltage interconnected system.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.9, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "D35.12",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "HVDC systems: converters, cables, and the grid operators building HVDC corridors and interconnectors. AC distribution grids are out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

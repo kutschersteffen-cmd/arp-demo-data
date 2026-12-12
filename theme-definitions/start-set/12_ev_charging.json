@@ -1,0 +1,245 @@
+{
+  "theme_id": "theme_start_12",
+  "name": "EV charging",
+  "description": "Companies that make electric vehicle chargers and build and run public, fleet and truck charging networks.",
+  "activities": [
+    {
+      "activity_id": "act_ev_charging_1",
+      "name": "Charging hardware manufacturing",
+      "in_scope_description": "Manufacture of AC and DC chargers for electric vehicles, from home wallboxes to high-power fast chargers, including their power modules and connectors.",
+      "out_of_scope_description": "Chargers for phones and small devices, and on-board vehicle chargers.",
+      "seed_keywords": [
+        "EV charger",
+        "EV chargers",
+        "wallbox",
+        "DC fast charger",
+        "fast charger",
+        "fast chargers",
+        "charging station"
+      ],
+      "contextual_keywords": [
+        "electric vehicle",
+        "kW",
+        "charging"
+      ],
+      "exclusion_keywords": [
+        "smartphone",
+        "phone charger"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1804",
+        "doc_type": "other",
+        "quote": "‘recharging point’ means a fixed or mobile, on-grid or off-grid interface for the transfer of electricity to an electric vehicle",
+        "location": "Regulation (EU) 2023/1804 (Alternative Fuels Infrastructure Regulation), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘recharging point’ means a fixed or mobile, on-grid or off-grid interface for the transfer of electricity to an electric vehicle",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804",
+          "location": "Regulation (EU) 2023/1804 (Alternative Fuels Infrastructure Regulation), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.90",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C27.12",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_ev_charging_2",
+      "name": "Charge point operation",
+      "in_scope_description": "Building and operating public or semi-public charging networks and selling the recharging service to drivers, including fast-charging hubs along highways.",
+      "out_of_scope_description": "Home charging without a service, and electricity retail with no charging business.",
+      "seed_keywords": [
+        "charge point operator",
+        "charging network",
+        "charging points",
+        "charging point",
+        "recharging point",
+        "high-power charging",
+        "charging hub",
+        "charging stations"
+      ],
+      "contextual_keywords": [
+        "electric vehicle",
+        "EV",
+        "network"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Distribution and trade of electricity",
+        "Construction (45)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1804",
+        "doc_type": "other",
+        "quote": "‘operator of a recharging point’ means the entity that is responsible for the management and operation of a recharging point and that provides a recharging service to end users",
+        "location": "Regulation (EU) 2023/1804 (Alternative Fuels Infrastructure Regulation), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘operator of a recharging point’ means the entity that is responsible for the management and operation of a recharging point and that provides a recharging service to end users",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1804",
+          "location": "Regulation (EU) 2023/1804 (Alternative Fuels Infrastructure Regulation), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "D35.14",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.22",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_ev_charging_3",
+      "name": "Truck and depot charging",
+      "in_scope_description": "Building and operating depot, en-route and megawatt charging for electric trucks and buses, including grid connection upgrades at logistics and bus depots.",
+      "out_of_scope_description": "Hydrogen refuelling (see Hydrogen fuel cells), and charging for cars only.",
+      "seed_keywords": [
+        "megawatt charging",
+        "MCS charging",
+        "depot charging",
+        "truck charging",
+        "electric truck charging",
+        "bus depot charging"
+      ],
+      "contextual_keywords": [
+        "electric trucks",
+        "fleet",
+        "MW"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Construction (45)",
+        "Distribution and trade of electricity"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "electric charging points, electricity grid connection upgrades, hydrogen fuelling stations or electric road systems (ERS)",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 6.15, substantial contribution criterion 1(a)",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "electric charging points, electricity grid connection upgrades, hydrogen fuelling stations or electric road systems (ERS)",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 6.15, substantial contribution criterion 1(a)"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "F42.11",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.22",
+          "origin": "source"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Charging hardware, charge point operation, and depot and megawatt charging for trucks and buses. Vehicles and hydrogen stations are out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

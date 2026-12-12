@@ -1,0 +1,239 @@
+{
+  "theme_id": "theme_start_10",
+  "name": "Heat pump installation",
+  "description": "Companies that make electric heat pumps, install and service them in buildings, and build large heat pumps for industry and district heating.",
+  "activities": [
+    {
+      "activity_id": "act_heat_pump_installation_1",
+      "name": "Heat pump manufacturing",
+      "in_scope_description": "Manufacture of electric heat pumps for buildings (air-source, ground-source, air-to-water) and of their compressors and key components, including factory expansions.",
+      "out_of_scope_description": "Air conditioners sold only for cooling, gas or oil boilers, and heat pump tumble dryers.",
+      "seed_keywords": [
+        "heat pump",
+        "heat pumps",
+        "air-source heat pump",
+        "ground-source heat pump",
+        "air-to-water heat pump"
+      ],
+      "contextual_keywords": [
+        "heating",
+        "buildings",
+        "factory",
+        "units"
+      ],
+      "exclusion_keywords": [
+        "tumble dryer",
+        "heat pump dryer"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "‘heat pump’ means the part of a heating system that generates a temperature difference allowing heat supply to the space or process to be heated, using an electric vapour compression cycle",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Annex, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘heat pump’ means the part of a heating system that generates a temperature difference allowing heat supply to the space or process to be heated, using an electric vapour compression cycle",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Annex, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.21",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C28.25",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_heat_pump_installation_2",
+      "name": "Heat pump installation and service",
+      "in_scope_description": "Installation, maintenance and operation of electric heat pumps in homes and commercial buildings by installers, utilities and building service companies.",
+      "out_of_scope_description": "Installation of gas boilers or air conditioning only, and sales of heat pumps without installation.",
+      "seed_keywords": [
+        "heat pump installation",
+        "heat pump installer",
+        "heat pump installers",
+        "heat pump installations"
+      ],
+      "contextual_keywords": [
+        "subsidy",
+        "homes",
+        "buildings",
+        "boiler"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Construction (45)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Installation and operation of electric heat pumps.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.16, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Installation and operation of electric heat pumps.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 4.16, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "F43.22",
+          "origin": "source"
+        },
+        {
+          "system": "NACE",
+          "code": "D35.30",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_heat_pump_installation_3",
+      "name": "Large-scale and industrial heat pumps",
+      "in_scope_description": "Manufacture and operation of large heat pumps that supply district heating networks or industrial process heat, usually in the megawatt range.",
+      "out_of_scope_description": "Building-sized heat pumps (covered above), and waste heat recovery without a heat pump.",
+      "seed_keywords": [
+        "large-scale heat pump",
+        "industrial heat pump",
+        "industrial heat pumps",
+        "district heating heat pump",
+        "large heat pump"
+      ],
+      "contextual_keywords": [
+        "MW",
+        "district heating",
+        "process heat"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of machinery and equipment n.e.c. (29)",
+        "Steam and hot water supply"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "heat pumps and geothermal energy technologies",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(d), list of net-zero technologies",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "heat pumps and geothermal energy technologies",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(d), list of net-zero technologies"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C28.25",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "D35.30",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Electric heat pumps for space heating, hot water, process heat and district heating. Air conditioners used only for cooling and gas boilers are out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

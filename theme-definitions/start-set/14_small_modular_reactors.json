@@ -1,0 +1,233 @@
+{
+  "theme_id": "theme_start_14",
+  "name": "Small modular reactors",
+  "description": "Companies that design and build small modular and advanced nuclear reactors, the utilities that order them, and the suppliers of their special fuel.",
+  "activities": [
+    {
+      "activity_id": "act_small_modular_reactors_1",
+      "name": "SMR and advanced reactor design",
+      "in_scope_description": "Designing, licensing and building small modular reactors and other advanced reactors with smaller, factory-made units, including the nuclear steam supply systems and reactor modules.",
+      "out_of_scope_description": "Large conventional reactor designs, steam methane reforming (also abbreviated SMR), and nuclear decommissioning.",
+      "seed_keywords": [
+        "small modular reactor",
+        "small modular reactors",
+        "SMR",
+        "SMRs",
+        "microreactor",
+        "microreactors",
+        "advanced reactor",
+        "advanced reactors"
+      ],
+      "contextual_keywords": [
+        "nuclear",
+        "MWe",
+        "licence",
+        "license",
+        "NRC"
+      ],
+      "exclusion_keywords": [
+        "steam methane reforming",
+        "steam methane reformer"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of fabricated metal products, except machinery and equipment (28)",
+        "Manufacture of machinery and equipment n.e.c. (29)"
+      ],
+      "source_citation": {
+        "doc_id": "nrc:advanced-reactors",
+        "doc_type": "other",
+        "quote": "SMRs are a subset of light water reactors that are designed to be more compact, scalable, and potentially safer",
+        "location": "U.S. Nuclear Regulatory Commission, Advanced Reactors overview page, Advanced Reactors overview",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://www.nrc.gov/reactors/new-reactors/smr.html",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "SMRs are a subset of light water reactors that are designed to be more compact, scalable, and potentially safer",
+          "source_url": "https://www.nrc.gov/reactors/new-reactors/smr.html",
+          "location": "U.S. Nuclear Regulatory Commission, Advanced Reactors overview page, Advanced Reactors overview"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C25.30",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_small_modular_reactors_2",
+      "name": "New nuclear build with SMRs",
+      "in_scope_description": "Utilities, developers and large power buyers that order, finance, build and operate new nuclear plants based on small modular or advanced reactors, including site permits.",
+      "out_of_scope_description": "Lifetime extensions of existing large reactors, and uranium trading.",
+      "seed_keywords": [
+        "SMR project",
+        "SMR deployment",
+        "first SMR",
+        "SMR fleet",
+        "SMR order"
+      ],
+      "contextual_keywords": [
+        "nuclear",
+        "permit",
+        "MW",
+        "data center"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Production of electricity by nuclear"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32022R1214",
+        "doc_type": "other",
+        "quote": "Construction and safe operation of new nuclear installations, for which the construction permit has been issued by 2045 by Member States’ competent authorities in accordance with applicable national law",
+        "location": "Commission Delegated Regulation (EU) 2022/1214 (Complementary Climate Delegated Act), Annex I, Section 4.27, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1214",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Construction and safe operation of new nuclear installations, for which the construction permit has been issued by 2045 by Member States’ competent authorities in accordance with applicable national law",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1214",
+          "location": "Commission Delegated Regulation (EU) 2022/1214 (Complementary Climate Delegated Act), Annex I, Section 4.27, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "D35.11",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "F42.22",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_small_modular_reactors_3",
+      "name": "Advanced reactor fuel",
+      "in_scope_description": "Enrichment, deconversion and fabrication of the special fuels many advanced reactors need, such as high-assay low-enriched uranium and TRISO fuel particles.",
+      "out_of_scope_description": "Conventional low-enriched fuel for existing large reactors, and uranium mining.",
+      "seed_keywords": [
+        "HALEU",
+        "high-assay low-enriched uranium",
+        "TRISO fuel",
+        "TRISO"
+      ],
+      "contextual_keywords": [
+        "nuclear",
+        "reactor",
+        "enrichment"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Processing of nuclear fuel"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1735",
+        "doc_type": "other",
+        "quote": "nuclear fission energy technologies, including nuclear fuel cycle technologies",
+        "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(i), list of net-zero technologies",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "critical_input",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "upstream",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "nuclear fission energy technologies, including nuclear fuel cycle technologies",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1735",
+          "location": "Regulation (EU) 2024/1735 (Net-Zero Industry Act), Article 4(1)(i), list of net-zero technologies"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C24.46",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "SMR and advanced reactor designs, new-build projects using them, and HALEU/TRISO fuel. Large conventional reactors and life extensions are out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

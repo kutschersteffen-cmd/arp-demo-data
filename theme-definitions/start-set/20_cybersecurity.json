@@ -1,0 +1,235 @@
+{
+  "theme_id": "theme_start_20",
+  "name": "Cybersecurity",
+  "description": "Companies that sell software, hardware and services that protect networks, systems, data and connected products from cyber threats.",
+  "activities": [
+    {
+      "activity_id": "act_cybersecurity_1",
+      "name": "Security software and platforms",
+      "in_scope_description": "Developing and selling software and appliances that protect networks, endpoints, identities, cloud workloads and data, such as firewalls, endpoint protection and zero trust platforms.",
+      "out_of_scope_description": "Physical security and alarm systems, and general IT software with no security function.",
+      "seed_keywords": [
+        "cybersecurity",
+        "cyber security",
+        "endpoint security",
+        "zero trust",
+        "firewall",
+        "identity security",
+        "cloud security"
+      ],
+      "contextual_keywords": [
+        "ransomware",
+        "breach",
+        "threat",
+        "platform"
+      ],
+      "exclusion_keywords": [
+        "physical security"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Computer and related activities (72)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32019R0881",
+        "doc_type": "other",
+        "quote": "‘cybersecurity’ means the activities necessary to protect network and information systems, the users of such systems, and other persons affected by cyber threats",
+        "location": "Regulation (EU) 2019/881 (Cybersecurity Act), Article 2, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0881",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘cybersecurity’ means the activities necessary to protect network and information systems, the users of such systems, and other persons affected by cyber threats",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0881",
+          "location": "Regulation (EU) 2019/881 (Cybersecurity Act), Article 2, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "J62.01",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "J58.29",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_cybersecurity_2",
+      "name": "Managed security services",
+      "in_scope_description": "Monitoring, detecting and responding to cyber attacks for clients as a managed service, including security operations centres, incident response and penetration testing.",
+      "out_of_scope_description": "General managed IT services with no security function, and guarding services.",
+      "seed_keywords": [
+        "managed security service",
+        "managed security services",
+        "managed detection and response",
+        "security operations center",
+        "security operations centre",
+        "penetration testing"
+      ],
+      "contextual_keywords": [
+        "cyber",
+        "threat",
+        "clients"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Computer and related activities (72)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32022L2555",
+        "doc_type": "other",
+        "quote": "‘managed security service provider’ means a managed service provider that carries out or provides assistance for activities relating to cybersecurity risk management",
+        "location": "Directive (EU) 2022/2555 (NIS2), Article 6, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘managed security service provider’ means a managed service provider that carries out or provides assistance for activities relating to cybersecurity risk management",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555",
+          "location": "Directive (EU) 2022/2555 (NIS2), Article 6, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "J62.02",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "J62.03",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_cybersecurity_3",
+      "name": "Product and industrial security",
+      "in_scope_description": "Securing connected products and industrial control systems, such as IoT devices, vehicles and operational technology, through embedded security, testing and vulnerability management.",
+      "out_of_scope_description": "IT security for offices only (covered above), and safety engineering with no cyber element.",
+      "seed_keywords": [
+        "OT security",
+        "industrial cybersecurity",
+        "IoT security",
+        "product security",
+        "vulnerability management"
+      ],
+      "contextual_keywords": [
+        "connected",
+        "industrial",
+        "devices"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Computer and related activities (72)"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R2847",
+        "doc_type": "other",
+        "quote": "‘product with digital elements’ means a software or hardware product and its remote data processing solutions",
+        "location": "Regulation (EU) 2024/2847 (Cyber Resilience Act), Article 3, definitions",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "‘product with digital elements’ means a software or hardware product and its remote data processing solutions",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2847",
+          "location": "Regulation (EU) 2024/2847 (Cyber Resilience Act), Article 3, definitions"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "J62.01",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Security software and platforms, managed security services, and security of connected and industrial products. Physical security is out.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}

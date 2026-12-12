@@ -1,0 +1,234 @@
+{
+  "theme_id": "theme_start_06",
+  "name": "Battery Recycling",
+  "description": "Companies that collect, repurpose and recycle used batteries and recover their metals for new batteries.",
+  "activities": [
+    {
+      "activity_id": "act_battery_recycling_1",
+      "name": "Recycling of end-of-life batteries",
+      "in_scope_description": "Collection, dismantling, shredding and recycling of end-of-life lithium-ion batteries and production scrap into black mass and recovered materials by mechanical, hydrometallurgical or pyrometallurgical processes.",
+      "out_of_scope_description": "Lead-acid battery recycling only, general scrap metal recycling, and battery collection without own processing.",
+      "seed_keywords": [
+        "battery recycling",
+        "black mass",
+        "battery recycler",
+        "battery recyclers",
+        "lithium-ion recycling",
+        "recycled batteries"
+      ],
+      "contextual_keywords": [
+        "lithium-ion",
+        "hydrometallurgical",
+        "plant",
+        "tonnes"
+      ],
+      "exclusion_keywords": [
+        "lead-acid"
+      ],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Recycling of waste and scrap"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32021R2139",
+        "doc_type": "other",
+        "quote": "Recycling of end-of-life batteries.",
+        "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.4, description of the activity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "Recycling of end-of-life batteries.",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R2139",
+          "location": "Commission Delegated Regulation (EU) 2021/2139 (EU Taxonomy Climate Delegated Act), Annex I, Section 3.4, description of the activity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "E38.32",
+          "origin": "source"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_battery_recycling_2",
+      "name": "Second-life batteries",
+      "in_scope_description": "Testing, repurposing and remanufacturing used electric vehicle batteries for a second life, mostly as stationary storage, before they are recycled.",
+      "out_of_scope_description": "New battery manufacturing, and repair of batteries in their first use.",
+      "seed_keywords": [
+        "second-life battery",
+        "second-life batteries",
+        "repurposed batteries",
+        "battery repurposing",
+        "second life batteries"
+      ],
+      "contextual_keywords": [
+        "storage",
+        "EV",
+        "electric vehicle"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Manufacture of electrical machinery and apparatus n.e.c. (31)",
+        "Recycling of waste and scrap"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32023R1542",
+        "doc_type": "other",
+        "quote": "includes a battery that has been subject to preparation for re-use, preparation for repurposing, repurposing or remanufacturing",
+        "location": "Regulation (EU) 2023/1542 (Batteries Regulation), Article 3, definition of battery",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "enabling",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "enabling",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "includes a battery that has been subject to preparation for re-use, preparation for repurposing, repurposing or remanufacturing",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1542",
+          "location": "Regulation (EU) 2023/1542 (Batteries Regulation), Article 3, definition of battery"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "C27.20",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C33.14",
+          "origin": "map_standards"
+        }
+      ]
+    },
+    {
+      "activity_id": "act_battery_recycling_3",
+      "name": "Refining of recovered battery metals",
+      "in_scope_description": "Refining black mass and recovered battery materials into battery-grade lithium, nickel, cobalt and manganese compounds that go back into cathode production.",
+      "out_of_scope_description": "Refining of primary ores (see Critical minerals processing), and trading of recycled metals without own processing.",
+      "seed_keywords": [
+        "recycled lithium",
+        "recycled nickel",
+        "recycled cobalt",
+        "recovered lithium",
+        "recovered cobalt"
+      ],
+      "contextual_keywords": [
+        "battery-grade",
+        "black mass",
+        "cathode"
+      ],
+      "exclusion_keywords": [],
+      "contextual_window_words": 50,
+      "core_sectors": [
+        "Re-processing of secondary other non-ferrous metals into new other non-ferrous metals"
+      ],
+      "source_citation": {
+        "doc_id": "eurlex:32024R1252",
+        "doc_type": "other",
+        "quote": "including the sorting and pre-treatment of waste, and its processing into secondary raw materials",
+        "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of Union recycling capacity",
+        "grounded": false,
+        "page": null,
+        "sheet": null,
+        "company_id": null,
+        "source_filename": null,
+        "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+        "content_key": null,
+        "span_text": null,
+        "char_start": null,
+        "char_end": null,
+        "match_method": null,
+        "match_score": null,
+        "passage_id": null,
+        "chunk_id": null,
+        "table_ref": null,
+        "parser_version": null
+      },
+      "standards_mapping": null,
+      "tier": "core",
+      "lifecycle_stage": null,
+      "criticality_flag": false,
+      "contrast_statements": [],
+      "human_approved": true,
+      "value_chain_role": "core",
+      "criteria": [],
+      "citations": [
+        {
+          "quote": "including the sorting and pre-treatment of waste, and its processing into secondary raw materials",
+          "source_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1252",
+          "location": "Regulation (EU) 2024/1252 (Critical Raw Materials Act), Article 2, definition of Union recycling capacity"
+        }
+      ],
+      "out_of_scope_citations": [],
+      "sector_codes": [
+        {
+          "system": "NACE",
+          "code": "E38.32",
+          "origin": "map_standards"
+        },
+        {
+          "system": "NACE",
+          "code": "C24.45",
+          "origin": "map_standards"
+        }
+      ]
+    }
+  ],
+  "kpis": [],
+  "scope": "Recycling of end-of-life lithium-ion batteries (black mass, hydro- and pyrometallurgy), second-life use, and refining of recovered metals. Not primary mining.",
+  "technologies": [],
+  "definitions": [],
+  "thresholds": [],
+  "checklist_report": {},
+  "kind": "activity",
+  "risk_terms": []
+}
