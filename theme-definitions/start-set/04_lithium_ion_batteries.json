@@ -10,8 +10,8 @@
       "out_of_scope_description": "Primary non-rechargeable batteries, lead-acid batteries, and resale of cells made by others.",
       "seed_keywords": [
         "lithium-ion battery",
-        "lithium-ion batteries",
         "battery cell",
+        "lithium-ion batteries",
         "battery cells",
         "gigafactory",
         "gigafactories",
@@ -85,8 +85,8 @@
       "out_of_scope_description": "Mining and refining of the raw lithium, nickel, cobalt and graphite (see Critical minerals processing), and general chemicals.",
       "seed_keywords": [
         "cathode active material",
-        "cathode materials",
         "anode material",
+        "cathode materials",
         "anode materials",
         "battery separator",
         "precursor cathode active material",
@@ -160,11 +160,11 @@
       "in_scope_description": "Assembly of lithium-ion cells into modules and battery packs with battery management systems for electric vehicles, machines and storage systems, sold or used in own vehicles.",
       "out_of_scope_description": "Cell manufacturing itself, and complete stationary storage systems (see Grid-scale battery storage).",
       "seed_keywords": [
-        "battery pack",
-        "battery packs",
         "EV battery",
-        "EV batteries",
         "battery management system",
+        "EV batteries",
+        "EV battery pack",
+        "EV battery packs",
         "battery module"
       ],
       "contextual_keywords": [

@@ -153,9 +153,9 @@
       "out_of_scope_description": "Electric arc furnaces that run only on scrap with no DRI or HBI input, and downstream steel processing.",
       "seed_keywords": [
         "hot briquetted iron",
-        "HBI",
         "DRI-EAF",
-        "DRI-based EAF"
+        "DRI-based EAF",
+        "hot-briquetted iron"
       ],
       "contextual_keywords": [
         "DRI",

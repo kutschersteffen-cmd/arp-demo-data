@@ -240,11 +240,12 @@
       "in_scope_description": "Back-end assembly, testing and packaging of chips, including advanced packaging and chiplet integration, by chipmakers or outsourced assembly and test companies.",
       "out_of_scope_description": "Consumer product packaging, and printed circuit board assembly.",
       "seed_keywords": [
-        "advanced packaging",
-        "chip packaging",
+        "advanced semiconductor packaging",
+        "semiconductor packaging",
         "chiplet",
         "chiplets",
-        "OSAT"
+        "OSAT",
+        "advanced chip packaging"
       ],
       "contextual_keywords": [
         "semiconductor",

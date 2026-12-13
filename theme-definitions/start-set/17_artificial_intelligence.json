@@ -10,8 +10,8 @@
       "out_of_scope_description": "Narrow analytics without machine learning, and research groups with no product.",
       "seed_keywords": [
         "large language model",
-        "large language models",
         "foundation model",
+        "large language models",
         "foundation models",
         "generative AI",
         "LLM",
@@ -87,11 +87,10 @@
       "out_of_scope_description": "General IT services with no AI component, and consumer apps that only resell a model.",
       "seed_keywords": [
         "AI agent",
-        "AI agents",
         "AI assistant",
+        "AI agents",
         "machine learning platform",
-        "AI software",
-        "artificial intelligence"
+        "AI software"
       ],
       "contextual_keywords": [
         "enterprise",
@@ -162,8 +161,8 @@
       "out_of_scope_description": "General-purpose CPUs and PCs, and gaming graphics cards sold for gaming.",
       "seed_keywords": [
         "AI accelerator",
-        "AI accelerators",
         "AI chip",
+        "AI accelerators",
         "AI chips",
         "AI server",
         "AI servers",

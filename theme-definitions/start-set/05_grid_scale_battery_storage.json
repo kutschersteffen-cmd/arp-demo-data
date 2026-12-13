@@ -10,9 +10,9 @@
       "out_of_scope_description": "Home batteries behind the meter, EV battery packs, and pumped hydropower storage.",
       "seed_keywords": [
         "battery energy storage system",
+        "grid-scale battery",
         "battery energy storage",
         "BESS",
-        "grid-scale battery",
         "utility-scale battery",
         "grid-scale storage",
         "utility-scale storage"
@@ -163,8 +163,8 @@
       "out_of_scope_description": "Pumped hydropower storage, hydrogen storage, and short-duration lithium-ion systems (covered above).",
       "seed_keywords": [
         "flow battery",
-        "flow batteries",
         "vanadium redox",
+        "flow batteries",
         "long-duration energy storage",
         "iron-air battery",
         "long-duration storage"
