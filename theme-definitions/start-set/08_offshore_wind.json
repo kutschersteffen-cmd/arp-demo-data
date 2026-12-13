@@ -10,10 +10,10 @@
       "out_of_scope_description": "Onshore wind farms, and offshore oil and gas platforms.",
       "seed_keywords": [
         "offshore wind",
+        "floating wind",
         "offshore wind farm",
         "offshore wind farms",
         "offshore windfarm",
-        "floating wind",
         "floating offshore wind"
       ],
       "contextual_keywords": [
@@ -86,8 +86,8 @@
       "out_of_scope_description": "Turbines built only for onshore sites, and general steel fabrication with no wind use.",
       "seed_keywords": [
         "offshore wind turbine",
-        "offshore wind turbines",
         "monopile",
+        "offshore wind turbines",
         "monopiles",
         "jacket foundation",
         "floating foundation"

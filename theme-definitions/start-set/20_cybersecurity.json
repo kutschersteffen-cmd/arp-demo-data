@@ -9,11 +9,12 @@
       "in_scope_description": "Developing and selling software and appliances that protect networks, endpoints, identities, cloud workloads and data, such as firewalls, endpoint protection and zero trust platforms.",
       "out_of_scope_description": "Physical security and alarm systems, and general IT software with no security function.",
       "seed_keywords": [
-        "cybersecurity",
-        "cyber security",
+        "cybersecurity company",
+        "cybersecurity platform",
+        "cybersecurity provider",
+        "cybersecurity firm",
         "endpoint security",
         "zero trust",
-        "firewall",
         "identity security",
         "cloud security"
       ],
@@ -164,8 +165,7 @@
         "OT security",
         "industrial cybersecurity",
         "IoT security",
-        "product security",
-        "vulnerability management"
+        "product security"
       ],
       "contextual_keywords": [
         "connected",

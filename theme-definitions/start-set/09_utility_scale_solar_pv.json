@@ -10,8 +10,8 @@
       "out_of_scope_description": "Residential rooftop installations, solar thermal heating, and concentrated solar power.",
       "seed_keywords": [
         "solar park",
-        "solar parks",
         "solar farm",
+        "solar parks",
         "solar farms",
         "utility-scale solar",
         "solar power plant",
@@ -89,8 +89,8 @@
       "out_of_scope_description": "Electronic-grade silicon for chips, and module distribution without own manufacturing.",
       "seed_keywords": [
         "solar module",
-        "solar modules",
         "PV module",
+        "solar modules",
         "PV modules",
         "solar cell",
         "solar cells",
@@ -172,8 +172,8 @@
       "out_of_scope_description": "Inverters for motor drives with no solar use, and fixed mounting structures with no tracking.",
       "seed_keywords": [
         "solar inverter",
-        "solar inverters",
         "string inverter",
+        "solar inverters",
         "string inverters",
         "solar tracker",
         "solar trackers"

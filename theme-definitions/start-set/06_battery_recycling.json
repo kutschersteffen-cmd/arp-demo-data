@@ -10,11 +10,12 @@
       "out_of_scope_description": "Lead-acid battery recycling only, general scrap metal recycling, and battery collection without own processing.",
       "seed_keywords": [
         "battery recycling",
-        "black mass",
         "battery recycler",
         "battery recyclers",
         "lithium-ion recycling",
-        "recycled batteries"
+        "recycled batteries",
+        "black mass recycling",
+        "battery black mass"
       ],
       "contextual_keywords": [
         "lithium-ion",
@@ -82,9 +83,9 @@
       "out_of_scope_description": "New battery manufacturing, and repair of batteries in their first use.",
       "seed_keywords": [
         "second-life battery",
+        "battery repurposing",
         "second-life batteries",
         "repurposed batteries",
-        "battery repurposing",
         "second life batteries"
       ],
       "contextual_keywords": [
