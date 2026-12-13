@@ -18,6 +18,34 @@ They were taken from the pack on branch `claude/project-thread-uqr9a6` and added
 
 Since 2026-12-07 the 37 radar themes carry readable names ("Digital-asset and stablecoin regulation" instead of the clustering's top terms "digital, asset, digital asset"). Only the `representative_label` text of the clusters in the `topic_periods` documents changed (42 replacements); counts, scores and ids are untouched.
 
+Since 2026-12-13 the package holds showable data for the newer screens (built on v2 main 49121be, checked by a fresh
+import on main 93b13ca). The scripts that made it are in `build-2026-12-13/` (they need a running stack with
+`config/users.e2e.json`):
+
+- **Rating Builder 2:** the format-2 rating "Transition plan quality" (pillars Ambition, Governance, Delivery; a cap on
+  new unabated coal, a notch on missed progress). v1 ratified, v2 a draft with other weights; an approved override
+  (Duke Energy to A) and a pending one (NextEra to AA). `rating.py`.
+- **Design Studio:** the ratified project scorecard "Transition plan credibility" with one assessment run, and 1 to 4
+  decarbonisation levers per Climate transition company as analyst inputs, each read from that company's own report
+  in this pack (Argus does not extract levers yet). The framework places all 10 companies; none is "Not placed".
+  `ds_scorecard.py`, `levers.py`.
+- **Theme graph and drivers:** the electrolyser theme graph (`tax_electrolyser_makers` v1, 13 approved nodes, 13
+  approved edges from the STRATA pilot) with 29 company exposures; the classification backbone imported from
+  `phase2-sources` (NACE, CPA, HS, CN, EXIOBASE); NACE classes for 8 steel and cement companies; four drivers with
+  a quote from their official page: EU Net-Zero Industry Act, EU Critical Raw Materials Act (Iridium link left
+  proposed for the review queue), US clean hydrogen production credit, EU CBAM (NACE code links). `theme_graph*.py`,
+  `drivers*.py`, `classifications.csv` (`arp db companies classify --csv`).
+- **StewardIQ votes:** the N-PX records and the voting demo set are loaded, and the Nucor and Kinder Morgan meetings
+  are evaluated, so the overview shows 23 votes to decide. Before that, 19 companies that existed twice (once with a
+  CIK, once with an ISIN, e.g. Apple, Microsoft, Chevron) were merged with `arp db companies merge`.
+- **Document index:** re-cut with chunker 2 (53,223 chunks, the old chunker-1 rows removed).
+- **Two groups of reports.** Parsed *and* indexed (an extraction starts at retrieval): the 19 annual reports and SEC
+  filings of the ten showcase companies above. Parsed live in the demo (no stored parse, so the run shows parsing):
+  PowerCell (66 pages, about 4.5 minutes with docling on 4 CPU cores), HydrogenPro (113 pages) and Burckhardt
+  Compression (168 pages). The text reader (`pdf_parser=text` in the Argus profile settings) parses them in seconds.
+  Before a live docling parse run `scripts/launch_jupyter.sh check`: it must print `ok model cache docling`; from v2
+  PR #592 on it also fails when torchvision does not match torch.
+
 The package also carries the lean Pyodide tarball `pyodide-0.29.3-arp.tar.bz2`, so the Python sandbox works without a
 second download.
 
@@ -31,7 +59,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (358 MB, 4 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (367 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -47,7 +75,7 @@ second download.
        createdb -h "$PGDATA" -U arp arp && psql -h "$PGDATA" -U arp arp -c 'create extension vector'
 
    In `backend/.env`: `ARP_LAUNCH_POSTGRES=conda` and `ARP_POSTGRES_DSN=postgresql+psycopg://arp@/arp?host=<PGDATA>`
-   (the absolute path). A Postgres the bank already runs works too: an empty database with `create extension vector`
+   (the absolute path). A Postgres the corporate environment already runs works too: an empty database with `create extension vector`
    and its DSN in `ARP_POSTGRES_DSN`. pgvector is required (the first migration creates the extension).
 
    **pgserver (fallback, Python 3.12 or older).** `pip install pgserver`, then:
@@ -76,7 +104,7 @@ second download.
 
 ## What is not real
 
-All model answers were made with Claude in a cloud prep session (no Gemini key there); a run in the bank with Gemini can
-answer differently. ESG values, controversial revenue shares, transition grades and the June to October 2026 holdings
+All model answers were made with Claude in a cloud prep session (no Gemini key there); a run in the corporate environment with
+Gemini can answer differently. ESG values, controversial revenue shares, transition grades and the June to October 2026 holdings
 history are simulated. The Theme Radar scans use real news and filing feeds with a fixed as-of date per week; they are a sample, not a complete picture. The US risk factors are real 10-K text (20 SEC filings). The War-Room engagements, commitments and the Triage Inbox items are invented; the votes are the
 real N-PX records of iShares MSCI World.
