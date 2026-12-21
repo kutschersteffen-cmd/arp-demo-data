@@ -46,6 +46,23 @@ import on main 93b13ca). The scripts that made it are in `build-2026-12-13/` (th
   Before a live docling parse run `scripts/launch_jupyter.sh check`: it must print `ok model cache docling`; from v2
   PR #592 on it also fails when torchvision does not match torch.
 
+Since 2026-12-21 the package is rebuilt on v2 main d3ea217 (Alembic 0033_stw_policy_versions; checked by a fresh
+import into an empty database, then the user journeys and a route walk on it):
+
+- **Document index sections fixed:** 31,688 of the 53,223 chunks pointed at a section of an older cut (the 0032
+  migration labelled the old sections chunker 2), so a Desk source showed a bare heading. Chunks and sections were
+  cut again from the stored parses; same 53,223 chunks and 11,929 sections, every chunk now inside its section, all
+  MiniLM vectors kept (same chunk ids).
+- **Empty duplicate companies removed:** the 19 companies merged away on 2026-12-13 (e.g. "KINDER MORGAN", "APPLE")
+  had no rows left anywhere but still matched a name search before their survivor. They are deleted; each survivor
+  keeps its `MERGED_INTO` alias. 2,558 companies.
+- **Votes linked to companies:** `arp stewardship link-meetings --apply` linked 3,518 of 4,131 N-PX meetings to
+  registry companies, so Ask can answer vote questions by company name.
+
+The steps are in `build-2026-12-21/` (`recut_index.py` with `ARP_POSTGRES_DSN` set, run from `backend/`;
+`delete_merged_shells.sql`). The pack was cut from a database the journeys never touched, and its folders are the
+2026-12-13 ones unchanged.
+
 The package also carries the lean Pyodide tarball `pyodide-0.29.3-arp.tar.bz2`, so the Python sandbox works without a
 second download.
 
@@ -59,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (367 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (369 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
