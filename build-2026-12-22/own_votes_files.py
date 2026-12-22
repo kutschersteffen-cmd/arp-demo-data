@@ -3,7 +3,8 @@
     PYTHONPATH=<v2>/backend python own_votes_files.py RAW_DIR DSN OUT_DIR
 
 RAW_DIR holds the public vote disclosure as fetched: `meetings_<year>.json` ({"data": [one row per meeting and fund]})
-and `ballots_<year>.jsonl` ({"meeting_id", "items": [[seq, number, text, management recommendation, [votes], notes, _]]}).
+and `ballots_<year>.jsonl` ({"meeting_id", "items": [[seq, number, text, management recommendation, [votes], reason, _]]}).
+The reason is the published text as it is (`published_reason` makes it neutral and drops repeated parts).
 DSN is the database the votes go into: its companies, holdings and N-PX meetings decide which company a meeting is of.
 
 The loader links a meeting to a company by ISIN or CUSIP only, but most records carry a national number (SEDOL and the
@@ -161,15 +162,32 @@ def against_management(recommended: str, vote: str) -> bool:
     return vote == "Against" and recommended == "For"  # abstained or did not vote: neither side
 
 
+# Who the published reasons speak of, in our own words. The order matters: the first pattern that fits wins.
+_SPEAKER = [(re.compile(p), w) for p, w in (
+    (r"\bDWS (?:will|vill)\b", "we will"), (r"\bDWS considers\b", "we consider"), (r"\bDWS supports\b", "we support"),
+    (r"\bDWS votes\b", "we vote"), (r"\bby DWS\b", "by us"), (r"\bDWS GUIDELINES\b", "OUR GUIDELINES"), (r"\bthe DWS\b", "our"),
+    (r"\bDWS\b", "our"))]
+_SENTENCE_START = re.compile(r"(^|[.:!?]\s+|\n\s*|- )(we|our)\b")
+
+
+def published_reason(text: str | None) -> str:
+    """The published reason without `NA` and repeated parts, with "we" and "our" for the name of the manager."""
+    parts = dict.fromkeys(p.strip() for p in (text or "").split("<br>"))
+    reason = "\n".join(p for p in parts if p not in ("", "NA"))
+    for pattern, words in _SPEAKER:
+        reason = pattern.sub(words, reason)
+    return _SENTENCE_START.sub(lambda m: m[1] + m[2].capitalize(), reason)
+
+
 def proposals(items: list) -> list[dict]:
     out = []
-    for _seq, number, text, recommended, votes, _notes, _ in items:
+    for _seq, number, text, recommended, votes, reason, _ in items:
         cast = {v for v in votes if v and v != "None"}
         if not cast or not (text or "").strip():
             continue
         (vote,) = cast  # every fund's vote on an item is the same
         out.append({"item_number": number, "proposal_text": text.strip(), "mgmt_rec": recommended or "",
-                    "house_vote": "Do Not Vote" if vote == "Did Not Vote" else vote, "rationale": "",
+                    "house_vote": "Do Not Vote" if vote == "Did Not Vote" else vote, "rationale": published_reason(reason),
                     "voted_against_mgmt": against_management(recommended or "", vote)})
     return out
 
