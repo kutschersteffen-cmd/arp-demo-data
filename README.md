@@ -152,8 +152,16 @@ company's name** and country. The steps and the exceptions are in `build-2026-12
 filing has a meeting with the same name and day, 3,142 links agree; 5 name another share line of the same issuer and 2
 (HKT) are not linked.
 
-A vote counts as against management when it differs from the recommendation; an abstention never does. The website
-publishes no reasons, so `rationale` is empty. The iShares MSCI World records (source `npx_urth_demo`) stay as they were;
-from v2 PR #872 on, Ask and the monitoring answer "how did we vote" from our own votes only. The database is now at
+A vote counts as against management when it differs from the recommendation; an abstention never does. The iShares
+MSCI World records (source `npx_urth_demo`) stay as they were; from v2 PR #872 on, Ask and the monitoring answer "how did we vote" from our own votes only. The database is now at
 Alembic 0043_vote_funds: **the import needs v2 main ee128fbf or later**, and questions about all votes need PR #872. Only
 `db.sql` and the revision in `manifest.json` changed (`build-2026-12-22/replace_db.py`); checked by a fresh import.
+
+Since 2026-12-22 (fourth change that day) 23,528 of these 108,271 votes also carry the **reason** the vote disclosure
+website publishes, in `vote_decisions.rationale`; only that column changed. Of the votes against management 653 of 10,750
+have a reason in 2024 (the website starts in October 2024), 8,836 of 9,025 in 2025 and 8,604 of 8,808 in 2026. The
+reasons are word for word, except that the manager's name reads "we", "our" or "us", repeats of the same text are dropped
+and 1,850 reasons are shortened: 1,810 quoted the manager's guidelines in full, 40 named an internal watchlist. Their
+place reads `[Shortened: …]`; of a quote the number of its section stays. About 200 reasons mention the proxy adviser. The
+step is `build-2026-12-22/add_vote_reasons.py`, then the loader
+`ingest_vds.py` and `replace_db.py`. The package without the reasons is in this repository's history at commit 91c1cb5.
