@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (367 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (373 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -138,3 +138,15 @@ filing says whether a vote was for or against management's recommendation, not w
 59,786 votes are now against management (before: 1,894). Only `vote_decisions.against_management` (3,701 rows) and
 `vote_items.management_recommendation` (4,018 rows) changed; every other row and file is the same. The step is
 `build-2026-12-22/reread_votes.py`; checked by a fresh import on v2 main 976b389.
+
+Since 2026-12-22 (third change that day) the package also holds the **votes of our own funds**, taken from the public
+vote disclosure website: 10,357 meetings from January 2024 to 21 December 2026 with 111,064 votes, 29,052 of them
+against management (26.16 %), source `vds`. They are the meetings of the seven ETFs whose holdings are in this package,
+under plain names (MSCI World ETF, MSCI Emerging Markets ETF, MSCI Europe ETF, S&P 500 ETF, Euro Stoxx 50 ETF, DAX ETF,
+Artificial Intelligence and Big Data ETF). 8,633 meetings are linked to a company of this package (by ISIN, CUSIP or
+name and country); most others are companies the ETFs no longer hold. In the holdings of MSCI World, the companies with
+at least one meeting make up 97 of 98.3 % weight. A vote counts as against management when it differs from the
+recommendation; an abstention never does. The website publishes no reasons, so `rationale` is empty. The iShares MSCI
+World records (source `npx_urth_demo`) stay as they were; from v2 PR #872 on, Ask answers "how did we vote" from our own
+votes only. The database is now at Alembic 0043_vote_funds: **the import needs v2 main ee128fbf or later**. Only `db.sql`
+and the revision in `manifest.json` changed (`build-2026-12-22/replace_db.py`); checked by a fresh import.
