@@ -140,13 +140,20 @@ filing says whether a vote was for or against management's recommendation, not w
 `build-2026-12-22/reread_votes.py`; checked by a fresh import on v2 main 976b389.
 
 Since 2026-12-22 (third change that day) the package also holds the **votes of our own funds**, taken from the public
-vote disclosure website: 10,357 meetings from January 2024 to 21 December 2026 with 111,064 votes, 29,052 of them
-against management (26.16 %), source `vds`. They are the meetings of the seven ETFs whose holdings are in this package,
+vote disclosure website: 9,988 meetings from January 2024 to 21 December 2026 with 108,271 votes, 28,583 of them
+against management (26.4 %), source `vds`. They are the meetings of the seven ETFs whose holdings are in this package,
 under plain names (MSCI World ETF, MSCI Emerging Markets ETF, MSCI Europe ETF, S&P 500 ETF, Euro Stoxx 50 ETF, DAX ETF,
-Artificial Intelligence and Big Data ETF). 8,633 meetings are linked to a company of this package (by ISIN, CUSIP or
-name and country); most others are companies the ETFs no longer hold. In the holdings of MSCI World, the companies with
-at least one meeting make up 97 of 98.3 % weight. A vote counts as against management when it differs from the
-recommendation; an abstention never does. The website publishes no reasons, so `rationale` is empty. The iShares MSCI
-World records (source `npx_urth_demo`) stay as they were; from v2 PR #872 on, Ask answers "how did we vote" from our own
-votes only. The database is now at Alembic 0043_vote_funds: **the import needs v2 main ee128fbf or later**. Only `db.sql`
-and the revision in `manifest.json` changed (`build-2026-12-22/replace_db.py`); checked by a fresh import.
+Artificial Intelligence and Big Data ETF). A meeting the website lists twice (same company, day, type and votes) is in
+the package once; for A and H shares it is linked to the line with the larger holding.
+
+8,344 meetings are linked to a company of this package; most others are companies the ETFs no longer hold. The website
+often gives a national number instead of an ISIN, so many links, and with them **`vote_meetings.isin`, come from the
+company's name** and country. The steps and the exceptions are in `build-2026-12-22/own_votes_files.py`. Where the iShares
+filing has a meeting with the same name and day, 3,142 links agree; 5 name another share line of the same issuer and 2
+(HKT) are not linked.
+
+A vote counts as against management when it differs from the recommendation; an abstention never does. The website
+publishes no reasons, so `rationale` is empty. The iShares MSCI World records (source `npx_urth_demo`) stay as they were;
+from v2 PR #872 on, Ask and the monitoring answer "how did we vote" from our own votes only. The database is now at
+Alembic 0043_vote_funds: **the import needs v2 main ee128fbf or later**, and questions about all votes need PR #872. Only
+`db.sql` and the revision in `manifest.json` changed (`build-2026-12-22/replace_db.py`); checked by a fresh import.

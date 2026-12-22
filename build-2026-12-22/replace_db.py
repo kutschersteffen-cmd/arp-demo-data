@@ -3,7 +3,8 @@
     python replace_db.py OLD_PACK DSN NEW_PACK
 
 DSN is a database made from this pack's own `db.sql` (`psql -f`), then `arp db upgrade` and, for the votes of our own
-funds, `backend/scripts/ingest_vds.py --data-dir <files> --years 2024 2025 2026 --customer-id 1` (v2 main 350dc708).
+funds, `own_votes_files.py` for the files and `backend/scripts/ingest_vds.py --data-dir <files> --years 2024 2025 2026
+--customer-id 1` (v2 main 350dc708) to load them.
 Not a database `demo_pack.py import` filled: that one holds the paths of this machine.
 """
 from __future__ import annotations
