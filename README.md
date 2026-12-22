@@ -125,3 +125,10 @@ All model answers were made with Claude in a cloud prep session (no Gemini key t
 Gemini can answer differently. ESG values, controversial revenue shares, transition grades and the June to October 2026 holdings
 history are simulated. The Theme Radar scans use real news and filing feeds with a fixed as-of date per week; they are a sample, not a complete picture. The US risk factors are real 10-K text (20 SEC filings). The War-Room engagements, commitments and the Triage Inbox items are invented; the votes are the
 real N-PX records of iShares MSCI World.
+
+Since 2026-12-22 the framework "Climate transition" (`fw_climate_transition`) is converted to one verdict engine
+(v2 spec `one-verdict-engine`): version 2 carries the metrics of its scorecard groups (Ambition, Governance,
+Delivery; the two components without metrics, Levers and Resources, are gone), version 1 is retired. Made with
+`arp db verdict-migrate --apply` on the previous release and ratified by a second user. The 10 companies keep
+their grades; 4 scores move by 0.1 (rounding). Only the two `design_studio_frameworks` rows of `app_documents`
+changed. The new upgrade guard of v2 (0042) refuses the old pack, so this pack is the one to use from then on.
