@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (369 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (367 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -132,3 +132,9 @@ Delivery; the two components without metrics, Levers and Resources, are gone), v
 `arp db verdict-migrate --apply` on the previous release and ratified by a second user. The 10 companies keep
 their grades; 4 scores move by 0.1 (rounding). Only the two `design_studio_frameworks` rows of `app_documents`
 changed. The new upgrade guard of v2 (0042) refuses the old pack, so this pack is the one to use from then on.
+
+Since 2026-12-22 (second change that day) the votes are read again with the corrected N-PX reading (v2 PR #866): an N-PX
+filing says whether a vote was for or against management's recommendation, not what management recommended. 2,011 of the
+59,786 votes are now against management (before: 1,894). Only `vote_decisions.against_management` (3,701 rows) and
+`vote_items.management_recommendation` (4,018 rows) changed; every other row and file is the same. The step is
+`build-2026-12-22/reread_votes.py`; checked by a fresh import on v2 main 976b389.
