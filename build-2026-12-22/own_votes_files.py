@@ -1,9 +1,11 @@
 """Turns the vote records of our own funds into the files `backend/scripts/ingest_vds.py` loads, with neutral fund names.
 
-    PYTHONPATH=<v2>/backend python own_votes_files.py RAW_DIR DSN OUT_DIR
+    PYTHONPATH=<v2>/backend python own_votes_files.py RAW_DIR DSN OUT_DIR HOUSE
 
 RAW_DIR holds the public vote disclosure as fetched: `meetings_<year>.json` ({"data": [one row per meeting and fund]})
-and `ballots_<year>.jsonl` ({"meeting_id", "items": [[seq, number, text, management recommendation, [votes], notes, _]]}).
+and `ballots_<year>.jsonl` ({"meeting_id", "items": [[seq, number, text, management recommendation, [votes], reason, _]]}).
+The reason is the published text as it is (`published_reason` makes it neutral, drops repeated parts and shortens it).
+HOUSE is the manager's name as the reasons write it; it is an argument because it must not stand in this repository.
 DSN is the database the votes go into: its companies, holdings and N-PX meetings decide which company a meeting is of.
 
 The loader links a meeting to a company by ISIN or CUSIP only, but most records carry a national number (SEDOL and the
@@ -18,6 +20,7 @@ A meeting listed twice (same company, day, type and votes) is written once.
 from __future__ import annotations
 
 import collections
+import itertools
 import json
 import re
 import sys
@@ -161,20 +164,55 @@ def against_management(recommended: str, vote: str) -> bool:
     return vote == "Against" and recommended == "For"  # abstained or did not vote: neither side
 
 
-def proposals(items: list) -> list[dict]:
+def _neutral(house: str) -> list[tuple[re.Pattern[str], str]]:
+    """Who the published reasons speak of, in our own words. The order matters: the first pattern that fits wins."""
+    return [(re.compile(p.replace("HOUSE", re.escape(house))), w) for p, w in (
+        (r"\bHOUSE (?:will|vill)\b", "we will"), (r"\bHOUSE considers\b", "we consider"), (r"\bHOUSE supports\b", "we support"),
+        (r"\bHOUSE votes\b", "we vote"), (r"\bby HOUSE\b", "by us"), (r"\bHOUSE GUIDELINES\b", "OUR GUIDELINES"), (r"\bthe HOUSE\b", "our"),
+        (r"\bHOUSE\b", "our"))]
+
+
+_SENTENCE_START = re.compile(r"(^|[.:!?]\s+|\n\s*|- )(we|our)\b")
+_QUOTED = re.compile(r"\s*^ *(?:OUR GUIDELINES *|In evaluating resolutions that [^\n]*:)$(.*)\Z", re.M | re.S)
+_SECTION = re.compile(r"^\s*(\d+(?:\.\d+)+)", re.M)
+_WATCHLIST = re.compile(r"^[ \t]*-?[ \t]*The company is on (?:the|our)\s+watchlist.*$", re.M | re.I)
+
+
+def shortened(reason: str) -> str:
+    """The reason without the guidelines some reasons quote at their end, and without the sentence about a watchlist. Their place is
+    marked; of a quote the number of its section stays, so that the reason still names its guideline."""
+
+    def section(quote: re.Match[str]) -> str:
+        numbers = [n.split(".") for n in _SECTION.findall(quote[1])]
+        same = itertools.takewhile(lambda parts: len(set(parts)) == 1, zip(*numbers))
+        return f"\n{'.'.join(p[0] for p in same)}. [Shortened: the quoted guideline is left out]"
+
+    return _WATCHLIST.sub("- [Shortened: one sentence is left out]", _QUOTED.sub(section, reason))
+
+
+def published_reason(text: str | None, house: str) -> str:
+    """The published reason without `NA` and repeated parts, with "we" and "our" for `house`, the name of the manager; shortened."""
+    parts = dict.fromkeys(p.strip() for p in (text or "").split("<br>"))
+    reason = "\n".join(p for p in parts if p not in ("", "NA"))
+    for pattern, words in _neutral(house):
+        reason = pattern.sub(words, reason)
+    return shortened(_SENTENCE_START.sub(lambda m: m[1] + m[2].capitalize(), reason))
+
+
+def proposals(items: list, house: str) -> list[dict]:
     out = []
-    for _seq, number, text, recommended, votes, _notes, _ in items:
+    for _seq, number, text, recommended, votes, reason, _ in items:
         cast = {v for v in votes if v and v != "None"}
         if not cast or not (text or "").strip():
             continue
         (vote,) = cast  # every fund's vote on an item is the same
         out.append({"item_number": number, "proposal_text": text.strip(), "mgmt_rec": recommended or "",
-                    "house_vote": "Do Not Vote" if vote == "Did Not Vote" else vote, "rationale": "",
+                    "house_vote": "Do Not Vote" if vote == "Did Not Vote" else vote, "rationale": published_reason(reason, house),
                     "voted_against_mgmt": against_management(recommended or "", vote)})
     return out
 
 
-def main(raw: Path, dsn: str, out: Path) -> None:
+def main(raw: Path, dsn: str, out: Path, house: str) -> None:
     companies, how, meetings = Companies(dsn), collections.Counter(), {}
     out.mkdir(parents=True, exist_ok=True)
     for year in YEARS:
@@ -183,7 +221,7 @@ def main(raw: Path, dsn: str, out: Path) -> None:
             day = r["MeetingDate"][:10]
             if r["FundID"] not in FUNDS or day > LAST_DAY or not ballots.get(r["meetingid"]):
                 continue
-            cast = proposals(ballots[r["meetingid"]])
+            cast = proposals(ballots[r["meetingid"]], house)
             same = (strict_key(r["companyname"]), day, r["MeetingType"], json.dumps(cast))
             m = meetings.setdefault(same, {"id": r["meetingid"], "year": year, "votes": cast, "funds": {}, "companies": set(), "row": r})
             m["funds"][r["FundID"]] = None
@@ -211,4 +249,4 @@ def main(raw: Path, dsn: str, out: Path) -> None:
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3]))
+    main(Path(sys.argv[1]), sys.argv[2], Path(sys.argv[3]), sys.argv[4])
