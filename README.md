@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (373 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (376 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -165,3 +165,12 @@ and 1,850 reasons are shortened: 1,810 quoted the manager's guidelines in full, 
 place reads `[Shortened: …]`; of a quote the number of its section stays. About 200 reasons mention the proxy adviser. The
 step is `build-2026-12-22/add_vote_reasons.py`, then the loader
 `ingest_vds.py` and `replace_db.py`. The package without the reasons is in this repository's history at commit 91c1cb5.
+
+Since 2026-12-23 three companies carry their GICS sector instead of "Tech": **Alphabet and Meta are Communication Services,
+Amazon ("Amazon.com Inc.") is Consumer Discretionary**. Only these three values of `companies.sector` changed; every other
+row and file is the same. Information Technology falls from 35.4 % to 30.6 % of MSCI World and from 44.8 % to 38.3 % of the
+S&P 500, Communication Services rises by the same share. The step is `build-2026-12-23/set_sectors.py`; checked by a
+fresh import on v2 main bdf9d800. A database that is already loaded gets the same values with:
+
+    update companies set sector = 'Communication Services' where sector = 'Tech' and name in ('Alphabet Inc.', 'Meta Platforms Inc.');
+    update companies set sector = 'Consumer Discretionary' where sector = 'Tech' and name = 'Amazon.com Inc.';
