@@ -174,3 +174,15 @@ fresh import on v2 main bdf9d800. A database that is already loaded gets the sam
 
     update companies set sector = 'Communication Services' where sector = 'Tech' and name in ('Alphabet Inc.', 'Meta Platforms Inc.');
     update companies set sector = 'Consumer Discretionary' where sector = 'Tech' and name = 'Amazon.com Inc.';
+
+Since 2026-12-23 (second change that day) the **voting research of Nucor and Kinder Morgan** (83 facts, 23 recommendations)
+belongs to the meetings of our own funds instead of the iShares filing's copy of them, and the two engagement objectives of
+RWE and BASF point at our own vote item. The filing (source `npx_urth_demo`) stays complete, only as a benchmark: no
+meeting, item or vote was deleted or changed, and all row counts are the same. The recommendations were made again with
+the same guidelines; all 23 have the same direction and status, with new ids and a new audit chain. The step is
+`build-2026-12-23/move_research.py`; it needs the v2 change of 23 December that makes the filing a benchmark (an older v2
+shows the research too, but finds no fund votes to compare it with). A database that is already loaded gets the same
+change from the v2 checkout's `backend/` (a dry run without `--apply`; it refuses when somebody has worked on the
+recommendations):
+
+    ARP_POSTGRES_DSN=... PYTHONPATH=. python ../../arp-demo-data/build-2026-12-23/move_research.py --apply
