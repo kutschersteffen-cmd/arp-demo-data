@@ -186,3 +186,13 @@ change from the v2 checkout's `backend/` (a dry run without `--apply`; it refuse
 recommendations):
 
     ARP_POSTGRES_DSN=... PYTHONPATH=. python ../../arp-demo-data/build-2026-12-23/move_research.py --apply
+
+Since 2026-12-23 (third change that day) three extracted climate targets are converted right: the target year of
+**Heidelberg Materials** and of **Dow** is 2030 instead of 2030000000, and the target reduction of Dow is 15 % instead of
+15000000 %. The report's sentence also names tonnes in millions, and that "million" had been applied to the year and the
+percentage. The printed values were stored right. Only `canonical_value` and `scale_applied` changed, in 12 rows
+(`company_facts` 4, `field_observations` 3, `review_items` 3, `run_results` 2); the review decisions and the run's snapshots
+stay as they were. The step is `build-2026-12-23/set_scaled_values.py`; checked by a fresh import on v2 main 9655eb9d. A
+database that is already loaded gets the same change with:
+
+    psql <dsn> -f build-2026-12-23/set_scaled_values.sql
