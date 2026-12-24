@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (376 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (383 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -121,8 +121,8 @@ second download.
 
 ## What is not real
 
-All model answers were made with Claude in a cloud prep session (no Gemini key there); a run in the corporate environment with
-Gemini can answer differently. ESG values, controversial revenue shares, transition grades and the June to October 2026 holdings
+The model answers were made with Claude in a cloud prep session (no Gemini key there), except in the four runs of 24 December,
+which are real Gemini runs (last paragraph); a run in the corporate environment with Gemini can answer differently. ESG values, controversial revenue shares, transition grades and the June to October 2026 holdings
 history are simulated. The Theme Radar scans use real news and filing feeds with a fixed as-of date per week; they are a sample, not a complete picture. The US risk factors are real 10-K text (20 SEC filings). The War-Room engagements, commitments and the Triage Inbox items are invented; the votes are the
 real N-PX records of iShares MSCI World.
 
@@ -219,3 +219,32 @@ cleaned quote in the stored text when a value is published. The step is `build-2
 fresh import. A database that is already loaded gets the same change with (a dry run without `--apply`):
 
     python build-2026-12-24/clean_quotes.py <dsn> --apply
+
+Since 2026-12-24 (second change that day) the package holds four **real Gemini runs**, made that evening with v2 as it is:
+Gemini 3.8 Flash reads, `gemini-helium` checks. They are in the package exactly as ARP stored them, with their cost and
+all open review items; the three Argus runs also with every model call and its prompt (Theme Lab stores none). No person has
+corrected or approved a value. ARP itself accepted 9 of the 14 theme links, as it does for clear cases.
+
+| Run | What it read | Companies | Cost |
+|---|---|---|---|
+| `theme_d6da80350a9a` | Theme Lab, theme "Electrolysers Gemini" (no second model checks here) | 14 | 0.37 USD |
+| `extraction_f6e6399e454a` | Argus, climate investments and R&D | RWE, Heidelberg Materials, Nucor | 3.48 USD |
+| `extraction_2f01f7b190a1` | Argus, key figures (a trial run, so its values are not in the company ledger) | NextEra, Duke Energy, Nucor, Dow | 2.56 USD |
+| `extraction_15967dfd70e5` | Argus, executive pay, from two proxy statements that are new here | Nucor, Kinder Morgan | 1.37 USD |
+
+What to know about them:
+
+- Compared with 24 figures for 2025 that the four US companies file with the SEC, 16 are right in value, currency and period.
+  Five more have the right amount but no period and wait for a person, two revenue totals (NextEra, Duke Energy) are defined
+  differently from the filed figure, and Nucor's equity for 2025 is missing.
+- Air Products is one of the 14 theme companies, but no model read its report: it holds none of the search words.
+- The two climate investment figures of Heidelberg Materials are empty: the search did not hand their passages to the model.
+- The PDFs were read with the plain text reader (`pdf_parser=text`), not with docling. The stored index of the reports is
+  unchanged; only the passages these model calls quote were added, with the text the reader produced.
+- A few steps are missing in the stored log of the key figures run, because a report contains a character the database
+  refuses. The values are complete.
+
+Only rows and files were added: 13 runs instead of 9, 72 results instead of 49, 1,262 review items instead of 897, 63
+documents instead of 61. Not one existing row changed. The key figures need v2 main with PR #1197 or later to show their
+currency in the tables. The steps are `build-2026-12-24/restore_index.sh`, `copy_runs.py` and `add_to_pack.py`; checked by a
+fresh import. There is no short step for a database that is already loaded: import the package into a new, empty one.
