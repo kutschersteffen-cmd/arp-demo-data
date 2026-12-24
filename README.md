@@ -210,3 +210,12 @@ Listed twice > `Follow ARP for all`) or from the v2 checkout's `backend/`, both 
 without `--apply`):
 
     PYTHONPATH=. python ../../arp-demo-data/build-2026-12-23/merge_twice_listed.py <dsn> --apply
+
+Since 2026-12-24 the **quotes of the Argus values show the signs the reports print**: "R&D" instead of "R&amp;D". 31 quotes
+of 20 values changed (Dow, RWE, Duke Energy, Heidelberg Materials, Engie, Sungrow), with their copies in `run_results` and
+`review_items`: 60 rows, only the text of the quote. Values, places in the reports and decisions are the same; the review
+snapshots and the run traces are records and stay. **It needs v2 main with PR #1165 or later**: an older v2 does not find a
+cleaned quote in the stored text when a value is published. The step is `build-2026-12-24/clean_quotes.py`; checked by a
+fresh import. A database that is already loaded gets the same change with (a dry run without `--apply`):
+
+    python build-2026-12-24/clean_quotes.py <dsn> --apply
