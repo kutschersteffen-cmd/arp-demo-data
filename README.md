@@ -196,3 +196,17 @@ stay as they were. The step is `build-2026-12-23/set_scaled_values.py`; checked 
 database that is already loaded gets the same change with:
 
     psql <dsn> -f build-2026-12-23/set_scaled_values.sql
+
+Since 2026-12-23 (fourth change that day) no company is listed twice any more. Ten companies had two entries and are
+**merged into one**: Aluminum Corporation of China, Axia Energia, Lindt & Sprüngli, Chongqing Rural Commercial Bank, COSCO
+Shipping Energy Transportation, Industrial and Commercial Bank of China, PhosAgro, Rio Tinto, Yangtze Optical Fibre and
+Cable, thyssenkrupp. EQT and Merck are two different companies each and only got clearer names (`EQT (Sweden)`,
+`EQT (United States)`, `MERCK (Germany)`, `MERCK & CO INC (United States)`). No row is deleted: the merged entries stay as
+retired ones that point to the kept company, and Data Hub > Changes shows all twelve steps, each with Undo. 54 holdings,
+9 securities, 5 meetings and thyssenkrupp's few rows moved. The database in the package is now at Alembic
+0048_change_journal, so it needs v2 main with PR #1122 (24 December) or later. The step is `build-2026-12-23/merge_twice_listed.py`;
+checked by a fresh import. A database that is already loaded gets the same change in the app (Data Hub > Security Master >
+Listed twice > `Follow ARP for all`) or from the v2 checkout's `backend/`, both with v2 PRs #1114 and #1122 (a dry run
+without `--apply`):
+
+    PYTHONPATH=. python ../../arp-demo-data/build-2026-12-23/merge_twice_listed.py <dsn> --apply
