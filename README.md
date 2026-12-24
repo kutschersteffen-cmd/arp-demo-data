@@ -221,8 +221,9 @@ fresh import. A database that is already loaded gets the same change with (a dry
     python build-2026-12-24/clean_quotes.py <dsn> --apply
 
 Since 2026-12-24 (second change that day) the package holds four **real Gemini runs**, made that evening with v2 as it is:
-Gemini 3.8 Flash reads, `gemini-helium` checks. They are in the package exactly as ARP stored them, with every model call,
-its prompt, its cost and all open review items; nobody has corrected or approved a value.
+Gemini 3.8 Flash reads, `gemini-helium` checks. They are in the package exactly as ARP stored them, with their cost and
+all open review items; the three Argus runs also with every model call and its prompt (Theme Lab stores none). No person has
+corrected or approved a value. ARP itself accepted 9 of the 14 theme links, as it does for clear cases.
 
 | Run | What it read | Companies | Cost |
 |---|---|---|---|
@@ -236,6 +237,7 @@ What to know about them:
 - Compared with 24 figures for 2025 that the four US companies file with the SEC, 16 are right in value, currency and period.
   Five more have the right amount but no period and wait for a person, two revenue totals (NextEra, Duke Energy) are defined
   differently from the filed figure, and Nucor's equity for 2025 is missing.
+- Air Products is one of the 14 theme companies, but no model read its report: it holds none of the search words.
 - The two climate investment figures of Heidelberg Materials are empty: the search did not hand their passages to the model.
 - The PDFs were read with the plain text reader (`pdf_parser=text`), not with docling. The stored index of the reports is
   unchanged; only the passages these model calls quote were added, with the text the reader produced.
