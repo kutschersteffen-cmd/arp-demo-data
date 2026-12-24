@@ -1,0 +1,149 @@
+fund_id,name
+0,Other own funds
+30899,MSCI Japan ESG ETF
+30906,MSCI World ESG ETF
+30911,MSCI Emerging Markets ex China ETF
+30912,FTSE Developed Europe ex UK Real Estate ETF
+30917,MSCI Japan Screened ETF
+30924,MSCI AC World Screened ETF
+30926,MSCI Emerging Markets ETF
+30927,MSCI EMU Screened ETF
+30928,MSCI Nordic ETF
+30929,MSCI North America High Dividend Yield ETF
+30931,MSCI USA Consumer Discretionary ETF
+30933,MSCI USA Consumer Staples ETF
+30934,MSCI USA Energy ETF
+30935,MSCI USA Financials ETF
+30937,MSCI USA Health Care ETF
+30938,MSCI USA Information Technology ETF
+30939,MSCI USA Minimum Volatility ETF
+30940,MSCI USA ETF
+30941,MSCI World Consumer Discretionary ETF
+30942,MSCI World Consumer Staples ETF
+30943,MSCI World Energy ETF
+30945,MSCI World Financials ETF
+30946,MSCI World Health Care ETF
+30948,MSCI World Screened ETF
+30949,MSCI World Industrials ETF
+30951,MSCI World Information Technology ETF
+30953,MSCI World Materials ETF
+30956,MSCI World Minimum Volatility ETF
+30958,MSCI World Momentum ETF
+30960,MSCI World Quality ETF
+30961,MSCI World Communication Services ETF
+30962,MSCI World Utilities ETF
+30964,MSCI World Value ETF
+30968,Russell 2000 ETF
+30970,MSCI USA Screened ETF
+30972,S&P 500 Equal Weight ETF
+30974,S&P 500 ETF
+32376,FTSE 100 ETF
+32378,Euro Stoxx 50 ETF
+32379,DAX ETF
+32380,Switzerland ETF
+32381,FTSE 100 Income ETF
+32382,EURO STOXX QUALITY DIVIDEND ETF
+32383,Stoxx Europe 600 ETF
+32384,CAC 40 ETF
+32385,SLI ETF
+32386,MSCI Europe Value ETF
+32387,MSCI Canada Screened ETF
+32388,ATX ETF
+32389,FTSE 250 ETF
+32390,MSCI UK ESG ETF
+32391,MSCI China A ETF
+32392,FTSE Developed Europe Real Estate ETF
+32393,FTSE MIB ETF
+32394,MSCI Brazil ETF
+32395,MSCI China ETF
+32396,MSCI EMU ETF
+32397,MSCI Europe ETF
+32398,MSCI Europe Screened ETF
+32399,MSCI Europe Small Cap ETF
+32400,MSCI Korea ETF
+32401,MSCI Malaysia ETF
+32402,MSCI Mexico ETF
+32403,MSCI Pacific ex Japan Screened ETF
+32405,MSCI Philippines ETF
+32453,MSCI Singapore ETF
+32454,MSCI Taiwan ETF
+32456,Nikkei 225 ETF
+32457,S&P ASX 200 ETF
+35128,MSCI Europe ESG ETF
+35129,MSCI USA ESG ETF
+35602,MSCI Emerging Markets ESG ETF
+39024,MSCI World ETF
+39259,Stoxx European Market Leaders ETF
+63208,World Biodiversity Focus SRI ETF
+63278,DAX ESG Screened ETF
+63279,MSCI Japan ETF
+63280,Spain ETF
+63281,Artificial Intelligence and Big Data ETF
+63282,EMU Net Zero Pathway Paris Aligned ETF
+63286,Emerging Markets Net Zero Pathway Paris Aligned ETF
+63287,Europe Biodiversity Focus SRI ETF
+63288,Europe Net Zero Pathway Paris Aligned ETF
+63289,Future Mobility ETF
+63291,Japan Net Zero Pathway Paris Aligned ETF
+63292,MDAX ESG Screened ETF
+63293,MSCI EMU Climate Transition ETF
+63294,MSCI EMU ESG ETF
+63295,MSCI EMU High Dividend Yield ESG ETF
+63296,MSCI Emerging Markets Climate Transition ETF
+63297,MSCI Europe Climate Transition ETF
+63298,MSCI Europe High Dividend Yield ESG ETF
+63299,MSCI Fintech Innovation ETF
+63300,MSCI Genomic Healthcare Innovation ETF
+63301,MSCI Global SDG 11 Sustainable Cities ETF
+63302,MSCI Global SDG 12 Circular Economy ETF
+63303,MSCI Global SDG 3 Good Health ETF
+63304,MSCI Global SDG 6 Clean Water & Sanitation ETF
+63305,MSCI Global SDG 7 Affordable and Clean Energy ETF
+63306,"MSCI Global SDG 9 Industry, Innovation & Infrastructure ETF"
+63307,MSCI Global SDGs Social Fairness Contributors ETF
+63308,MSCI Global SDGs ETF
+63309,MSCI Innovation ETF
+63310,MSCI Japan Climate Transition ETF
+63311,MSCI Next Generation Internet Innovation ETF
+63312,MSCI USA Banks ETF
+63313,MSCI USA Climate Transition ETF
+63314,MSCI USA Communication Services ETF
+63315,MSCI USA High Dividend Yield ESG ETF
+63316,MSCI USA Industrials ETF
+63317,MSCI World Climate Transition ETF
+63318,MSCI World High Dividend Yield ESG ETF
+63320,MSCI World Minimum Volatility ESG ETF
+63321,MSCI World Momentum ESG ETF
+63322,MSCI World Quality ESG ETF
+63323,MSCI World Value ESG ETF
+63324,MSCI World ex USA ETF
+63325,Nasdaq 100 ETF
+63326,Nordic Net Zero Pathway Paris Aligned ETF
+63327,S&P 500 ESG ETF
+63328,S&P 500 Equal Weight Scored & Screened ETF
+63329,S&P Europe ex UK ETF
+63331,USA Biodiversity Focus SRI ETF
+63332,USA Net Zero Pathway Paris Aligned ETF
+63333,World Net Zero Pathway Paris Aligned ETF
+64140,Global Infrastructure ESG ETF
+65550,World Green Tech Innovators ETF
+65551,World Small Cap Green Tech Innovators ETF
+65552,Developed Green Real Estate ESG ETF
+65937,Europe Equity Enhanced Active ETF
+65938,US Equity Enhanced Active ETF
+65939,World Equity Enhanced Active ETF
+67795,MSCI Europe Small Cap ESG ETF
+67796,MSCI World Small Cap ESG ETF
+67797,MSCI World Small Cap ETF
+67798,S&P 500 GARP ETF
+67799,S&P 500 Market Leaders ETF
+67800,S&P 500 Defensive Shareholder Yield ETF
+67801,MSCI Europe Materials Screened ETF
+67802,MSCI Europe Health Care Screened ETF
+67803,MSCI Europe Financials Screened ETF
+67804,MSCI Europe Communication Services Screened ETF
+67805,MSCI Europe Utilities Screened ETF
+67806,MSCI Europe Consumer Staples Screened ETF
+67807,MSCI Europe Industrials Screened ETF
+67808,MSCI Europe Information Technology Screened ETF
+67809,Europe Defence Technologies ETF
