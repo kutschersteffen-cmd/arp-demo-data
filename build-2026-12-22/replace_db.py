@@ -30,7 +30,9 @@ def main(old: str, dsn: str, new: str) -> None:
             if member.name == "demo-pack/db.sql":
                 body = dump
             elif member.name == "demo-pack/manifest.json":
-                body = json.dumps({**json.loads(data.read()), "alembic_revision": revision}, indent=2).encode()
+                manifest = json.loads(data.read())
+                counts = {t: int(run("psql", dsn, "-Atc", f"select count(*) from {t}")) for t in manifest["counts"]}
+                body = json.dumps({**manifest, "alembic_revision": revision, "counts": counts}, indent=2).encode()
             if body is not None:
                 member.size, data = len(body), io.BytesIO(body)
             dst.addfile(member, data)

@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (383 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (385 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -248,3 +248,26 @@ Only rows and files were added: 13 runs instead of 9, 72 results instead of 49, 
 documents instead of 61. Not one existing row changed. The key figures need v2 main with PR #1197 or later to show their
 currency in the tables. The steps are `build-2026-12-24/restore_index.sh`, `copy_runs.py` and `add_to_pack.py`; checked by a
 fresh import. There is no short step for a database that is already loaded: import the package into a new, empty one.
+
+Since 2026-12-24 (third change that day) the package holds **every vote the public vote disclosure website shows for 2024,
+2025 and 2026**, for all our funds and all countries, instead of only the meetings of the seven ETFs: 16,365 meetings with
+176,824 votes, 51,019 of them against management (28.9 %). 6,377 meetings and 68,553 votes are new. Every item and vote that
+was there is unchanged; of the meetings, only 195 US ones that had no company got one.
+
+| Year | Meetings at the source | In the package | Listed twice, merged | Vote not published yet |
+|---|---|---|---|---|
+| 2024 | 5,892 | 5,644 | 248 | 0 |
+| 2025 | 5,623 | 5,347 | 276 | 0 |
+| 2026 | 5,666 | 5,374 | 280 | 12 |
+
+- **Funds:** 148 entries instead of 7, under the plain name of their index. All funds without an index name share one entry,
+  "Other own funds". The funds do not vote differently on an item (checked on 40 meetings), so no vote is lost by that. The
+  meetings that were there also got the links to the other funds that held the company.
+- **Companies:** 3,722 instead of 2,558. The 1,164 new ones are US companies the package lacked, nearly all with sector, ISIN and SEC
+  number; every US meeting now has its company. Outside the US no company was created: 5,379 of 12,595 meetings there carry
+  only the company's name, as it was before for companies the package does not hold.
+- The website publishes a vote after the meeting. The 12 meetings of 24 to 27 December 2026 are therefore missing.
+
+Only `db.sql` and `manifest.json` changed. The steps are `build-2026-12-24-votes/add_all_votes.py` (with its three tables), the
+loader `ingest_vds.py` and `build-2026-12-22/replace_db.py`; checked by a fresh import on v2 main 34b973a7. A database that is
+already loaded gets the same votes by importing the package into a new, empty one.
