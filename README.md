@@ -204,9 +204,9 @@ Cable, thyssenkrupp. EQT and Merck are two different companies each and only got
 `EQT (United States)`, `MERCK (Germany)`, `MERCK & CO INC (United States)`). No row is deleted: the merged entries stay as
 retired ones that point to the kept company, and Data Hub > Changes shows all twelve steps, each with Undo. 54 holdings,
 9 securities, 5 meetings and thyssenkrupp's few rows moved. The database in the package is now at Alembic
-0048_change_journal, so it needs v2 main from 23 December or later. The step is `build-2026-12-23/merge_twice_listed.py`;
+0048_change_journal, so it needs v2 main with PR #1122 (24 December) or later. The step is `build-2026-12-23/merge_twice_listed.py`;
 checked by a fresh import. A database that is already loaded gets the same change in the app (Data Hub > Security Master >
-Listed twice > `Follow ARP for all`) or from the v2 checkout's `backend/`, both with the change of v2 PR #1114 (a dry run
+Listed twice > `Follow ARP for all`) or from the v2 checkout's `backend/`, both with v2 PRs #1114 and #1122 (a dry run
 without `--apply`):
 
     PYTHONPATH=. python ../../arp-demo-data/build-2026-12-23/merge_twice_listed.py <dsn> --apply
