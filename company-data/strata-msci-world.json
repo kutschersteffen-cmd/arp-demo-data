@@ -16444,62 +16444,9 @@
     "sector": "Consumer Discretionary",
     "industry": "Hotels Restaurants & Leisure",
     "nace21": "55.10",
-    "sec_cik": "0001563190",
-    "ticker": "COMP",
-    "live_company_id": null,
-    "fin": {
-     "fy": 2025,
-     "rev_m": 6961.6,
-     "op_m": -63.4,
-     "om_pct": -0.9,
-     "capex_m": 13.4,
-     "capex_pct": 0.2,
-     "rnd_m": 245.8,
-     "rnd_pct": 3.5,
-     "ni_m": -58.5,
-     "fcf_m": 203.3,
-     "net_debt_m": null,
-     "cagr3_pct": 5.0,
-     "rev_tag": "us-gaap:Revenues",
-     "history": [
-      {
-       "fy": 2021,
-       "rev_m": 6421.0,
-       "op_m": -493.0,
-       "capex_m": 50.1,
-       "rnd_m": 365.3
-      },
-      {
-       "fy": 2022,
-       "rev_m": 6018.0,
-       "op_m": -589.4,
-       "capex_m": 70.1,
-       "rnd_m": 360.3
-      },
-      {
-       "fy": 2023,
-       "rev_m": 4885.0,
-       "op_m": -314.9,
-       "capex_m": 11.2,
-       "rnd_m": 184.5
-      },
-      {
-       "fy": 2024,
-       "rev_m": 5629.1,
-       "op_m": -154.8,
-       "capex_m": 15.7,
-       "rnd_m": 188.8
-      },
-      {
-       "fy": 2025,
-       "rev_m": 6961.6,
-       "op_m": -63.4,
-       "capex_m": 13.4,
-       "rnd_m": 245.8
-      }
-     ],
-     "fin_tier": "tier2_sec_xbrl"
-    }
+    "sec_cik": null,
+    "ticker": null,
+    "live_company_id": null
    },
    {
     "isin": "SE0000115446",
@@ -20624,27 +20571,9 @@
     "sector": "Communication Services",
     "industry": "Wireless Telecommunication Services",
     "nace21": "61.10",
-    "sec_cik": "0001065521",
-    "ticker": "SFTBF",
-    "live_company_id": null,
-    "fin": {
-     "entity_name": "SOFTBANK GROUP CORP",
-     "fy": 2024,
-     "rev_m": 47977.8,
-     "op_m": 12272.7,
-     "om_pct": 25.6,
-     "ni_m": 9327.3,
-     "capex_m": 5657.5,
-     "capex_pct": 11.8,
-     "rnd_m": 3361.9,
-     "rnd_pct": 7.0,
-     "fcf_m": null,
-     "net_debt_m": null,
-     "cagr3_pct": 7.2,
-     "rev_tag": "EC_JRC_2025_Audited",
-     "fin_tier": "tier2_ec_jrc_audited",
-     "history": []
-    }
+    "sec_cik": null,
+    "ticker": null,
+    "live_company_id": null
    },
    {
     "isin": "US8574771031",
@@ -39759,62 +39688,9 @@
     "sector": "Financials",
     "industry": "Insurance",
     "nace21": "65.12",
-    "sec_cik": "0000918541",
-    "ticker": "NNBR",
-    "live_company_id": null,
-    "fin": {
-     "fy": 2025,
-     "rev_m": 422.2,
-     "op_m": -18.9,
-     "om_pct": -4.5,
-     "capex_m": 12.9,
-     "capex_pct": 3.1,
-     "rnd_m": null,
-     "rnd_pct": null,
-     "ni_m": -34.0,
-     "fcf_m": -7.2,
-     "net_debt_m": 148.1,
-     "cagr3_pct": -5.4,
-     "rev_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-     "history": [
-      {
-       "fy": 2021,
-       "rev_m": 477.6,
-       "op_m": -9.0,
-       "capex_m": 18.2,
-       "rnd_m": null
-      },
-      {
-       "fy": 2022,
-       "rev_m": 498.7,
-       "op_m": -21.1,
-       "capex_m": 18.0,
-       "rnd_m": null
-      },
-      {
-       "fy": 2023,
-       "rev_m": 489.3,
-       "op_m": -21.8,
-       "capex_m": 20.5,
-       "rnd_m": null
-      },
-      {
-       "fy": 2024,
-       "rev_m": 464.3,
-       "op_m": -27.5,
-       "capex_m": 18.3,
-       "rnd_m": null
-      },
-      {
-       "fy": 2025,
-       "rev_m": 422.2,
-       "op_m": -18.9,
-       "capex_m": 12.9,
-       "rnd_m": null
-      }
-     ],
-     "fin_tier": "tier2_sec_xbrl"
-    }
+    "sec_cik": null,
+    "ticker": null,
+    "live_company_id": null
    },
    {
     "isin": "US9024941034",
@@ -40600,62 +40476,9 @@
     "sector": "Financials",
     "industry": "Capital Markets",
     "nace21": "66.12",
-    "sec_cik": "0000033213",
-    "ticker": "EQT",
-    "live_company_id": null,
-    "fin": {
-     "fy": 2025,
-     "rev_m": 8644.2,
-     "op_m": 3249.6,
-     "om_pct": 37.6,
-     "capex_m": 2288.4,
-     "capex_pct": 26.5,
-     "rnd_m": null,
-     "rnd_pct": null,
-     "ni_m": 2039.2,
-     "fcf_m": 2837.6,
-     "net_debt_m": 7689.5,
-     "cagr3_pct": -10.6,
-     "rev_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-     "history": [
-      {
-       "fy": 2021,
-       "rev_m": 6804.0,
-       "op_m": -1361.0,
-       "capex_m": 1055.1,
-       "rnd_m": null
-      },
-      {
-       "fy": 2022,
-       "rev_m": 12114.2,
-       "op_m": 2718.0,
-       "capex_m": 1400.4,
-       "rnd_m": null
-      },
-      {
-       "fy": 2023,
-       "rev_m": 5044.8,
-       "op_m": 2314.4,
-       "capex_m": 2019.0,
-       "rnd_m": null
-      },
-      {
-       "fy": 2024,
-       "rev_m": 5273.3,
-       "op_m": 685.3,
-       "capex_m": 2253.7,
-       "rnd_m": null
-      },
-      {
-       "fy": 2025,
-       "rev_m": 8644.2,
-       "op_m": 3249.6,
-       "capex_m": 2288.4,
-       "rnd_m": null
-      }
-     ],
-     "fin_tier": "tier2_sec_xbrl"
-    }
+    "sec_cik": null,
+    "ticker": null,
+    "live_company_id": null
    },
    {
     "isin": "US35137L1052",
@@ -43280,62 +43103,9 @@
     "sector": "Health Care",
     "industry": "Pharmaceuticals",
     "nace21": "21.20",
-    "sec_cik": "0001402829",
-    "ticker": "ORN",
-    "live_company_id": null,
-    "fin": {
-     "fy": 2025,
-     "rev_m": 852.3,
-     "op_m": 14.6,
-     "om_pct": 1.7,
-     "capex_m": 38.9,
-     "capex_pct": 4.6,
-     "rnd_m": null,
-     "rnd_pct": null,
-     "ni_m": 2.5,
-     "fcf_m": -10.8,
-     "net_debt_m": 6.3,
-     "cagr3_pct": 4.4,
-     "rev_tag": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax",
-     "history": [
-      {
-       "fy": 2021,
-       "rev_m": 601.4,
-       "op_m": -9.3,
-       "capex_m": 17.0,
-       "rnd_m": null
-      },
-      {
-       "fy": 2022,
-       "rev_m": 748.3,
-       "op_m": -8.0,
-       "capex_m": 14.6,
-       "rnd_m": null
-      },
-      {
-       "fy": 2023,
-       "rev_m": 711.8,
-       "op_m": -6.6,
-       "capex_m": 8.9,
-       "rnd_m": null
-      },
-      {
-       "fy": 2024,
-       "rev_m": 796.4,
-       "op_m": 11.5,
-       "capex_m": 14.1,
-       "rnd_m": null
-      },
-      {
-       "fy": 2025,
-       "rev_m": 852.3,
-       "op_m": 14.6,
-       "capex_m": 38.9,
-       "rnd_m": null
-      }
-     ],
-     "fin_tier": "tier2_sec_xbrl"
-    }
+    "sec_cik": null,
+    "ticker": null,
+    "live_company_id": null
    },
    {
     "isin": "CA0213611001",
@@ -43447,7 +43217,7 @@
     "sector": "Utilities",
     "industry": "Gas Utilities",
     "nace21": "35.22",
-    "sec_cik": "0001841666",
+    "sec_cik": null,
     "ticker": "APA",
     "live_company_id": null
    },

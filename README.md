@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (385 MB, 5 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (459 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -271,3 +271,23 @@ was there is unchanged; of the meetings, only 195 US ones that had no company go
 Only `db.sql` and `manifest.json` changed. The steps are `build-2026-12-24-votes/add_all_votes.py` (with its three tables), the
 loader `ingest_vds.py` and `build-2026-12-22/replace_db.py`; checked by a fresh import on v2 main 34b973a7. A database that is
 already loaded gets the same votes by importing the package into a new, empty one.
+
+Since 2026-12-27 the package holds the **figures and filings that listed companies report to the SEC**, as SEC published them that day:
+
+- **Key figures:** 26 per company for its five newest fiscal years (income statement, per share, cash flow, balance sheet), for
+  4,109 companies. Amounts are in US dollars; a figure reported in another currency carries the exchange rate and its source. A figure
+  that contradicts the same company's other figures is left empty. Where SEC has a figure, it replaces the one from
+  `company-data/strata-msci-world.json`; that dataset is now part of the package, so importing it again changes nothing.
+- **Companies:** 5,907 instead of 3,722. 2,177 new ones are US companies with a listing on NYSE, Nasdaq or Cboe that the package lacked.
+  201 held companies got their SEC number, and eight pairs of entries that were share classes of one company became one each.
+- **Filings:** the list of filings since 2024 for 4,151 companies, the sections Business, Risk factors, Legal proceedings and
+  Management discussion of the newest annual report for 740 held companies, and the result of the last vote on executive pay for 548.
+  A section whose beginning and end are not certain is left out: this concerns about a third of the 20-F reports of foreign companies, and
+  all reports on form 40-F, which have their text in exhibits.
+- **Portfolio "Companies in no index (equal weight)":** the 3,369 companies with figures that no other portfolio holds.
+- **Six wrong SEC numbers** in `company-data/strata-msci-world.json` are corrected: Compass Group, NN Group, EQT AB, Orion Oyj, APA Group and
+  SoftBank Corp. had the number of another company with a similar name.
+
+Only `db.sql` and `manifest.json` changed. **It needs v2 main with the company page's Filings tab** to show all of it; an older v2 imports it and shows
+the key figures it knows. The steps are in `build-2026-12-27-sec/add_sec_companies.py`, then `build-2026-12-22/replace_db.py`; checked by a
+fresh import and the browser journeys. A database that is already loaded gets the same by importing the package into a new, empty one.
