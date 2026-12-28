@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (459 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (461 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -291,3 +291,14 @@ Since 2026-12-27 the package holds the **figures and filings that listed compani
 Only `db.sql` and `manifest.json` changed. **It needs v2 main with the company page's Filings tab** to show all of it; an older v2 imports it and shows
 the key figures it knows. The steps are in `build-2026-12-27-sec/add_sec_companies.py`, then `build-2026-12-22/replace_db.py`; checked by a
 fresh import and the browser journeys. A database that is already loaded gets the same by importing the package into a new, empty one.
+
+Since 2026-12-28 the package also holds the figures behind the ratios on debt and returns, from the same SEC answers of 2026-12-27:
+
+- **Four more figures per company:** income before tax (17,277 values), interest expense (13,266), total debt (10,966) and net debt (9,555).
+  Where a filing does not state its debt clearly, the figure stays empty.
+- **Depreciation and amortization** for 405 more companies: a filer that tags the two parts and no total gets their sum.
+- **Net debt from SEC replaces the imported one** where the filing states it. At 262 companies the value changes:
+  `build-2026-12-28-sec-debt/net_debt_changes.csv`. No other stored figure changed.
+
+Only `db.sql` and `manifest.json` changed. The step is `arp db companies load-sec` on v2 main e635cac7 (here `add_sec_companies.py figures`
+from `build-2026-12-27-sec/`, which does the same from downloaded answers), then `build-2026-12-22/replace_db.py`; checked by a fresh import.
