@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (461 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (462 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -302,3 +302,6 @@ Since 2026-12-28 the package also holds the figures behind the ratios on debt an
 
 Only `db.sql` and `manifest.json` changed. The step is `arp db companies load-sec` on v2 main e635cac7 (here `add_sec_companies.py figures`
 from `build-2026-12-27-sec/`, which does the same from downloaded answers), then `build-2026-12-22/replace_db.py`; checked by a fresh import.
+
+Later on 2026-12-28 **short-term debt** was added, the part of total debt due within a year: 8,522 values for 2,051 companies. The valuation
+calculator needs it for the working capital. No stored value changed. Same steps as above, on v2 main 89ccfe15.
