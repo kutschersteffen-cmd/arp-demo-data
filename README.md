@@ -319,3 +319,9 @@ logs and traces of the runs are records and stay. The step is `build-2026-12-31/
 after which the check reports no fact in a wrong unit. A database that is already loaded gets the same change with:
 
     psql <dsn> -f build-2026-12-31/correct_ten_values.sql
+
+The eight companies of that run then wait for a person, as v2 does it for every "uncertain" verdict: eight review items more (1,270), and the
+run counts 19 instead of 11. The step is `build-2026-12-31/eight_into_review.py`, checked by a fresh import on v2 main. For a database that is
+already loaded, after the file above (verdicts that a person decided stay as they are):
+
+    psql <dsn> -f build-2026-12-31/eight_into_review.sql
