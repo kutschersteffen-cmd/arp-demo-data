@@ -23,7 +23,11 @@ where run_id = 'extraction_bfd585c1f692' and result @> '{"fields": [{"unit": "in
 create temp table unread on commit drop as
 select id, company_id from run_results
 where run_id = 'theme_8990bf15d12a' and result #>> '{company_matches,0,verdict}' = 'exclude'
-  and result #>> '{company_matches,0,adjudicator_rationale}' = 'No evidence of this activity was found in the available documents.';
+  and result #>> '{company_matches,0,adjudicator_rationale}' = 'No evidence of this activity was found in the available documents.'
+  -- a verdict that a person decided stays as it is
+  and not exists (select 1 from company_facts f join field_observations o on o.id = f.observation_id
+                  where o.run_id = 'theme_8990bf15d12a' and o.company_id = run_results.company_id
+                    and (f.decision_id is not null or f.status <> 'auto_accepted'));
 
 update company_facts f set value = jsonb_set(f.value, '{verdict}', '"uncertain"')
 from field_observations o, unread u
