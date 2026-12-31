@@ -76,7 +76,7 @@ second download.
 
        python arp-demo-data/reassemble.py
 
-   It prints `ok .../arpv2-demo-pack.tar.gz (462 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
+   It prints `ok .../arpv2-demo-pack.tar.gz (466 MB, 6 parts, sha256 checked)`, or `FAIL` and exit 1.
 
 3. Create an empty database with the vector extension, before the first `scripts/launch_jupyter.sh up` (starting the
    API creates tables, and the import refuses a database that already has some).
@@ -305,3 +305,17 @@ from `build-2026-12-27-sec/`, which does the same from downloaded answers), then
 
 Later on 2026-12-28 **short-term debt** was added, the part of total debt due within a year: 8,522 values for 2,051 companies. The valuation
 calculator needs it for the working capital. No stored value changed. Same steps as above, on v2 main 89ccfe15.
+
+Since 2026-12-31 ten extracted values are corrected, found with `arp ontology check`:
+
+- **Heidelberg Materials, low-carbon capex 2025 and 2024:** 264.5 and 261.8 *million* euros. The table's heading "in €m" had not been read, so
+  ARP calculated with 264.5 and 261.8 euros. The printed values are the same; both still wait for review.
+- **Electrolyser run `theme_8990bf15d12a`, eight companies** (Shuangliang, Asahi Kasei, Sany, Atlas Copco, AFC Energy, Kawasaki Heavy Industries,
+  Electric Hydrogen, Air Products): "uncertain" with confidence 0 instead of "exclude" with confidence 1. The run found no passage about
+  electrolysers in their documents, which proves nothing; v2 decides it this way since then.
+
+39 rows changed (`company_facts` 10, `field_observations` 10, `company_theme_exposures` 8, `review_items` 2, `run_results` 9); snapshots,
+logs and traces of the runs are records and stay. The step is `build-2026-12-31/correct_ten_values.py`; checked by a fresh import on v2 main,
+after which the check reports no fact in a wrong unit. A database that is already loaded gets the same change with:
+
+    psql <dsn> -f build-2026-12-31/correct_ten_values.sql
